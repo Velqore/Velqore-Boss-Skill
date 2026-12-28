@@ -1,0 +1,25 @@
+{
+ "object": "brass-key.js",
+ "triangles": 31816,
+ "materials": 2,
+ "size": [
+  0.3841,
+  0.934,
+  0.092
+ ],
+ "rig": "gold",
+ "background": "#15110c",
+ "files": {
+  "hero.png": "687.9 KB",
+  "hero.webp": "59.2 KB",
+  "icon-192.png": "15.4 KB",
+  "icon-512.png": "84.5 KB",
+  "icon-64.png": "2.6 KB",
+  "model.glb": "732.1 KB",
+  "og.jpg": "19.8 KB",
+  "sprite.css": "0.3 KB",
+  "sprite.webp": "98.9 KB",
+  "turntable.mp4": "171.3 KB",
+  "turntable.webm": "292.2 KB"
+ }
+}

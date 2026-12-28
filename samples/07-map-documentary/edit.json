@@ -1,0 +1,66 @@
+[
+ {
+  "t": 0.0,
+  "what": "start",
+  "bass": {
+   "db_over_usual": 7.3,
+   "offset": 0.2
+  },
+  "highs": {
+   "db_over_usual": 7.2,
+   "offset": 0.2
+  },
+  "sides": {
+   "db_over_usual": 1.4,
+   "offset": 0.16
+  }
+ },
+ {
+  "t": 12.57,
+  "what": "cut to shot 2",
+  "bass": {
+   "db_over_usual": 7.7,
+   "offset": 0.12
+  },
+  "highs": {
+   "db_over_usual": 21.4,
+   "offset": 0.13
+  },
+  "sides": {
+   "db_over_usual": 3.5,
+   "offset": -0.09
+  }
+ },
+ {
+  "t": 20.8,
+  "what": "cut to shot 3",
+  "bass": {
+   "db_over_usual": 2.8,
+   "offset": 0.14
+  },
+  "highs": {
+   "db_over_usual": 2.0,
+   "offset": 0.13
+  },
+  "sides": {
+   "db_over_usual": 4.7,
+   "offset": 0.13
+  }
+ },
+ {
+  "t": 49.67,
+  "what": "cut to shot 4",
+  "bass": {
+   "db_over_usual": 9.8,
+   "offset": -0.12
+  },
+  "highs": {
+   "db_over_usual": 26.5,
+   "offset": -0.04
+  },
+  "sides": {
+   "db_over_usual": 4.5,
+   "offset": -0.16
+  }
+ }
+]

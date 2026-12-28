@@ -1,0 +1,16 @@
+{
+ "gap": 0.14, "lead": 0.25, "tail": 0.45,
+ "cast": {"narrator": {"voice": "en-US-AndrewMultilingualNeural", "rate": 12, "pitch": 0, "melody": 1.25}, "dadi": "dadi"},
+ "lines": [
+  {"id": "n1", "who": "narrator", "say": "ये shot, किसी camera ने नहीं लिया।", "show": "Yeh shot, kisi camera ne nahi liya.", "key": ["camera", "nahi"], "gap": 0.28},
+  {"id": "n2", "who": "narrator", "say": "ये code है!", "show": "Yeh code hai!", "key": ["code"], "gap": 0.45},
+  {"id": "d1", "who": "dadi", "say": "अरे! ये क्या कर दिया?", "show": "Arre! Yeh kya kar diya?", "key": ["arre"], "rate": 8, "gap": 0.22},
+  {"id": "n3", "who": "narrator", "say": "कोई भी video दो, ये skill उसे खोल देती है।", "show": "Koi bhi video do, yeh skill use khol deti hai.", "key": ["video", "khol"], "gap": 0.16},
+  {"id": "n4", "who": "narrator", "say": "Camera! Light! Depth! Material! आवाज़!", "show": "Camera! Light! Depth! Material! Awaaz!", "key": ["camera", "light", "depth", "material", "awaaz"], "rate": -14, "pause": 0.5, "gap": 0.20},
+  {"id": "n5", "who": "narrator", "say": "फिर लिखती है, spatial prompt.", "show": "Phir likhti hai, spatial prompt.", "key": ["spatial"], "gap": 0.35},
+  {"id": "n6", "who": "narrator", "say": "और उसी से बनाती है, नए videos... 3D objects... website assets!", "show": "Aur usi se banati hai, naye videos... 3D objects... website assets!", "key": ["videos", "objects", "website"], "pause": 0.5, "gap": 0.22},
+  {"id": "n7", "who": "narrator", "say": "ये video भी, इसी ने बनाया।", "show": "Yeh video bhi, isi ne banaya.", "key": ["isi"], "gap": 0.35},
+  {"id": "n8", "who": "narrator", "say": "Velkor Boss Skill. GitHub पर!", "show": "VELQORE Boss Skill. GitHub par!", "key": ["velqore", "github"], "rate": -8, "gap": 0.40},
+  {"id": "d2", "who": "dadi", "say": "काम आएगी!", "show": "Kaam aayegi!", "key": ["aayegi"], "gap": 0.1}
+ ]
+}

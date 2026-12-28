@@ -1,0 +1,14 @@
+{
+ "gap": 0.16, "lead": 0.35, "tail": 0.45,
+ "cast": {"narrator": "storyteller", "boy": "kid", "man": "tired-man", "dadi": "dadi"},
+ "lines": [
+  {"id": "n1", "who": "narrator", "say": "हर घर में एक चाबी होती है...", "show": "Har ghar mein ek chaabi hoti hai...", "key": ["chaabi"], "gap": 0.22},
+  {"id": "n2", "who": "narrator", "say": "जिसका ताला, किसी को नहीं पता।", "show": "jiska taala, kisi ko nahi pata.", "key": ["taala", "nahi"], "gap": 0.35},
+  {"id": "b1", "who": "boy", "say": "दादी, ये फेंक दूँ?", "show": "Dadi, ye phenk doon?", "key": ["phenk"], "gap": 0.18},
+  {"id": "d1", "who": "dadi", "say": "ख़बरदार! काम आएगी!", "show": "Khabardar! Kaam aayegi!", "key": ["khabardar", "aayegi"], "rate": 6, "gap": 0.45},
+  {"id": "n3", "who": "narrator", "say": "बीस साल हो गए।", "show": "Bees saal ho gaye.", "key": ["bees"], "gap": 0.40},
+  {"id": "m1", "who": "man", "say": "दादी... अब?", "show": "Dadi... ab?", "gap": 0.42},
+  {"id": "d2", "who": "dadi", "say": "काम आएगी।", "show": "Kaam aayegi.", "rate": -10, "gap": 0.50},
+  {"id": "n4", "who": "narrator", "say": "ताला मिले, तो बताना।", "show": "Taala mile, toh batana.", "key": ["taala"], "gap": 0.1}
+ ]
+}

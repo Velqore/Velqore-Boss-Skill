@@ -1,0 +1,226 @@
+{
+ "style": "boss",
+ "topic": "Kitchen gas now comes from far away",
+ "false_picture": "a ship in a storm at sea",
+ "real_object": "Dadi ki chai",
+ "callback": "chai",
+ "tease": "END MEIN: IS VIDEO KA SECRET",
+ "cta_word": "BOSS",
+ "lead": 0.1,
+ "tail": 0.42,
+ "gap": 0.035,
+ "pause": 0.1,
+ "speed": 1.2,
+ "voice_fix": {
+  "dadi": {
+   "pitch": 0.8,
+   "body": 0.95
+  }
+ },
+ "lines": [
+  {
+   "id": "g1",
+   "who": "gora",
+   "say": "ये समंदर नहीं है, ये दादी की चाय है!",
+   "show": "Yeh SAMUNDAR nahi hai, Yeh DADI ki CHAI hai!",
+   "take": [
+    0,
+    3.92
+   ],
+   "beat": "hook",
+   "feel": "whispers dramatically, then excited"
+  },
+  {
+   "id": "d1",
+   "who": "dadi",
+   "say": "हाय राम! मेरी चाय में जहाज़?!",
+   "show": "Haaye Ram! Meri chai mein JAHAAZ?!",
+   "take": [
+    3.92,
+    2.64
+   ],
+   "beat": "witness",
+   "feel": "shocked, elderly grandmother"
+  },
+  {
+   "id": "g2",
+   "who": "gora",
+   "say": "हाँ दादी! ऐसे ही जहाज़ आपकी gas लाते हैं!",
+   "show": "Haan Dadi! Aise hi JAHAAZ aapki GAS laate hain!",
+   "take": [
+    6.56,
+    3.92
+   ],
+   "beat": "bridge",
+   "feel": "laughs"
+  },
+  {
+   "id": "g3",
+   "who": "gora",
+   "say": "और एक दिन, सारे जहाज़ अटक गए!",
+   "show": "Aur EK DIN, saare jahaaz ATAK gaye!",
+   "take": [
+    10.48,
+    2.48
+   ],
+   "beat": "trouble",
+   "feel": "suddenly serious"
+  },
+  {
+   "id": "d2",
+   "who": "dadi",
+   "say": "हैं? अटक गए? क्यों?",
+   "show": "HAIN? Atak gaye? KYUN?",
+   "take": [
+    12.96,
+    2.24
+   ],
+   "beat": "why",
+   "feel": "worried"
+  },
+  {
+   "id": "g4",
+   "who": "gora",
+   "say": "जंग! Hormuz का रास्ता बंद जैसा हो गया!",
+   "show": "JUNG! HORMUZ ka raasta BAND jaisa ho gaya!",
+   "take": [
+    15.2,
+    3.04
+   ],
+   "beat": "cause",
+   "feel": "intense"
+  },
+  {
+   "id": "d3",
+   "who": "dadi",
+   "say": "अरे! तो मेरा चूल्हा?!",
+   "show": "Arre! Toh mera CHULHA?!",
+   "take": [
+    18.24,
+    1.68
+   ],
+   "beat": "stake",
+   "feel": "panicking"
+  },
+  {
+   "id": "g5",
+   "who": "gora",
+   "say": "India ने America से gas मँगवा ली!",
+   "show": "INDIA ne AMERICA se gas mangwa li!",
+   "take": [
+    19.92,
+    2.32
+   ],
+   "beat": "way-out",
+   "feel": "confident, excited"
+  },
+  {
+   "id": "d4",
+   "who": "dadi",
+   "say": "America? इतनी दूर से?",
+   "show": "AMERICA? Itni DOOR se?",
+   "take": [
+    22.24,
+    2.24
+   ],
+   "beat": "doubt",
+   "feel": "amazed"
+  },
+  {
+   "id": "g6",
+   "who": "gora",
+   "say": "हफ़्ते का सफ़र, अब महीने भर का! Import में America का हिस्सा, छह percent से सीधा चौंतीस!",
+   "show": "HAFTE ka safar, ab MAHINE bhar ka! IMPORT mein AMERICA ka hissa, 6 PERCENT se seedha 34!",
+   "take": [
+    24.48,
+    5.92
+   ],
+   "beat": "number",
+   "feel": "fast, excited"
+  },
+  {
+   "id": "d5",
+   "who": "dadi",
+   "say": "और दाम?",
+   "show": "Aur DAAM?",
+   "take": [
+    30.4,
+    0.8
+   ],
+   "beat": "home",
+   "feel": "suspicious"
+  },
+  {
+   "id": "g7",
+   "who": "gora",
+   "say": "Delhi में, June से वही! नौ सौ बयालीस!",
+   "show": "DELHI mein, JUNE se wahi! ₹942 _ _",
+   "take": [
+    31.2,
+    2.96
+   ],
+   "beat": "answer",
+   "feel": "proud"
+  },
+  {
+   "id": "d6",
+   "who": "dadi",
+   "say": "तो America को भी चाय पिला दे!",
+   "show": "Toh AMERICA ko bhi CHAI pila de!",
+   "take": [
+    34.16,
+    2.416
+   ],
+   "beat": "callback",
+   "feel": "relieved, laughing"
+  },
+  {
+   "id": "d7",
+   "who": "dadi",
+   "say": "पर बेटा, ये video बनाया किसने?",
+   "show": "Par beta, yeh VIDEO banaya KISNE?",
+   "take": [
+    36.576,
+    2.224
+   ],
+   "beat": "secret-question",
+   "feel": "curious"
+  },
+  {
+   "id": "g8",
+   "who": "gora",
+   "say": "मेरी Boss Skill ने! कोई भी video डालो, camera, light, motion, आवाज़, सब खोल देती है! और नया video बना देती है!",
+   "show": "Meri BOSS SKILL ne! Koi bhi VIDEO daalo, CAMERA, LIGHT, MOTION, AWAAZ, sab KHOL deti hai! Aur NAYA video BANA deti hai!",
+   "take": [
+    38.8,
+    7.373
+   ],
+   "beat": "secret",
+   "feel": "mischievously, then excited and fast"
+  },
+  {
+   "id": "d8",
+   "who": "dadi",
+   "say": "मुझे भी चाहिए!",
+   "show": "Mujhe BHI chahiye!",
+   "take": [
+    46.173,
+    1.127
+   ],
+   "beat": "wish",
+   "feel": "thrilled"
+  },
+  {
+   "id": "g9",
+   "who": "gora",
+   "say": "तो comment करो BOSS, skill के लिए! और follow करो, अगला सवाल आपका!",
+   "show": "Toh COMMENT karo BOSS, SKILL ke liye! Aur FOLLOW karo, agla SAWAAL aapka!",
+   "take": [
+    47.3,
+    4.65
+   ],
+   "beat": "cta",
+   "feel": "excited"
+  }
+ ]
+}

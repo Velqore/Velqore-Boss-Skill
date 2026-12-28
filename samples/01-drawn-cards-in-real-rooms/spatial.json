@@ -1,0 +1,4103 @@
+{
+ "title": "Sample 01: drawn cards in real rooms",
+ "credit": "Seen in the clip: @SIFU.STUDIO, posted by lafda_Inc. Study of technique only.",
+ "note": "Boxes were read off the frame grids, z is metres from the lens and camera heights are estimates; \"measured\" blocks come from decode_video.py.",
+ "frame": {
+  "w": 624,
+  "h": 1112,
+  "fps": 30
+ },
+ "look": {
+  "material": "characters are flat ink drawings on thin cards with a thick uneven black contour, a hairline white inner keyline and scanned real fabric inside the drawing; the room is fully three-dimensional with plaster, waxed tiles, wood and corduroy; one blue glass is real refracting glass",
+  "palette": [
+   "amber #653b0b to #fbddb5 for the past",
+   "white and grey-olive for the corridor",
+   "deep green #25230e for the hospital",
+   "cream #d0b28b and terracotta #e39a70 for today",
+   "electric blue #2f8fd0 only on the glass"
+  ],
+  "finish": "shallow focus, visible sunbeams with dust, soft bloom on windows, light film grain, slight colour fringe at the edges, contrasty but warm blacks",
+  "avoid": "outlines on the set, flat lighting on the characters, cut-out drop shadows, plastic skin, extra fingers, text drawn in the picture"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    0.0,
+    1.53
+   ],
+   "job": "Hook: a grotesque, funny close-up with an object flying at a face. Nobody scrolls past an open mouth.",
+   "place": "old living room, amber",
+   "camera": {
+    "shot": "Medium close-up, seated man fills the frame",
+    "height": 1.0,
+    "angle": "eye level, dead frontal",
+    "lens": 40,
+    "pitch": 0,
+    "move": "push in +7%, handheld shake",
+    "hand": 0.2,
+    "focus": "man"
+   },
+   "layers": [
+    {
+     "id": "knees",
+     "what": "bent knees in striped shorts",
+     "z": 1.1,
+     "box": [
+      0.14,
+      0.84,
+      0.67,
+      1.02
+     ]
+    },
+    {
+     "id": "man",
+     "what": "seated man, head thrown back, mouth wide open",
+     "z": 1.5,
+     "box": [
+      0.16,
+      0.2,
+      0.8,
+      0.86
+     ],
+     "face": [
+      0.26,
+      0.22,
+      0.72,
+      0.54
+     ]
+    },
+    {
+     "id": "glass",
+     "what": "blue glass tumbling through the air",
+     "z": 1.35,
+     "box": [
+      0.41,
+      0.24,
+      0.56,
+      0.37
+     ]
+    },
+    {
+     "id": "radio",
+     "what": "small radio on a side table",
+     "z": 2.0,
+     "box": [
+      0.74,
+      0.66,
+      0.94,
+      0.82
+     ],
+     "sharp": false
+    },
+    {
+     "id": "wall",
+     "what": "bare amber wall with a soft light slope",
+     "z": 3.6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "hard low afternoon sun through window blinds, amber",
+    "colour": "#ffc06a",
+    "ratio": "about 18:1, shadows fall to near black",
+    "pattern": "a straight shadow edge splits the face into a warm half and a grey half"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "the last drops fall from the glass into the mouth"
+    ],
+    [
+     0.6,
+     "the head snaps forward, hair whips and stays blurred for four frames"
+    ],
+    [
+     1.1,
+     "the empty glass is pulled away; the eyes look up, disappointed"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.183,
+      0.751,
+      0.819,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "old radio tone",
+    "one drop",
+    "soft whip"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#653a0a",
+    "#422810",
+    "#25170f",
+    "#fbddb8",
+    "#cca279"
+   ],
+   "measured": {
+    "zoom": 0.074,
+    "pan": -0.005,
+    "tilt": -0.011,
+    "roll": 0.1,
+    "focus_path": [
+     [
+      0.49,
+      0.54
+     ],
+     [
+      0.54,
+      0.51
+     ],
+     [
+      0.6,
+      0.46
+     ]
+    ],
+    "near_mid_far": [
+     0.33,
+     0.23,
+     0.44
+    ],
+    "brightness": 35,
+    "black": 5,
+    "white": 93
+   }
+  },
+  {
+   "id": "s02",
+   "t": [
+    1.53,
+    2.7
+   ],
+   "job": "Escalate: the second person suffers too",
+   "place": "old living room, amber",
+   "camera": {
+    "shot": "Medium shot, woman from the waist up",
+    "height": 1.1,
+    "angle": "eye level, slightly from the left",
+    "lens": 45,
+    "pitch": 0,
+    "move": "locked off",
+    "hand": 0.2,
+    "focus": "woman"
+   },
+   "layers": [
+    {
+     "id": "woman",
+     "what": "woman leaning into the frame, fists closed, in full shade",
+     "z": 1.6,
+     "box": [
+      0.08,
+      0.34,
+      0.8,
+      0.88
+     ],
+     "face": [
+      0.12,
+      0.42,
+      0.6,
+      0.66
+     ]
+    },
+    {
+     "id": "braid",
+     "what": "long braid that lags behind her body",
+     "z": 1.7,
+     "box": [
+      0.62,
+      0.38,
+      0.8,
+      0.74
+     ]
+    },
+    {
+     "id": "glass",
+     "what": "blue glass on the sill, the only cold colour",
+     "z": 2.6,
+     "box": [
+      0.87,
+      0.44,
+      1.0,
+      0.54
+     ]
+    },
+    {
+     "id": "window",
+     "what": "blown-out window with shutters",
+     "z": 3.4,
+     "box": [
+      0.05,
+      0.04,
+      1.0,
+      0.86
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back left",
+    "key": "the window is behind her, she is a dark shape with a thin warm rim",
+    "colour": "#ffc06a",
+    "ratio": "about 18:1, shadows fall to near black"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "she strains to stand"
+    ],
+    [
+     0.6,
+     "the body rises, head and braid arrive later"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.278,
+      0.758,
+      0.722,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "strain",
+    "cloth"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#fbe6c4",
+    "#20120f",
+    "#4d2d14",
+    "#d89c51",
+    "#895415"
+   ],
+   "measured": {
+    "zoom": 0.018,
+    "pan": 0.006,
+    "tilt": 0.032,
+    "roll": 1.1,
+    "focus_path": [
+     [
+      0.5,
+      0.52
+     ],
+     [
+      0.48,
+      0.52
+     ],
+     [
+      0.52,
+      0.51
+     ]
+    ],
+    "near_mid_far": [
+     0.28,
+     0.08,
+     0.64
+    ],
+    "brightness": 49,
+    "black": 3,
+    "white": 97
+   }
+  },
+  {
+   "id": "s03",
+   "t": [
+    2.7,
+    3.73
+   ],
+   "job": "Complete the list of three: the child also has to get up",
+   "place": "old living room, amber",
+   "camera": {
+    "shot": "Low wide shot from the table top",
+    "height": 0.6,
+    "angle": "from below, 6 degrees up",
+    "lens": 35,
+    "pitch": 6,
+    "move": "locked off",
+    "hand": 0.2,
+    "focus": "boy"
+   },
+   "layers": [
+    {
+     "id": "table",
+     "what": "polished table edge, very close and soft",
+     "z": 0.5,
+     "box": [
+      0,
+      0.68,
+      1,
+      1.02
+     ],
+     "sharp": false
+    },
+    {
+     "id": "boy",
+     "what": "small boy standing on the seat, arms loose",
+     "z": 1.9,
+     "box": [
+      0.04,
+      0.0,
+      0.6,
+      0.68
+     ],
+     "face": [
+      0.08,
+      0.02,
+      0.58,
+      0.26
+     ]
+    },
+    {
+     "id": "lamp",
+     "what": "glowing lamp shade",
+     "z": 2.6,
+     "box": [
+      0.82,
+      0.47,
+      1.0,
+      0.6
+     ],
+     "sharp": false
+    },
+    {
+     "id": "room",
+     "what": "brown room lost in blur",
+     "z": 4,
+     "box": [
+      0,
+      0,
+      1,
+      0.68
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "hard low afternoon sun through window blinds, amber",
+    "colour": "#ffc06a",
+    "ratio": "about 18:1, shadows fall to near black",
+    "practical": "one lamp, blown out"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "he slides up into the frame with closed eyes"
+    ],
+    [
+     0.55,
+     "one eye opens, dead tired"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.236,
+      0.758,
+      0.767,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "table creak"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#311d0f",
+    "#603909",
+    "#e3b486",
+    "#90581a",
+    "#bf864b"
+   ],
+   "measured": {
+    "zoom": 0.013,
+    "pan": 0.002,
+    "tilt": -0.004,
+    "roll": -0.3,
+    "focus_path": [
+     [
+      0.51,
+      0.3
+     ],
+     [
+      0.63,
+      0.32
+     ],
+     [
+      0.54,
+      0.27
+     ]
+    ],
+    "near_mid_far": [
+     0.14,
+     0.15,
+     0.71
+    ],
+    "brightness": 37,
+    "black": 8,
+    "white": 94
+   }
+  },
+  {
+   "id": "s04",
+   "t": [
+    3.73,
+    5.53
+   ],
+   "job": "Pull back: show the room as a stage",
+   "place": "old living room, amber",
+   "camera": {
+    "shot": "Wide shot, long table as the stage edge",
+    "height": 0.9,
+    "angle": "level, frontal",
+    "lens": 28,
+    "pitch": 0,
+    "move": "locked off",
+    "hand": 0.2,
+    "focus": "man"
+   },
+   "layers": [
+    {
+     "id": "floor",
+     "what": "dark glossy floor that mirrors the window",
+     "z": 0.9,
+     "box": [
+      0,
+      0.72,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "man",
+     "what": "man on the sofa at the left edge, glass in hand",
+     "z": 2.6,
+     "box": [
+      0,
+      0.18,
+      0.38,
+      0.7
+     ],
+     "face": [
+      0.08,
+      0.2,
+      0.36,
+      0.42
+     ]
+    },
+    {
+     "id": "shutters",
+     "what": "striped light on the far wall",
+     "z": 3.4,
+     "box": [
+      0.88,
+      0.4,
+      0.98,
+      0.68
+     ]
+    },
+    {
+     "id": "window",
+     "what": "small bright window, right of centre",
+     "z": 4.6,
+     "box": [
+      0.54,
+      0.48,
+      0.71,
+      0.7
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "hard low afternoon sun through window blinds, amber",
+    "colour": "#ffc06a",
+    "ratio": "about 18:1, shadows fall to near black",
+    "pattern": "a diagonal beam crosses the empty wall"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "he bends forward to the glass"
+    ],
+    [
+     0.7,
+     "he pushes himself up; shoulders first, head last"
+    ],
+    [
+     1.3,
+     "he stands, his eyes find the glass"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.256,
+      0.758,
+      0.733,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "knee crack",
+    "room tone"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#352211",
+    "#201510",
+    "#5a3610",
+    "#7f501a",
+    "#b19170"
+   ],
+   "measured": {
+    "zoom": -0.003,
+    "pan": 0.0,
+    "tilt": -0.002,
+    "roll": 0.0,
+    "focus_path": [
+     [
+      0.46,
+      0.41
+     ],
+     [
+      0.49,
+      0.39
+     ],
+     [
+      0.53,
+      0.37
+     ]
+    ],
+    "near_mid_far": [
+     0.1,
+     0.16,
+     0.74
+    ],
+    "brightness": 27,
+    "black": 4,
+    "white": 98
+   }
+  },
+  {
+   "id": "s05",
+   "t": [
+    5.53,
+    8.2
+   ],
+   "job": "Turn: the solution to the problem is a third child",
+   "place": "old living room, amber",
+   "camera": {
+    "shot": "Family portrait, three heads as a triangle",
+    "height": 1.0,
+    "angle": "level, frontal",
+    "lens": 40,
+    "pitch": 0,
+    "move": "locked off",
+    "hand": 0.2,
+    "focus": "couple"
+   },
+   "layers": [
+    {
+     "id": "kid",
+     "what": "new child stands in front in full shadow, winking",
+     "z": 1.2,
+     "box": [
+      0.34,
+      0.53,
+      0.72,
+      0.98
+     ],
+     "face": [
+      0.36,
+      0.55,
+      0.66,
+      0.73
+     ]
+    },
+    {
+     "id": "couple",
+     "what": "mother and father on the sofa behind",
+     "z": 1.9,
+     "box": [
+      0.12,
+      0.24,
+      0.9,
+      0.9
+     ],
+     "face": [
+      0.14,
+      0.26,
+      0.9,
+      0.47
+     ]
+    },
+    {
+     "id": "carpet",
+     "what": "sunlit strip of carpet",
+     "z": 1.8,
+     "box": [
+      0,
+      0.82,
+      1,
+      0.88
+     ],
+     "sharp": false
+    },
+    {
+     "id": "wall",
+     "what": "brown wall with moving light",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "hard low afternoon sun through window blinds, amber",
+    "colour": "#ffc06a",
+    "ratio": "about 18:1, shadows fall to near black",
+    "pattern": "blind shadows",
+    "change": "the light patch slides across the couple in 2.5 seconds: he is gold and she is grey, then they swap. The camera never moves; the light does the acting"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "the couple stare ahead"
+    ],
+    [
+     0.9,
+     "they turn their eyes to each other"
+    ],
+    [
+     1.9,
+     "stripes cross her face, he smiles; the child winks at us"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.308,
+      0.758,
+      0.692,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "romantic hum, cut short"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#1e130f",
+    "#372113",
+    "#5d3310",
+    "#824d17",
+    "#bb9678"
+   ],
+   "measured": {
+    "zoom": 0.021,
+    "pan": 0.001,
+    "tilt": 0.009,
+    "roll": -0.0,
+    "focus_path": [
+     [
+      0.6,
+      0.45
+     ],
+     [
+      0.59,
+      0.46
+     ],
+     [
+      0.58,
+      0.46
+     ]
+    ],
+    "near_mid_far": [
+     0.18,
+     0.31,
+     0.51
+    ],
+    "brightness": 28,
+    "black": 4,
+    "white": 98
+   }
+  },
+  {
+   "id": "s06",
+   "t": [
+    8.2,
+    11.9
+   ],
+   "job": "Name the hero",
+   "place": "white corridor",
+   "camera": {
+    "shot": "Full figure walking at the lens, camera walks back",
+    "height": 1.2,
+    "angle": "level, frontal, perfect symmetry",
+    "lens": 26,
+    "pitch": 0,
+    "move": "handheld walk backwards, slight bob, -19 % zoom by distance",
+    "hand": 0.7,
+    "focus": "hero"
+   },
+   "layers": [
+    {
+     "id": "stack",
+     "what": "newspapers and bottles by the wall",
+     "z": 1.6,
+     "box": [
+      0.0,
+      0.62,
+      0.17,
+      0.86
+     ],
+     "sharp": false
+    },
+    {
+     "id": "hero",
+     "what": "young man carries a tray with six blue glasses",
+     "z": 2.0,
+     "box": [
+      0.24,
+      0.17,
+      0.76,
+      0.96
+     ],
+     "face": [
+      0.36,
+      0.28,
+      0.68,
+      0.48
+     ]
+    },
+    {
+     "id": "walls",
+     "what": "hooks, pipes and doors running to one vanishing point",
+     "z": 3.5,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "door",
+     "what": "blown-out white doorway",
+     "z": 6.5,
+     "box": [
+      0.24,
+      0.1,
+      0.72,
+      0.62
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "one huge bright doorway at the far end, everything nearer is rim-lit",
+    "colour": "#fff3dc",
+    "ratio": "about 12:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "he walks towards us, the camera backs away at the same speed"
+    ],
+    [
+     1.4,
+     "he stops, the glasses slide on the tray one frame late"
+    ],
+    [
+     2.6,
+     "proud smile, eyes close to two arcs"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.25,
+      0.758,
+      0.75,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "slippers",
+    "glass rattle"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#f6ecdc",
+    "#d6c9b4",
+    "#221814",
+    "#b4a896",
+    "#8c8070"
+   ],
+   "measured": {
+    "zoom": -0.187,
+    "pan": -0.004,
+    "tilt": 0.041,
+    "roll": -3.2,
+    "focus_path": [
+     [
+      0.49,
+      0.5
+     ],
+     [
+      0.52,
+      0.45
+     ],
+     [
+      0.47,
+      0.5
+     ]
+    ],
+    "near_mid_far": [
+     0.17,
+     0.35,
+     0.47
+    ],
+    "brightness": 65,
+    "black": 4,
+    "white": 98
+   }
+  },
+  {
+   "id": "s07",
+   "t": [
+    11.9,
+    16.97
+   ],
+   "job": "He talks to the camera; the crew becomes a character",
+   "place": "white corridor",
+   "camera": {
+    "shot": "Medium shot, interview",
+    "height": 1.35,
+    "angle": "level, frontal",
+    "lens": 35,
+    "pitch": 0,
+    "move": "pull out -5%, roll -2 deg, handheld shake",
+    "hand": 0.7,
+    "focus": "hero"
+   },
+   "layers": [
+    {
+     "id": "crew",
+     "what": "black gloved hand of the cameraman with a labelled glass, enters from the right edge",
+     "z": 0.6,
+     "box": [
+      0.52,
+      0.44,
+      1.05,
+      0.72
+     ],
+     "sharp": false
+    },
+    {
+     "id": "hero",
+     "what": "the young man, chest up",
+     "z": 1.3,
+     "box": [
+      0.14,
+      0.04,
+      0.92,
+      0.92
+     ],
+     "face": [
+      0.28,
+      0.24,
+      0.76,
+      0.48
+     ]
+    },
+    {
+     "id": "walls",
+     "what": "the same corridor, now soft",
+     "z": 3.5,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "one huge bright doorway at the far end, everything nearer is rim-lit",
+    "colour": "#fff3dc",
+    "ratio": "about 12:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "surprise: mouth a small o"
+    ],
+    [
+     1.6,
+     "flattered: one hand rubs his eye"
+    ],
+    [
+     3.6,
+     "the crew hand pushes in with its own glass"
+    ],
+    [
+     4.4,
+     "his smile freezes"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.25,
+      0.758,
+      0.75,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "glass knock",
+    "cloth"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#1f1615",
+    "#f5ece0",
+    "#a2907a",
+    "#dcbc9f",
+    "#716451"
+   ],
+   "measured": {
+    "zoom": -0.045,
+    "pan": 0.03,
+    "tilt": -0.032,
+    "roll": -2.1,
+    "focus_path": [
+     [
+      0.49,
+      0.54
+     ],
+     [
+      0.53,
+      0.52
+     ],
+     [
+      0.53,
+      0.44
+     ]
+    ],
+    "near_mid_far": [
+     0.42,
+     0.11,
+     0.47
+    ],
+    "brightness": 51,
+    "black": 4,
+    "white": 98
+   }
+  },
+  {
+   "id": "s08",
+   "t": [
+    16.97,
+    20.13
+   ],
+   "job": "Title card built into the room",
+   "place": "white corridor",
+   "camera": {
+    "shot": "Wide symmetrical corridor from the floor",
+    "height": 0.25,
+    "angle": "low, 5 degrees up",
+    "lens": 24,
+    "pitch": 5,
+    "move": "locked off",
+    "hand": 0.2,
+    "focus": "hero"
+   },
+   "layers": [
+    {
+     "id": "floor",
+     "what": "wet-looking tiles with long reflections",
+     "z": 0.8,
+     "box": [
+      0,
+      0.72,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "side",
+     "what": "dark door frames, both sides",
+     "z": 1.2,
+     "box": [
+      0,
+      0,
+      0.16,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "hero",
+     "what": "he walks away, seen from behind",
+     "z": 4.5,
+     "box": [
+      0.34,
+      0.17,
+      0.7,
+      0.7
+     ]
+    },
+    {
+     "id": "title",
+     "what": "three-line title standing in the corridor as solid black letters; he walks in front of the last line",
+     "z": 5.2,
+     "box": [
+      0.18,
+      0.05,
+      0.8,
+      0.72
+     ]
+    },
+    {
+     "id": "door",
+     "what": "blown-out doorway",
+     "z": 7,
+     "box": [
+      0.22,
+      0.06,
+      0.74,
+      0.66
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "one huge bright doorway at the far end, everything nearer is rim-lit",
+    "colour": "#fff3dc",
+    "ratio": "about 12:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "he walks away from us"
+    ],
+    [
+     0.9,
+     "the title lines drop in from above, one per step"
+    ],
+    [
+     2.2,
+     "the last word is half hidden behind his body, so it belongs to the room"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "one low note per title line"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#f7f3ec",
+    "#1d1712",
+    "#3c3126",
+    "#d9cbba",
+    "#a28e7b"
+   ],
+   "measured": {
+    "zoom": -0.011,
+    "pan": 0.009,
+    "tilt": 0.002,
+    "roll": 0.8,
+    "focus_path": [
+     [
+      0.57,
+      0.35
+     ],
+     [
+      0.56,
+      0.37
+     ],
+     [
+      0.56,
+      0.36
+     ]
+    ],
+    "near_mid_far": [
+     0.13,
+     0.43,
+     0.44
+    ],
+    "brightness": 52,
+    "black": 4,
+    "white": 98
+   }
+  },
+  {
+   "id": "s09",
+   "t": [
+    20.13,
+    22.57
+   ],
+   "job": "Hero prop: show the object like a perfume advert",
+   "place": "kitchen counter",
+   "camera": {
+    "shot": "Extreme close-up of a glass",
+    "height": 0.95,
+    "angle": "level with the counter",
+    "lens": 70,
+    "pitch": 0,
+    "move": "slow push in 8 %, focus travels from glass to eyes",
+    "hand": 0.2,
+    "focus": "glass"
+   },
+   "layers": [
+    {
+     "id": "hand",
+     "what": "black mitten hand around the glass",
+     "z": 0.42,
+     "box": [
+      0.04,
+      0.52,
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "id": "glass",
+     "what": "blue glass, water rising inside",
+     "z": 0.45,
+     "box": [
+      0.33,
+      0.34,
+      0.68,
+      0.72
+     ],
+     "glass": 1
+    },
+    {
+     "id": "water",
+     "what": "thin twisting stream from a cloth-wrapped tap",
+     "z": 0.45,
+     "box": [
+      0.42,
+      0,
+      0.62,
+      0.35
+     ]
+    },
+    {
+     "id": "counter",
+     "what": "wet black granite with a mirror image of the glass",
+     "z": 0.4,
+     "box": [
+      0,
+      0.7,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "face",
+     "what": "his face above the rim",
+     "z": 0.95,
+     "box": [
+      0.05,
+      0.0,
+      0.95,
+      0.45
+     ],
+     "sharp": false,
+     "face": [
+      0.08,
+      0.12,
+      0.82,
+      0.42
+     ]
+    },
+    {
+     "id": "kitchen",
+     "what": "warm bokeh discs",
+     "z": 4,
+     "box": [
+      0,
+      0.2,
+      1,
+      0.7
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "soft bright window behind the glass so the liquid glows",
+    "fill": "white bounce from the front",
+    "ratio": "about 14:1",
+    "colour": "#fff2df"
+   },
+   "air": "water drops",
+   "action": [
+    [
+     0,
+     "the stream hits; inside the glass a second, upside-down face appears and grows with the water line"
+    ],
+    [
+     1.2,
+     "the glass overflows, water runs down both sides"
+    ],
+    [
+     1.7,
+     "focus jumps from glass to eyes: he has noticed"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.308,
+      0.758,
+      0.697,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "filling water that rises in pitch",
+    "overflow"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#1a1518",
+    "#efe9de",
+    "#393231",
+    "#adb4ba",
+    "#7b7062"
+   ],
+   "measured": {
+    "zoom": 0.082,
+    "pan": 0.043,
+    "tilt": 0.004,
+    "roll": 0.4,
+    "focus_path": [
+     [
+      0.52,
+      0.34
+     ],
+     [
+      0.61,
+      0.33
+     ],
+     [
+      0.59,
+      0.32
+     ]
+    ],
+    "near_mid_far": [
+     0.15,
+     0.33,
+     0.52
+    ],
+    "brightness": 44,
+    "black": 2,
+    "white": 98
+   }
+  },
+  {
+   "id": "s10",
+   "t": [
+    22.57,
+    34.0
+   ],
+   "job": "One long take: every room asks him for something",
+   "place": "flat: bedroom, study, corridor",
+   "camera": {
+    "shot": "Following shot, 11.4 s without a cut",
+    "height": 1.35,
+    "angle": "level",
+    "lens": 28,
+    "pitch": 0,
+    "move": "one continuous follow: push, pass behind, half orbit, pull back",
+    "hand": 0.7,
+    "focus": "hero"
+   },
+   "layers": [
+    {
+     "id": "wipe",
+     "what": "curtain or door edge crossing close to the lens at every room change",
+     "z": 0.35,
+     "box": [
+      -0.1,
+      0,
+      0.2,
+      1.05
+     ],
+     "sharp": false
+    },
+    {
+     "id": "cap",
+     "what": "back of his green knit cap, out of focus",
+     "z": 0.6,
+     "box": [
+      0.55,
+      0.05,
+      1.1,
+      0.95
+     ],
+     "sharp": false
+    },
+    {
+     "id": "hero",
+     "what": "the young man between the rooms",
+     "z": 1.8,
+     "box": [
+      0.5,
+      0.2,
+      0.92,
+      0.9
+     ],
+     "face": [
+      0.54,
+      0.28,
+      0.88,
+      0.48
+     ]
+    },
+    {
+     "id": "mother",
+     "what": "mother folding clothes / father at a desk in striped light",
+     "z": 2.6,
+     "box": [
+      0.02,
+      0.3,
+      0.52,
+      0.86
+     ],
+     "face": [
+      0.04,
+      0.36,
+      0.4,
+      0.5
+     ]
+    },
+    {
+     "id": "rooms",
+     "what": "each room has its own window and colour",
+     "z": 5,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "each room has one window; stripes of blind shadow over walls and cloth",
+    "colour": "#ffe9c4",
+    "ratio": "about 10:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "bedroom: he asks his mother, she pulls a cap over his hair instead of answering"
+    ],
+    [
+     3.2,
+     "he walks off, camera follows his back through the door; the frame edge wipes the cut"
+    ],
+    [
+     5.0,
+     "study: over his shoulder, small and sharp, the father behind a desk"
+    ],
+    [
+     7.6,
+     "camera swings around him as he leaves"
+    ],
+    [
+     9.4,
+     "corridor again: he stands exactly where he was introduced, older and tired"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.25,
+      0.758,
+      0.75,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "room tone changes at every door",
+    "cap stretch",
+    "clock"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#443a28",
+    "#dabc95",
+    "#a49474",
+    "#1b1913",
+    "#73684d"
+   ],
+   "measured": {
+    "zoom": 0.051,
+    "pan": -0.34,
+    "tilt": 0.103,
+    "roll": -2.9,
+    "focus_path": [
+     [
+      0.51,
+      0.5
+     ],
+     [
+      0.4,
+      0.5
+     ],
+     [
+      0.56,
+      0.5
+     ]
+    ],
+    "near_mid_far": [
+     0.13,
+     0.17,
+     0.7
+    ],
+    "brightness": 50,
+    "black": 5,
+    "white": 95
+   }
+  },
+  {
+   "id": "s11",
+   "t": [
+    34.0,
+    37.53
+   ],
+   "job": "New chapter, new colour: hospital",
+   "place": "hospital corridor, night",
+   "camera": {
+    "shot": "Wide shot, three heads leaning on each other",
+    "height": 0.8,
+    "angle": "level",
+    "lens": 35,
+    "pitch": 0,
+    "move": "push in +4%",
+    "hand": 0.05,
+    "focus": "row"
+   },
+   "layers": [
+    {
+     "id": "floor",
+     "what": "wax-polished dark green floor",
+     "z": 0.9,
+     "box": [
+      0,
+      0.76,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "row",
+     "what": "three people asleep in a row like dominoes; he alone is awake with a glass",
+     "z": 2.2,
+     "box": [
+      0.1,
+      0.33,
+      0.72,
+      0.8
+     ],
+     "face": [
+      0.14,
+      0.4,
+      0.68,
+      0.53
+     ]
+    },
+    {
+     "id": "sign",
+     "what": "quiet please sign",
+     "z": 3.6,
+     "box": [
+      0.53,
+      0.28,
+      0.88,
+      0.38
+     ]
+    },
+    {
+     "id": "doors",
+     "what": "double door with two round windows",
+     "z": 5,
+     "box": [
+      0.72,
+      0.44,
+      0.98,
+      0.76
+     ],
+     "sharp": false
+    },
+    {
+     "id": "nurse",
+     "what": "nurse appears in the light when the door opens",
+     "z": 5,
+     "box": [
+      0.82,
+      0.48,
+      0.96,
+      0.72
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "weak green-tinted ceiling light",
+    "colour": "#b9b48a",
+    "ratio": "about 5:1",
+    "practical": "row of small wall bulbs",
+    "change": "the door opens and a white slab of light runs down the floor to them"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "nobody moves for two full seconds; only his eyes"
+    ],
+    [
+     2.6,
+     "the door opens, light spills, all heads turn"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.233,
+      0.758,
+      0.75,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "tube-light hum",
+    "door"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#262315",
+    "#13140f",
+    "#44371f",
+    "#7b623e",
+    "#ad9879"
+   ],
+   "measured": {
+    "zoom": 0.042,
+    "pan": 0.001,
+    "tilt": 0.006,
+    "roll": -0.3,
+    "focus_path": [
+     [
+      0.54,
+      0.41
+     ],
+     [
+      0.54,
+      0.41
+     ],
+     [
+      0.61,
+      0.39
+     ]
+    ],
+    "near_mid_far": [
+     0.1,
+     0.46,
+     0.44
+    ],
+    "brightness": 21,
+    "black": 2,
+    "white": 89
+   }
+  },
+  {
+   "id": "s12",
+   "t": [
+    37.53,
+    40.6
+   ],
+   "job": "Reveal inside the shot",
+   "place": "hospital ward",
+   "camera": {
+    "shot": "Medium shot, pan to a second person",
+    "height": 1.3,
+    "angle": "level",
+    "lens": 40,
+    "pitch": 0,
+    "move": "pan left 14 %, 9 degrees of roll, then a focus pull",
+    "hand": 0.6,
+    "focus": "brother"
+   },
+   "layers": [
+    {
+     "id": "hero",
+     "what": "he looks to the right, one hand on his heart",
+     "z": 1.5,
+     "box": [
+      0.1,
+      0.18,
+      0.66,
+      0.82
+     ],
+     "face": [
+      0.24,
+      0.29,
+      0.62,
+      0.52
+     ]
+    },
+    {
+     "id": "brother",
+     "what": "older brother crying with joy",
+     "z": 1.3,
+     "box": [
+      0.42,
+      0.24,
+      1.0,
+      0.98
+     ],
+     "face": [
+      0.44,
+      0.36,
+      0.86,
+      0.56
+     ]
+    },
+    {
+     "id": "window",
+     "what": "lit nursery window in the wall",
+     "z": 2.6,
+     "box": [
+      0.22,
+      0.21,
+      0.92,
+      0.64
+     ]
+    },
+    {
+     "id": "baby",
+     "what": "wrapped baby behind the glass",
+     "z": 3.2,
+     "box": [
+      0.18,
+      0.54,
+      0.42,
+      0.61
+     ]
+    }
+   ],
+   "light": {
+    "from": "back right",
+    "key": "weak green-tinted ceiling light",
+    "colour": "#b9b48a",
+    "ratio": "about 5:1",
+    "practical": "the nursery window is the lamp of this shot"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "he turns his head"
+    ],
+    [
+     0.8,
+     "the camera pans to the weeping brother"
+    ],
+    [
+     2.3,
+     "focus drops from the brother to the baby behind the window"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.236,
+      0.758,
+      0.764,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "sob",
+    "soft chime on the focus pull"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#322b19",
+    "#171611",
+    "#9f8e65",
+    "#635736",
+    "#faeedc"
+   ],
+   "measured": {
+    "zoom": -0.005,
+    "pan": 0.137,
+    "tilt": -0.008,
+    "roll": 9.1,
+    "focus_path": [
+     [
+      0.54,
+      0.39
+     ],
+     [
+      0.67,
+      0.41
+     ],
+     [
+      0.49,
+      0.36
+     ]
+    ],
+    "near_mid_far": [
+     0.28,
+     0.07,
+     0.65
+    ],
+    "brightness": 29,
+    "black": 3,
+    "white": 97
+   }
+  },
+  {
+   "id": "s13",
+   "t": [
+    40.6,
+    46.4
+   ],
+   "job": "Fake tenderness",
+   "place": "hospital ward, window",
+   "camera": {
+    "shot": "Two-shot, cheek to cheek",
+    "height": 1.2,
+    "angle": "level, tilting into the hug",
+    "lens": 45,
+    "pitch": 0,
+    "move": "push in 13 % while the horizon rolls 10 degrees with the rocking",
+    "hand": 0.5,
+    "focus": "pair"
+   },
+   "layers": [
+    {
+     "id": "cot",
+     "what": "white cot corner, near and soft",
+     "z": 0.8,
+     "box": [
+      0.52,
+      0.76,
+      1.0,
+      1.02
+     ],
+     "sharp": false
+    },
+    {
+     "id": "pair",
+     "what": "he rocks the baby, a tear on his cheek",
+     "z": 1.5,
+     "box": [
+      0.18,
+      0.2,
+      0.94,
+      0.84
+     ],
+     "face": [
+      0.22,
+      0.36,
+      0.86,
+      0.6
+     ]
+    },
+    {
+     "id": "window",
+     "what": "white curtain glowing in the sun",
+     "z": 3.4,
+     "box": [
+      0,
+      0.08,
+      0.55,
+      0.62
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back left",
+    "key": "sun through a thin curtain, pale cream against dark green",
+    "colour": "#b9b48a",
+    "ratio": "about 9:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "gentle rocking, one breath per second"
+    ],
+    [
+     3,
+     "the head sinks onto the baby"
+    ],
+    [
+     5,
+     "the mask slips: one eye opens"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.25,
+      0.758,
+      0.75,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "lullaby on a music box"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#16140f",
+    "#2e2a1a",
+    "#f7e7d3",
+    "#584527",
+    "#8b7557"
+   ],
+   "measured": {
+    "zoom": 0.127,
+    "pan": -0.061,
+    "tilt": 0.001,
+    "roll": -10.5,
+    "focus_path": [
+     [
+      0.5,
+      0.53
+     ],
+     [
+      0.45,
+      0.49
+     ],
+     [
+      0.44,
+      0.48
+     ]
+    ],
+    "near_mid_far": [
+     0.04,
+     0.24,
+     0.71
+    ],
+    "brightness": 42,
+    "black": 2,
+    "white": 96
+   }
+  },
+  {
+   "id": "s14",
+   "t": [
+    46.4,
+    48.27
+   ],
+   "job": "The audience of the lie",
+   "place": "hospital nursery",
+   "camera": {
+    "shot": "Split frame: baby below, family above",
+    "height": 1.1,
+    "angle": "level",
+    "lens": 50,
+    "pitch": 0,
+    "move": "locked off; the focus pull is the only movement",
+    "hand": 0,
+    "focus": "family"
+   },
+   "layers": [
+    {
+     "id": "baby",
+     "what": "baby held close to the lens",
+     "z": 0.7,
+     "box": [
+      0.18,
+      0.45,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "id": "family",
+     "what": "four relatives behind the glass, each with a blue glass, staring",
+     "z": 2.4,
+     "box": [
+      0,
+      0.2,
+      1.0,
+      0.49
+     ],
+     "face": [
+      0,
+      0.24,
+      1,
+      0.42
+     ]
+    },
+    {
+     "id": "racks",
+     "what": "cots with name cards",
+     "z": 2.0,
+     "box": [
+      0,
+      0.55,
+      1,
+      0.85
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top",
+    "key": "weak green-tinted ceiling light",
+    "colour": "#b9b48a",
+    "ratio": "about 5:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "sharp on the baby, the relatives are four white blurs"
+    ],
+    [
+     0.6,
+     "focus jumps to the relatives"
+    ],
+    [
+     1.0,
+     "nobody moves: half of all frames are frozen on purpose"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.239,
+      0.758,
+      0.756,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "everything stops"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#272619",
+    "#bbb4a0",
+    "#120e0d",
+    "#454437",
+    "#797762"
+   ],
+   "measured": {
+    "zoom": 0.001,
+    "pan": 0.001,
+    "tilt": -0.0,
+    "roll": -0.1,
+    "focus_path": [
+     [
+      0.53,
+      0.53
+     ],
+     [
+      0.49,
+      0.32
+     ],
+     [
+      0.5,
+      0.33
+     ]
+    ],
+    "near_mid_far": [
+     0.09,
+     0.22,
+     0.69
+    ],
+    "brightness": 40,
+    "black": 2,
+    "white": 92
+   }
+  },
+  {
+   "id": "s15",
+   "t": [
+    48.27,
+    49.67
+   ],
+   "job": "Punch: the baby is in on it",
+   "place": "hospital ward, window",
+   "camera": {
+    "shot": "Two-shot",
+    "height": 1.2,
+    "angle": "level",
+    "lens": 45,
+    "pitch": 0,
+    "move": "locked off",
+    "hand": 0.4,
+    "focus": "pair"
+   },
+   "layers": [
+    {
+     "id": "cot",
+     "what": "cot corner",
+     "z": 0.8,
+     "box": [
+      0.58,
+      0.84,
+      1.0,
+      1.02
+     ],
+     "sharp": false
+    },
+    {
+     "id": "pair",
+     "what": "he looks at us, caught; the baby raises one fist and one eye",
+     "z": 1.5,
+     "box": [
+      0.08,
+      0.06,
+      0.94,
+      0.88
+     ],
+     "face": [
+      0.12,
+      0.24,
+      0.88,
+      0.66
+     ]
+    },
+    {
+     "id": "window",
+     "what": "glowing curtain",
+     "z": 3.4,
+     "box": [
+      0,
+      0.04,
+      0.62,
+      0.66
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back left",
+    "key": "weak green-tinted ceiling light",
+    "colour": "#b9b48a",
+    "ratio": "about 9:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "small o of the mouth"
+    ],
+    [
+     0.5,
+     "he grins into the lens"
+    ],
+    [
+     1.2,
+     "head drops out of the frame as the camera shoots up"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "whip"
+   ],
+   "out": "whip up: the picture smears upwards",
+   "palette": [
+    "#16140f",
+    "#f8e7d1",
+    "#392f1c",
+    "#674d2f",
+    "#c6b499"
+   ],
+   "measured": {
+    "zoom": 0.014,
+    "pan": 0.006,
+    "tilt": -0.002,
+    "roll": 0.6,
+    "focus_path": [
+     [
+      0.54,
+      0.42
+     ],
+     [
+      0.54,
+      0.44
+     ],
+     [
+      0.52,
+      0.44
+     ]
+    ],
+    "near_mid_far": [
+     0.04,
+     0.49,
+     0.47
+    ],
+    "brightness": 43,
+    "black": 2,
+    "white": 96
+   }
+  },
+  {
+   "id": "s16",
+   "t": [
+    49.67,
+    50.07
+   ],
+   "job": "Leave the building through the roof",
+   "place": "town from above",
+   "camera": {
+    "shot": "Straight-down aerial, hospital roof with a white cross",
+    "height": 40,
+    "angle": "straight down",
+    "lens": 35,
+    "pitch": 0,
+    "move": "fast rise, eased stop",
+    "hand": 0,
+    "focus": "roof"
+   },
+   "layers": [
+    {
+     "id": "roof",
+     "what": "green roof, white cross",
+     "z": 40,
+     "box": [
+      0.2,
+      0.36,
+      0.82,
+      0.65
+     ]
+    },
+    {
+     "id": "street",
+     "what": "road, ambulance, gardens",
+     "z": 52,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "clean midday sun, small hard shadows",
+    "ratio": "about 8:1",
+    "colour": "#fff6e0"
+   },
+   "air": "none",
+   "action": [
+    [
+     0,
+     "arrive through radial blur, hold half a second so the cross can be read"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "air rush"
+   ],
+   "out": "radial blur",
+   "palette": [
+    "#33301e",
+    "#b09b7c",
+    "#6e6830",
+    "#4c4a28",
+    "#1c1e14"
+   ],
+   "measured": {
+    "zoom": -0.037,
+    "pan": -0.0,
+    "tilt": 0.003,
+    "roll": -0.5,
+    "focus_path": [
+     [
+      0.75,
+      0.24
+     ],
+     [
+      0.6,
+      0.41
+     ],
+     [
+      0.63,
+      0.41
+     ]
+    ],
+    "near_mid_far": [
+     0.28,
+     0.39,
+     0.33
+    ],
+    "brightness": 37,
+    "black": 6,
+    "white": 92
+   },
+   "flat": 1
+  },
+  {
+   "id": "s17",
+   "t": [
+    50.07,
+    50.57
+   ],
+   "job": "Rise",
+   "place": "town from above",
+   "camera": {
+    "shot": "Straight-down aerial, whole quarter",
+    "height": 180,
+    "angle": "straight down",
+    "lens": 35,
+    "pitch": 0,
+    "move": "exponential rise, tilting up towards the horizon",
+    "hand": 0,
+    "focus": "town"
+   },
+   "layers": [
+    {
+     "id": "town",
+     "what": "rows of toy-like houses, one railway line",
+     "z": 180,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "midday sun",
+    "ratio": "about 6:1"
+   },
+   "air": "none",
+   "action": [
+    [
+     0,
+     "radial blur, two sharp frames, radial blur"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "air rush, higher"
+   ],
+   "out": "radial blur",
+   "palette": [
+    "#363119",
+    "#222010",
+    "#4d4627",
+    "#68633d",
+    "#8a8258"
+   ],
+   "measured": {
+    "zoom": -0.051,
+    "pan": -0.004,
+    "tilt": 0.042,
+    "roll": -0.3,
+    "focus_path": [
+     [
+      0.72,
+      0.23
+     ],
+     [
+      0.61,
+      0.44
+     ],
+     [
+      0.77,
+      0.25
+     ]
+    ],
+    "near_mid_far": [
+     0.29,
+     0.47,
+     0.24
+    ],
+    "brightness": 32,
+    "black": 9,
+    "white": 69
+   },
+   "flat": 1
+  },
+  {
+   "id": "s18",
+   "t": [
+    50.57,
+    51.2
+   ],
+   "job": "Time jump written as weather",
+   "place": "town on a hill, mountains behind",
+   "camera": {
+    "shot": "Wide aerial, locked",
+    "height": 120,
+    "angle": "12 degrees down",
+    "lens": 50,
+    "pitch": -12,
+    "move": "locked: every building stays on the same pixel while light and leaves change every three to six frames",
+    "hand": 0,
+    "focus": "title"
+   },
+   "layers": [
+    {
+     "id": "title",
+     "what": "six years later: solid cream letters standing over the town, same light as the town",
+     "z": 90,
+     "box": [
+      0.14,
+      0.33,
+      0.87,
+      0.48
+     ]
+    },
+    {
+     "id": "town",
+     "what": "hillside town",
+     "z": 150,
+     "box": [
+      0,
+      0.46,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "mountains",
+     "what": "snow mountains in haze",
+     "z": 900,
+     "box": [
+      0,
+      0.14,
+      1,
+      0.36
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "the sun of that season",
+    "ratio": "about 7:1",
+    "change": "summer day flips to night: windows glow"
+   },
+   "air": "haze between the ridges",
+   "action": [
+    [
+     0,
+     "summer day flips to night: windows glow"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "one soft tick per season"
+   ],
+   "out": "match cut on the same frame",
+   "palette": [
+    "#eee8db",
+    "#222216",
+    "#413d29",
+    "#69644f",
+    "#928d78"
+   ],
+   "measured": {
+    "zoom": -0.007,
+    "pan": 0.001,
+    "tilt": -0.0,
+    "roll": -0.1,
+    "focus_path": [
+     [
+      0.79,
+      0.26
+     ],
+     [
+      0.64,
+      0.55
+     ],
+     [
+      0.64,
+      0.5
+     ]
+    ],
+    "near_mid_far": [
+     0.27,
+     0.33,
+     0.4
+    ],
+    "brightness": 50,
+    "black": 9,
+    "white": 96
+   }
+  },
+  {
+   "id": "s19",
+   "t": [
+    51.2,
+    51.57
+   ],
+   "job": "keep the frame, change the world",
+   "place": "town on a hill, mountains behind",
+   "camera": {
+    "shot": "Wide aerial, locked",
+    "height": 120,
+    "angle": "12 degrees down",
+    "lens": 50,
+    "pitch": -12,
+    "move": "locked: every building stays on the same pixel while light and leaves change every three to six frames",
+    "hand": 0,
+    "focus": "title"
+   },
+   "layers": [
+    {
+     "id": "title",
+     "what": "six years later: solid cream letters standing over the town, same light as the town",
+     "z": 90,
+     "box": [
+      0.14,
+      0.33,
+      0.87,
+      0.48
+     ]
+    },
+    {
+     "id": "town",
+     "what": "hillside town",
+     "z": 150,
+     "box": [
+      0,
+      0.46,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "mountains",
+     "what": "snow mountains in haze",
+     "z": 900,
+     "box": [
+      0,
+      0.14,
+      1,
+      0.36
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "the sun of that season",
+    "ratio": "about 7:1",
+    "change": "autumn, then night again"
+   },
+   "air": "haze between the ridges",
+   "action": [
+    [
+     0,
+     "autumn, then night again"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "one soft tick per season"
+   ],
+   "out": "match cut on the same frame",
+   "palette": [
+    "#ede3d5",
+    "#2c2817",
+    "#483f29",
+    "#6e6146",
+    "#95886c"
+   ],
+   "measured": {
+    "zoom": -0.006,
+    "pan": 0.0,
+    "tilt": -0.001,
+    "roll": -0.1,
+    "focus_path": [
+     [
+      0.65,
+      0.57
+     ],
+     [
+      0.62,
+      0.56
+     ],
+     [
+      0.63,
+      0.48
+     ]
+    ],
+    "near_mid_far": [
+     0.21,
+     0.33,
+     0.46
+    ],
+    "brightness": 54,
+    "black": 11,
+    "white": 96
+   }
+  },
+  {
+   "id": "s20",
+   "t": [
+    51.57,
+    52.2
+   ],
+   "job": "keep the frame, change the world",
+   "place": "town on a hill, mountains behind",
+   "camera": {
+    "shot": "Wide aerial, locked",
+    "height": 120,
+    "angle": "12 degrees down",
+    "lens": 50,
+    "pitch": -12,
+    "move": "locked: every building stays on the same pixel while light and leaves change every three to six frames",
+    "hand": 0,
+    "focus": "title"
+   },
+   "layers": [
+    {
+     "id": "title",
+     "what": "six years later: solid cream letters standing over the town, same light as the town",
+     "z": 90,
+     "box": [
+      0.14,
+      0.33,
+      0.87,
+      0.48
+     ]
+    },
+    {
+     "id": "town",
+     "what": "hillside town",
+     "z": 150,
+     "box": [
+      0,
+      0.46,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "mountains",
+     "what": "snow mountains in haze",
+     "z": 900,
+     "box": [
+      0,
+      0.14,
+      1,
+      0.36
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "the sun of that season",
+    "ratio": "about 7:1",
+    "change": "snow, then green: six years in 1.6 seconds"
+   },
+   "air": "haze between the ridges",
+   "action": [
+    [
+     0,
+     "snow, then green: six years in 1.6 seconds"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "one soft tick per season"
+   ],
+   "out": "match cut on the same frame",
+   "palette": [
+    "#f5ebe3",
+    "#9f988b",
+    "#dbd3c9",
+    "#bdb4a8",
+    "#82796d"
+   ],
+   "measured": {
+    "zoom": -0.005,
+    "pan": 0.0,
+    "tilt": -0.001,
+    "roll": 0.3,
+    "focus_path": [
+     [
+      0.68,
+      0.54
+     ],
+     [
+      0.62,
+      0.62
+     ],
+     [
+      0.66,
+      0.57
+     ]
+    ],
+    "near_mid_far": [
+     0.2,
+     0.27,
+     0.53
+    ],
+    "brightness": 75,
+    "black": 37,
+    "white": 97
+   }
+  },
+  {
+   "id": "s21",
+   "t": [
+    52.2,
+    53.43
+   ],
+   "job": "Fall into the next scene",
+   "place": "house, balcony, curtain",
+   "camera": {
+    "shot": "Dive from the sky to one window",
+    "height": 12,
+    "angle": "steep, levelling out",
+    "lens": 35,
+    "pitch": 0,
+    "move": "three dives with a short stop between them",
+    "hand": 0,
+    "focus": "house"
+   },
+   "layers": [
+    {
+     "id": "house",
+     "what": "yellow chalet with green shutters",
+     "z": 9,
+     "box": [
+      0.02,
+      0.1,
+      0.9,
+      0.78
+     ]
+    },
+    {
+     "id": "garden",
+     "what": "trees and road",
+     "z": 14,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun on the facade",
+    "ratio": "about 12:1",
+    "colour": "#ffe9b0"
+   },
+   "air": "none",
+   "action": [
+    [
+     0,
+     "dive through motion blur"
+    ],
+    [
+     0.5,
+     "stop on the whole house for a third of a second"
+    ],
+    [
+     0.8,
+     "again: balcony, flowers, curtain"
+    ],
+    [
+     1.1,
+     "the curtain fills the frame and becomes the wall of the next room"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "air rush down",
+    "cloth"
+   ],
+   "out": "the curtain is the wipe",
+   "palette": [
+    "#705f38",
+    "#17150c",
+    "#9b835f",
+    "#d2b28c",
+    "#38321a"
+   ],
+   "measured": {
+    "zoom": 0.143,
+    "pan": 0.014,
+    "tilt": 0.025,
+    "roll": 0.7,
+    "focus_path": [
+     [
+      0.67,
+      0.25
+     ],
+     [
+      0.49,
+      0.48
+     ],
+     [
+      0.63,
+      0.16
+     ]
+    ],
+    "near_mid_far": [
+     0.57,
+     0.21,
+     0.22
+    ],
+    "brightness": 46,
+    "black": 3,
+    "white": 92
+   }
+  },
+  {
+   "id": "s22",
+   "t": [
+    53.43,
+    55.77
+   ],
+   "job": "The hero is now the lazy one",
+   "place": "living room, cream",
+   "camera": {
+    "shot": "Medium shot, he owns the sofa",
+    "height": 1.0,
+    "angle": "level, frontal",
+    "lens": 40,
+    "pitch": 0,
+    "move": "pull out 20 % and tilt down: reveal by distance",
+    "hand": 0.4,
+    "focus": "uncle"
+   },
+   "layers": [
+    {
+     "id": "table",
+     "what": "coffee table top, near",
+     "z": 0.8,
+     "box": [
+      0,
+      0.74,
+      0.95,
+      0.9
+     ]
+    },
+    {
+     "id": "feet",
+     "what": "bare soles towards the lens",
+     "z": 1.1,
+     "box": [
+      0.3,
+      0.62,
+      0.66,
+      0.75
+     ]
+    },
+    {
+     "id": "uncle",
+     "what": "the same man, six years older, beard, slumped",
+     "z": 1.6,
+     "box": [
+      0.24,
+      0.06,
+      0.8,
+      0.78
+     ],
+     "face": [
+      0.36,
+      0.18,
+      0.72,
+      0.4
+     ]
+    },
+    {
+     "id": "glass",
+     "what": "empty blue glass on the arm rest",
+     "z": 1.7,
+     "box": [
+      0.78,
+      0.48,
+      0.88,
+      0.58
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "cream wall with crooked pictures",
+     "z": 3,
+     "box": [
+      0,
+      0,
+      1,
+      0.45
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "hard late sun from a balcony door, cream",
+    "colour": "#ffe3b8",
+    "ratio": "about 6:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "close on his face"
+    ],
+    [
+     0.5,
+     "the camera slides down and back to reveal the throne"
+    ],
+    [
+     1.4,
+     "he calls the child without looking"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.25,
+      0.758,
+      0.75,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "sofa springs",
+    "call"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#c9ae8e",
+    "#2b1913",
+    "#ba8a66",
+    "#563b27",
+    "#f8dec4"
+   ],
+   "measured": {
+    "zoom": -0.199,
+    "pan": 0.035,
+    "tilt": -0.175,
+    "roll": 2.2,
+    "focus_path": [
+     [
+      0.52,
+      0.51
+     ],
+     [
+      0.52,
+      0.4
+     ],
+     [
+      0.51,
+      0.41
+     ]
+    ],
+    "near_mid_far": [
+     0.14,
+     0.38,
+     0.47
+    ],
+    "brightness": 52,
+    "black": 5,
+    "white": 96
+   }
+  },
+  {
+   "id": "s23",
+   "t": [
+    55.77,
+    58.2
+   ],
+   "job": "The new smallest one",
+   "place": "living room, cream",
+   "camera": {
+    "shot": "Close shot at a child’s height",
+    "height": 0.45,
+    "angle": "level with the child",
+    "lens": 40,
+    "pitch": 0,
+    "move": "pull out -8%",
+    "hand": 0.3,
+    "focus": "kid"
+   },
+   "layers": [
+    {
+     "id": "toys",
+     "what": "tiny metal cars on the carpet",
+     "z": 0.7,
+     "box": [
+      0.26,
+      0.82,
+      0.86,
+      0.94
+     ],
+     "sharp": false
+    },
+    {
+     "id": "kid",
+     "what": "small boy with a cape, drinking",
+     "z": 1.1,
+     "box": [
+      0.05,
+      0.18,
+      0.92,
+      0.8
+     ],
+     "face": [
+      0.22,
+      0.3,
+      0.78,
+      0.56
+     ]
+    },
+    {
+     "id": "elders",
+     "what": "grandfather behind a newspaper, uncle: soft shapes",
+     "z": 2.4,
+     "box": [
+      0,
+      0.04,
+      1,
+      0.68
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "hard late sun from a balcony door, cream",
+    "colour": "#ffe3b8",
+    "ratio": "about 6:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "he drinks and looks sideways at the men"
+    ],
+    [
+     1.2,
+     "he lowers the glass, thinks"
+    ],
+    [
+     1.7,
+     "the mouth opens until it is larger than his head"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.25,
+      0.758,
+      0.75,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "sip",
+    "huge call"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#2c1b14",
+    "#f7e6d4",
+    "#baa082",
+    "#513628",
+    "#eccc96"
+   ],
+   "measured": {
+    "zoom": -0.084,
+    "pan": -0.001,
+    "tilt": -0.01,
+    "roll": -0.1,
+    "focus_path": [
+     [
+      0.51,
+      0.51
+     ],
+     [
+      0.51,
+      0.52
+     ],
+     [
+      0.5,
+      0.45
+     ]
+    ],
+    "near_mid_far": [
+     0.09,
+     0.39,
+     0.52
+    ],
+    "brightness": 52,
+    "black": 7,
+    "white": 95
+   }
+  },
+  {
+   "id": "s24",
+   "t": [
+    58.2,
+    59.17
+   ],
+   "job": "Help arrives",
+   "place": "white corridor",
+   "camera": {
+    "shot": "Empty doorway, then a head",
+    "height": 1.3,
+    "angle": "level",
+    "lens": 35,
+    "pitch": 0,
+    "move": "locked off",
+    "hand": 0,
+    "focus": "grandma"
+   },
+   "layers": [
+    {
+     "id": "frame",
+     "what": "dark door frame and cupboard, close",
+     "z": 0.7,
+     "box": [
+      0,
+      0,
+      0.3,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "grandma",
+     "what": "grandmother leans in from behind the frame, body at 30 degrees",
+     "z": 2.0,
+     "box": [
+      0.2,
+      0.31,
+      0.76,
+      0.74
+     ],
+     "face": [
+      0.22,
+      0.36,
+      0.62,
+      0.54
+     ]
+    },
+    {
+     "id": "glow",
+     "what": "white corridor",
+     "z": 6,
+     "box": [
+      0.3,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "one huge bright doorway at the far end, everything nearer is rim-lit",
+    "colour": "#fff3dc",
+    "ratio": "about 12:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "hold on nothing for a third of a second"
+    ],
+    [
+     0.33,
+     "she pops in and stops dead; only the braid keeps swinging"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.356,
+      0.741,
+      0.661,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "slipper stop"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#f8f3ea",
+    "#171412",
+    "#d8cab7",
+    "#ad9b87",
+    "#46372c"
+   ],
+   "measured": {
+    "zoom": -0.0,
+    "pan": 0.001,
+    "tilt": -0.001,
+    "roll": 0.0,
+    "focus_path": [
+     [
+      0.33,
+      0.36
+     ],
+     [
+      0.4,
+      0.45
+     ],
+     [
+      0.4,
+      0.45
+     ]
+    ],
+    "near_mid_far": [
+     0.17,
+     0.25,
+     0.59
+    ],
+    "brightness": 62,
+    "black": 2,
+    "white": 99
+   }
+  },
+  {
+   "id": "s25",
+   "t": [
+    59.17,
+    61.53
+   ],
+   "job": "The accusation",
+   "place": "living room, cream",
+   "camera": {
+    "shot": "Wide three-shot, child near, men far",
+    "height": 0.6,
+    "angle": "low, level",
+    "lens": 30,
+    "pitch": 0,
+    "move": "push in +4%, handheld shake",
+    "hand": 0.4,
+    "focus": "kid"
+   },
+   "layers": [
+    {
+     "id": "carpet",
+     "what": "dark patterned carpet",
+     "z": 0.6,
+     "box": [
+      0,
+      0.8,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "kid",
+     "what": "crying boy near the lens at the left edge",
+     "z": 1.2,
+     "box": [
+      0,
+      0.36,
+      0.5,
+      0.82
+     ],
+     "face": [
+      0,
+      0.4,
+      0.42,
+      0.62
+     ]
+    },
+    {
+     "id": "uncle",
+     "what": "uncle frozen on the sofa",
+     "z": 2.4,
+     "box": [
+      0.7,
+      0.24,
+      1.0,
+      0.68
+     ],
+     "face": [
+      0.76,
+      0.3,
+      1,
+      0.46
+     ]
+    },
+    {
+     "id": "grandpa",
+     "what": "grandfather hides behind the paper",
+     "z": 2.6,
+     "box": [
+      0.28,
+      0.29,
+      0.64,
+      0.6
+     ]
+    },
+    {
+     "id": "room",
+     "what": "corner of the room, three walls visible",
+     "z": 4,
+     "box": [
+      0,
+      0,
+      1,
+      0.6
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "hard late sun from a balcony door, cream",
+    "colour": "#ffe3b8",
+    "ratio": "about 6:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "he rubs his eyes and points"
+    ],
+    [
+     1.2,
+     "one eye checks if it works"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.189,
+      0.758,
+      0.811,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "theatrical sobs"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#2b1911",
+    "#c2a685",
+    "#f4e0c7",
+    "#9f8161",
+    "#795d3e"
+   ],
+   "measured": {
+    "zoom": 0.036,
+    "pan": 0.001,
+    "tilt": 0.011,
+    "roll": 0.9,
+    "focus_path": [
+     [
+      0.48,
+      0.49
+     ],
+     [
+      0.47,
+      0.51
+     ],
+     [
+      0.46,
+      0.53
+     ]
+    ],
+    "near_mid_far": [
+     0.11,
+     0.37,
+     0.52
+    ],
+    "brightness": 47,
+    "black": 7,
+    "white": 95
+   }
+  },
+  {
+   "id": "s26",
+   "t": [
+    61.53,
+    64.57
+   ],
+   "job": "The judge walks in",
+   "place": "living room door",
+   "camera": {
+    "shot": "Full figure walks to the lens and grows",
+    "height": 0.7,
+    "angle": "low, 8 degrees up",
+    "lens": 30,
+    "pitch": 8,
+    "move": "handheld, camera gives way, 5 degrees of roll",
+    "hand": 0.8,
+    "focus": "grandma"
+   },
+   "layers": [
+    {
+     "id": "floor",
+     "what": "sunlit tiles",
+     "z": 0.9,
+     "box": [
+      0,
+      0.84,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "grandma",
+     "what": "grandmother with a stick, marching",
+     "z": 1.8,
+     "box": [
+      0.3,
+      0.06,
+      0.9,
+      0.92
+     ],
+     "face": [
+      0.36,
+      0.18,
+      0.76,
+      0.36
+     ]
+    },
+    {
+     "id": "door",
+     "what": "door frame around her like a picture frame",
+     "z": 2.8,
+     "box": [
+      0.18,
+      0.05,
+      0.86,
+      0.92
+     ]
+    },
+    {
+     "id": "hall",
+     "what": "corridor behind",
+     "z": 5,
+     "box": [
+      0.24,
+      0.1,
+      0.8,
+      0.84
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back left",
+    "key": "she comes out of the bright corridor, face goes from shade to light",
+    "colour": "#ffe3b8",
+    "ratio": "about 6:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "small and dark in the doorway"
+    ],
+    [
+     1.0,
+     "every step makes her a third larger"
+    ],
+    [
+     2.2,
+     "she stops, stick up, taller than the frame of the door"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.4,
+      0.758,
+      0.6,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "stick on tiles, three steps"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#bea486",
+    "#e1c5a5",
+    "#9c7f62",
+    "#77583e",
+    "#f6eadd"
+   ],
+   "measured": {
+    "zoom": 0.03,
+    "pan": 0.139,
+    "tilt": -0.041,
+    "roll": 5.4,
+    "focus_path": [
+     [
+      0.49,
+      0.49
+     ],
+     [
+      0.56,
+      0.49
+     ],
+     [
+      0.6,
+      0.39
+     ]
+    ],
+    "near_mid_far": [
+     0.07,
+     0.6,
+     0.33
+    ],
+    "brightness": 64,
+    "black": 13,
+    "white": 97
+   }
+  },
+  {
+   "id": "s27",
+   "t": [
+    64.57,
+    66.93
+   ],
+   "job": "Reaction, then escape",
+   "place": "living room, cream",
+   "camera": {
+    "shot": "Two-shot on the sofa",
+    "height": 1.0,
+    "angle": "level",
+    "lens": 38,
+    "pitch": 0,
+    "move": "push in 21 %, then a full-width whip pan",
+    "hand": 0.4,
+    "focus": "uncle"
+   },
+   "layers": [
+    {
+     "id": "table",
+     "what": "table edge with blue glasses",
+     "z": 0.8,
+     "box": [
+      0,
+      0.84,
+      0.75,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "grandpa",
+     "what": "grandfather raises the newspaper like a shield",
+     "z": 1.6,
+     "box": [
+      0.0,
+      0.33,
+      0.5,
+      0.88
+     ],
+     "face": [
+      0.08,
+      0.4,
+      0.44,
+      0.54
+     ]
+    },
+    {
+     "id": "uncle",
+     "what": "uncle, wide eyes, leaning away",
+     "z": 1.4,
+     "box": [
+      0.5,
+      0.28,
+      1.0,
+      0.92
+     ],
+     "face": [
+      0.54,
+      0.38,
+      0.9,
+      0.58
+     ]
+    },
+    {
+     "id": "balcony",
+     "what": "balcony door, bird on the rail",
+     "z": 4,
+     "box": [
+      0.12,
+      0.08,
+      0.85,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "hard late sun from a balcony door, cream",
+    "colour": "#ffe3b8",
+    "ratio": "about 6:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "both freeze"
+    ],
+    [
+     1.2,
+     "the newspaper goes up"
+    ],
+    [
+     1.9,
+     "whip pan along her pointing stick to the balcony: a bird looks back"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.197,
+      0.758,
+      0.803,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "paper",
+    "whip",
+    "one bird"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#846543",
+    "#ad8c6b",
+    "#5d3f26",
+    "#d7af87",
+    "#291812"
+   ],
+   "measured": {
+    "zoom": 0.212,
+    "pan": 0.999,
+    "tilt": 0.043,
+    "roll": 1.7,
+    "focus_path": [
+     [
+      0.44,
+      0.52
+     ],
+     [
+      0.51,
+      0.53
+     ],
+     [
+      0.45,
+      0.56
+     ]
+    ],
+    "near_mid_far": [
+     0.32,
+     0.25,
+     0.43
+    ],
+    "brightness": 50,
+    "black": 6,
+    "white": 94
+   }
+  },
+  {
+   "id": "s28",
+   "t": [
+    66.93,
+    72.1
+   ],
+   "job": "The role is handed over",
+   "place": "living room, cream",
+   "camera": {
+    "shot": "Wide stage shot, long table edge in front",
+    "height": 0.9,
+    "angle": "level, frontal",
+    "lens": 30,
+    "pitch": 0,
+    "move": "locked off",
+    "hand": 0.03,
+    "focus": "uncle"
+   },
+   "layers": [
+    {
+     "id": "table",
+     "what": "glossy table, soft, with the reflection of the door",
+     "z": 0.6,
+     "box": [
+      0,
+      0.76,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "kid",
+     "what": "the child takes his seat, wrapped in the cape",
+     "z": 2.6,
+     "box": [
+      0.1,
+      0.32,
+      0.4,
+      0.7
+     ],
+     "face": [
+      0.12,
+      0.36,
+      0.36,
+      0.5
+     ]
+    },
+    {
+     "id": "uncle",
+     "what": "uncle stands up with the empty glasses",
+     "z": 2.4,
+     "box": [
+      0.34,
+      0.14,
+      0.72,
+      0.72
+     ],
+     "face": [
+      0.4,
+      0.2,
+      0.66,
+      0.36
+     ]
+    },
+    {
+     "id": "door",
+     "what": "bright corridor door, right",
+     "z": 5,
+     "box": [
+      0.54,
+      0.26,
+      0.84,
+      0.7
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "hard late sun from a balcony door, cream",
+    "colour": "#ffe3b8",
+    "ratio": "about 6:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "he sits; a long pause"
+    ],
+    [
+     1.5,
+     "he rises slowly, the child slides into the warm seat"
+    ],
+    [
+     3.4,
+     "the child holds out his own glass without looking"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.25,
+      0.758,
+      0.75,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "sofa",
+    "sigh",
+    "glass"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#aa8d6b",
+    "#cfb190",
+    "#886947",
+    "#f6e9da",
+    "#2e1b12"
+   ],
+   "measured": {
+    "zoom": -0.002,
+    "pan": 0.002,
+    "tilt": 0.0,
+    "roll": 0.2,
+    "focus_path": [
+     [
+      0.41,
+      0.44
+     ],
+     [
+      0.49,
+      0.42
+     ],
+     [
+      0.46,
+      0.42
+     ]
+    ],
+    "near_mid_far": [
+     0.11,
+     0.12,
+     0.76
+    ],
+    "brightness": 55,
+    "black": 7,
+    "white": 97
+   }
+  },
+  {
+   "id": "s29",
+   "t": [
+    72.1,
+    76.2
+   ],
+   "job": "Topper: even the cameraman is thirsty",
+   "place": "living room, cream",
+   "camera": {
+    "shot": "Follow from behind, crew hand enters",
+    "height": 1.2,
+    "angle": "level",
+    "lens": 32,
+    "pitch": 0,
+    "move": "follow, then a crash into the mouth",
+    "hand": 0.8,
+    "focus": "uncle"
+   },
+   "layers": [
+    {
+     "id": "crew",
+     "what": "cameraman’s gloved hand with a labelled glass, from the right",
+     "z": 0.5,
+     "box": [
+      0.55,
+      0.42,
+      1.0,
+      0.96
+     ],
+     "sharp": false
+    },
+    {
+     "id": "uncle",
+     "what": "uncle from behind, shoulders fall; then he turns",
+     "z": 1.5,
+     "box": [
+      0.12,
+      0.14,
+      0.66,
+      0.98
+     ]
+    },
+    {
+     "id": "shadow",
+     "what": "his own shadow on the wall beside him",
+     "z": 2.4,
+     "box": [
+      0.72,
+      0.42,
+      1.0,
+      0.7
+     ]
+    },
+    {
+     "id": "floor",
+     "what": "checkered floor in window light",
+     "z": 2.0,
+     "box": [
+      0,
+      0.72,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "hard late sun from a balcony door, cream",
+    "colour": "#ffe3b8",
+    "ratio": "about 6:1"
+   },
+   "air": "dust in the beams",
+   "action": [
+    [
+     0,
+     "he walks away with the glasses"
+    ],
+    [
+     1.0,
+     "the crew glass slides into the frame"
+    ],
+    [
+     2.0,
+     "he turns his head slowly"
+    ],
+    [
+     2.8,
+     "he screams: the camera is pushed into the open mouth"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two or three words",
+     "box": [
+      0.25,
+      0.758,
+      0.75,
+      0.798
+     ]
+    }
+   ],
+   "sound": [
+    "glass tap",
+    "breath",
+    "scream that is cut off"
+   ],
+   "out": "hard cut",
+   "palette": [
+    "#c6a581",
+    "#a9865f",
+    "#f6dec2",
+    "#281614",
+    "#85623a"
+   ],
+   "measured": {
+    "zoom": 0.126,
+    "pan": 0.012,
+    "tilt": -0.02,
+    "roll": -2.7,
+    "focus_path": [
+     [
+      0.43,
+      0.53
+     ],
+     [
+      0.41,
+      0.58
+     ],
+     [
+      0.45,
+      0.42
+     ]
+    ],
+    "near_mid_far": [
+     0.23,
+     0.17,
+     0.61
+    ],
+    "brightness": 55,
+    "black": 5,
+    "white": 96
+   }
+  },
+  {
+   "id": "s30",
+   "t": [
+    76.2,
+    80.1
+   ],
+   "job": "End card inside the joke",
+   "place": "inside the mouth",
+   "camera": {
+    "shot": "Macro: open mouth fills the frame",
+    "height": 1.2,
+    "angle": "level",
+    "lens": 40,
+    "pitch": 0,
+    "move": "locked off",
+    "hand": 0,
+    "focus": "mouth"
+   },
+   "layers": [
+    {
+     "id": "mouth",
+     "what": "frozen open mouth, darkened to a quarter",
+     "z": 0.4,
+     "box": [
+      0.1,
+      0.02,
+      0.98,
+      0.68
+     ]
+    },
+    {
+     "id": "logo",
+     "what": "logo sits on the tongue",
+     "z": 0.35,
+     "box": [
+      0.36,
+      0.4,
+      0.64,
+      0.56
+     ]
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "the scene light, dimmed to 25 %",
+    "ratio": "flat"
+   },
+   "air": "none",
+   "action": [
+    [
+     0,
+     "freeze, darken, logo fades on"
+    ],
+    [
+     1.6,
+     "logo turns to colour once"
+    ],
+    [
+     3.4,
+     "end; 90 % of the frames are a still"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "silence for two seconds"
+   ],
+   "out": "end",
+   "palette": [
+    "#090204",
+    "#332018",
+    "#3c3633",
+    "#22140c",
+    "#bd109a"
+   ],
+   "measured": {
+    "zoom": -0.001,
+    "pan": -0.0,
+    "tilt": -0.001,
+    "roll": 0.0,
+    "focus_path": [
+     [
+      0.5,
+      0.51
+     ],
+     [
+      0.5,
+      0.52
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ],
+    "near_mid_far": [
+     0.57,
+     0.1,
+     0.33
+    ],
+    "brightness": 8,
+    "black": 0,
+    "white": 24
+   },
+   "flat": 1
+  }
+ ]
+}

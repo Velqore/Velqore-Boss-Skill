@@ -1,0 +1,463 @@
+{
+ "title": "Sample 05: toy kingdom story",
+ "credit": "Third-party reel with the mark @ITSKIKOBLOX in the picture. Study of technique only.",
+ "note": "Key shots only; all cuts are in measured.json. Boxes were read off the frames, z is an estimate. Spoken text is not copied.",
+ "frame": {
+  "w": 490,
+  "h": 872,
+  "fps": 30
+ },
+ "look": {
+  "material": "smooth plastic toy bodies with painted faces, real-looking cloth and metal details, stone and cobbles with real roughness",
+  "palette": [
+   "deep blue evening",
+   "lamp orange",
+   "duck yellow for the one small hero"
+  ],
+  "finish": "shallow focus, warm bloom on lamps, fog in the distance",
+  "avoid": "outlines, flat daylight, more than one yellow thing"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    0,
+    1.5
+   ],
+   "job": "hook: two figures and a tiny one between them",
+   "place": "street before the gate",
+   "camera": {
+    "shot": "Wide shot, low",
+    "height": 0.5,
+    "angle": "level",
+    "lens": 28,
+    "pitch": 0,
+    "move": "slow push over cobbles",
+    "hand": 0.2,
+    "focus": "duck"
+   },
+   "layers": [
+    {
+     "id": "near",
+     "what": "plank near the lens",
+     "z": 0.4,
+     "box": [
+      0,
+      0.82,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "boy",
+     "what": "person in a yellow duck suit, from behind",
+     "z": 3,
+     "box": [
+      0.0,
+      0.32,
+      0.28,
+      0.7
+     ]
+    },
+    {
+     "id": "duck",
+     "what": "small duck on the road",
+     "z": 5,
+     "box": [
+      0.4,
+      0.58,
+      0.5,
+      0.65
+     ]
+    },
+    {
+     "id": "soldier",
+     "what": "dark soldier under the arch",
+     "z": 8,
+     "box": [
+      0.44,
+      0.44,
+      0.6,
+      0.6
+     ]
+    },
+    {
+     "id": "gate",
+     "what": "stone gate and evening sky",
+     "z": 14,
+     "box": [
+      0,
+      0,
+      1,
+      0.62
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front right",
+    "key": "warm street lamps against a deep blue evening sky",
+    "colour": "#ffb040",
+    "ratio": "7:1",
+    "pattern": "orange pools on wet cobbles, blue in every shadow"
+   },
+   "action": [
+    [
+     0,
+     "nobody moves, only the grass"
+    ],
+    [
+     0.8,
+     "cut to the soldier"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two words",
+     "box": [
+      0.2,
+      0.7,
+      0.8,
+      0.76
+     ]
+    }
+   ],
+   "sound": [
+    "low wind"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s02",
+   "t": [
+    5,
+    9
+   ],
+   "job": "the face carries the question",
+   "place": "street",
+   "camera": {
+    "shot": "Close-up",
+    "height": 1.5,
+    "angle": "level",
+    "lens": 60,
+    "pitch": 0,
+    "move": "still",
+    "hand": 0.2,
+    "focus": "soldier"
+   },
+   "layers": [
+    {
+     "id": "soldier",
+     "what": "old soldier with a flat cap and grey beard, scar",
+     "z": 1.2,
+     "box": [
+      0.02,
+      0.22,
+      0.98,
+      1
+     ],
+     "face": [
+      0.14,
+      0.32,
+      0.86,
+      0.66
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "lit windows and a red sign, soft",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      0.6
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front right",
+    "key": "warm street lamps against a deep blue evening sky",
+    "colour": "#ffb040",
+    "ratio": "7:1",
+    "pattern": "orange pools on wet cobbles, blue in every shadow"
+   },
+   "action": [
+    [
+     0,
+     "he looks up"
+    ],
+    [
+     1.4,
+     "one eyebrow moves"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two words",
+     "box": [
+      0.14,
+      0.71,
+      0.86,
+      0.77
+     ]
+    }
+   ],
+   "sound": [
+    "voice, close and dry"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s03",
+   "t": [
+    17.5,
+    21
+   ],
+   "job": "the hero answers from the ground",
+   "place": "street",
+   "camera": {
+    "shot": "Close shot at ground height",
+    "height": 0.2,
+    "angle": "slightly high",
+    "lens": 50,
+    "pitch": 0,
+    "move": "still",
+    "hand": 0.2,
+    "focus": "duck"
+   },
+   "layers": [
+    {
+     "id": "grass",
+     "what": "grass blade, soft",
+     "z": 0.25,
+     "box": [
+      0.75,
+      0.5,
+      1,
+      0.9
+     ],
+     "sharp": false
+    },
+    {
+     "id": "duck",
+     "what": "duck in uniform with a red sash",
+     "z": 0.7,
+     "box": [
+      0.18,
+      0.2,
+      0.82,
+      0.86
+     ],
+     "face": [
+      0.24,
+      0.28,
+      0.74,
+      0.5
+     ]
+    },
+    {
+     "id": "stones",
+     "what": "cobbles run into darkness",
+     "z": 2,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front right",
+    "key": "warm street lamps against a deep blue evening sky",
+    "colour": "#ffb040",
+    "ratio": "7:1",
+    "pattern": "orange pools on wet cobbles, blue in every shadow"
+   },
+   "action": [
+    [
+     0,
+     "blinks"
+    ],
+    [
+     1,
+     "says one sentence without moving"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two words",
+     "box": [
+      0.2,
+      0.71,
+      0.8,
+      0.77
+     ]
+    }
+   ],
+   "sound": [
+    "no music"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s04",
+   "t": [
+    40,
+    43
+   ],
+   "job": "the plan",
+   "place": "table in the hall",
+   "camera": {
+    "shot": "Top shot",
+    "height": 1.1,
+    "angle": "straight down",
+    "lens": 50,
+    "pitch": -90,
+    "move": "slides along the map",
+    "hand": 0.1,
+    "focus": "map"
+   },
+   "layers": [
+    {
+     "id": "map",
+     "what": "printed plan of a fortress with a red arrow",
+     "z": 0.9,
+     "box": [
+      0.16,
+      0.26,
+      0.86,
+      0.74
+     ]
+    },
+    {
+     "id": "table",
+     "what": "dark green cloth with other papers",
+     "z": 1,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top left",
+    "key": "candle light",
+    "colour": "#ffcf8a",
+    "ratio": "6:1"
+   },
+   "action": [
+    [
+     0,
+     "a finger or a pointer follows the arrow"
+    ],
+    [
+     1.5,
+     "the next point lights up"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two words",
+     "box": [
+      0.22,
+      0.73,
+      0.78,
+      0.78
+     ]
+    }
+   ],
+   "sound": [
+    "paper"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s05",
+   "t": [
+    110,
+    116
+   ],
+   "job": "the promise is kept",
+   "place": "battlefield, bright haze",
+   "camera": {
+    "shot": "Ground shot, wide lens",
+    "height": 0.15,
+    "angle": "level",
+    "lens": 24,
+    "pitch": 0,
+    "move": "shakes, pulls back with the attack",
+    "hand": 0.2,
+    "focus": "duck"
+   },
+   "layers": [
+    {
+     "id": "claw",
+     "what": "teeth and claws of a stone dragon",
+     "z": 2,
+     "box": [
+      0,
+      0,
+      1,
+      0.6
+     ]
+    },
+    {
+     "id": "duck",
+     "what": "the duck, not moving a step",
+     "z": 1.6,
+     "box": [
+      0.3,
+      0.56,
+      0.46,
+      0.72
+     ]
+    },
+    {
+     "id": "dust",
+     "what": "flying stones and dust",
+     "z": 0.6,
+     "box": [
+      0,
+      0.5,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "yellow storm light",
+    "colour": "#e8d08a",
+    "ratio": "6:1"
+   },
+   "action": [
+    [
+     0,
+     "the beast rears up"
+    ],
+    [
+     2.4,
+     "light bursts from the duck"
+    ],
+    [
+     4,
+     "dust settles, it still stands there"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "music at full height, then nothing"
+   ],
+   "out": "hard cut"
+  }
+ ]
+}

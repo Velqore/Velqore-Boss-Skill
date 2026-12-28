@@ -1,0 +1,21 @@
+{
+ "title": "BOSS ONE: every city has a boss", "dur": 31.4,
+ "note": "cut = [start, end] in take1.mp3 (one acted take: vidIQ dialogue engine, stock voices Brian, Lily, Liam, Zara). at = second in the film. words = [shown word, second in the take]",
+ "lines": [
+  {"id": "n1", "who": "voice", "at": 0.18, "cut": [0.10, 1.40], "words": [["That's", 0.15], ["not", 0.44], ["thunder.", 0.78]]},
+  {"id": "n2", "who": "voice", "at": 1.72, "cut": [1.96, 3.22], "words": [["That's", 2.02], ["not", 2.24], ["the", 2.42], ["subway.", 2.56]]},
+  {"id": "n3", "who": "voice", "at": 3.40, "cut": [3.75, 5.60], "words": [["That...", 3.78], ["is", 4.50], ["the", 4.66], ["BOSS.", 4.90]]},
+  {"id": "e1", "who": "radio", "at": 6.22, "cut": [5.85, 7.98], "words": [["Heavy", 5.88], ["traffic", 6.12], ["on", 6.46], ["42nd", 6.68], ["Street!", 7.38]]},
+  {"id": "d1", "who": "driver", "at": 8.52, "cut": [8.18, 9.42], "words": [["What", 8.21], ["traffic?", 8.70]]},
+  {"id": "n4", "who": "voice", "at": 9.82, "cut": [9.65, 11.97], "words": [["New", 9.70], ["York", 9.90], ["never", 10.20], ["stops", 10.64], ["for", 11.08], ["anyone.", 11.28]]},
+  {"id": "n5", "who": "voice", "at": 12.55, "cut": [12.36, 14.08], "words": [["Except...", 12.41], ["for", 13.08], ["this.", 13.36]]},
+  {"id": "n6", "who": "voice", "at": 14.55, "cut": [14.44, 15.74], "words": [["Carved", 14.48], ["in", 14.84], ["carbon.", 15.06]]},
+  {"id": "n7", "who": "voice", "at": 16.00, "cut": [16.01, 17.18], "words": [["Racing", 16.05], ["green.", 16.54]]},
+  {"id": "n8", "who": "voice", "at": 17.32, "cut": [17.55, 18.76], "words": [["A", 17.60], ["touch", 17.72], ["of", 17.94], ["gold.", 18.14]]},
+  {"id": "e2", "who": "radio", "at": 22.86, "cut": [19.02, 20.14], "words": [["Why", 19.05], ["did", 19.26], ["you", 19.44], ["stop?!", 19.58]]},
+  {"id": "d2", "who": "driver", "at": 24.16, "cut": [20.14, 20.52], "words": [["Um...", 20.16]]},
+  {"id": "d3", "who": "driver", "at": 24.78, "cut": [21.02, 21.98], "words": [["Dadi.", 21.05]]},
+  {"id": "da", "who": "dadi", "at": 25.82, "cut": [22.12, 24.08], "words": [["Arre", 22.15], ["beta!", 22.50], ["Dheere", 23.18], ["chala!", 23.58]]},
+  {"id": "n9", "who": "voice", "at": 28.30, "cut": [24.30, 26.14], "words": [["Every", 24.33], ["city", 24.60], ["has", 24.98], ["a", 25.24], ["boss.", 25.42]]}
+ ]
+}

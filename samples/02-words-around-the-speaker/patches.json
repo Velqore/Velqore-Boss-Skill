@@ -1,0 +1,79 @@
+[
+ {
+  "name": "printed word, cream letters",
+  "t": 5.75,
+  "box": [
+   0.3,
+   0.7,
+   0.75,
+   0.85
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "green polo cloth",
+  "t": 0.05,
+  "box": [
+   0.35,
+   0.58,
+   0.6,
+   0.72
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "brick wall, blurred",
+  "t": 0.05,
+  "box": [
+   0.05,
+   0.1,
+   0.28,
+   0.25
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "contract paper in slanted light",
+  "t": 4.9,
+  "box": [
+   0.1,
+   0.4,
+   0.6,
+   0.56
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "checker accent",
+  "t": 1.6,
+  "box": [
+   0.1,
+   0.62,
+   0.24,
+   0.72
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "glass pill on cloth",
+  "t": 7.05,
+  "box": [
+   0.3,
+   0.57,
+   0.72,
+   0.68
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "paper label",
+  "t": 12.9,
+  "box": [
+   0.02,
+   0.02,
+   0.6,
+   0.2
+  ],
+  "kind": "surface"
+ }
+]

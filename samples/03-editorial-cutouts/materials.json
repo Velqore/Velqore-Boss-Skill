@@ -1,0 +1,178 @@
+[
+ {
+  "name": "cream page",
+  "t": 0.9,
+  "box": [
+   0.05,
+   0.3,
+   0.3,
+   0.42
+  ],
+  "kind": "surface",
+  "lit": "#fbeddc",
+  "shade": "#f9ebda",
+  "light_ratio": 1.0,
+  "warmer_when_lit": 0.0,
+  "grain_size": 0.167,
+  "grain_way": "vertical lines",
+  "grain_strength": 3.5,
+  "gloss": 0.0,
+  "edge_px": 3.1,
+  "outline": 0.011,
+  "ink_share": 0.01
+ },
+ {
+  "name": "black veil",
+  "t": 1.2,
+  "box": [
+   0.4,
+   0.52,
+   0.6,
+   0.7
+  ],
+  "kind": "surface",
+  "lit": "#a09c9b",
+  "shade": "#292a2b",
+  "light_ratio": 14.8,
+  "warmer_when_lit": 1.8,
+  "grain_size": 0.037,
+  "grain_way": "no direction",
+  "grain_strength": 3.6,
+  "gloss": 0.99,
+  "edge_px": 3.0,
+  "outline": 0.021,
+  "ink_share": 0.79
+ },
+ {
+  "name": "orange cloak",
+  "t": 1.2,
+  "box": [
+   0.1,
+   0.78,
+   0.4,
+   0.95
+  ],
+  "kind": "surface",
+  "lit": "#ac4913",
+  "shade": "#4e1f0f",
+  "light_ratio": 5.1,
+  "warmer_when_lit": 27.4,
+  "grain_size": 0.038,
+  "grain_way": "no direction",
+  "grain_strength": 4.4,
+  "gloss": 0.5,
+  "edge_px": 3.9,
+  "outline": 0.051,
+  "ink_share": 0.58
+ },
+ {
+  "name": "key phrase, letters lit from below",
+  "t": 3.7,
+  "box": [
+   0.05,
+   0.19,
+   0.92,
+   0.26
+  ],
+  "kind": "surface",
+  "lit": "#fcedda",
+  "shade": "#bf5526",
+  "light_ratio": 4.9,
+  "warmer_when_lit": -35.2,
+  "grain_size": 0.125,
+  "grain_way": "vertical lines",
+  "grain_strength": 16.8,
+  "gloss": 0.04,
+  "edge_px": 2.5,
+  "outline": 0.002,
+  "ink_share": 0.0
+ },
+ {
+  "name": "gold note",
+  "t": 9.0,
+  "box": [
+   0.3,
+   0.34,
+   0.62,
+   0.58
+  ],
+  "kind": "surface",
+  "lit": "#fcedda",
+  "shade": "#a07856",
+  "light_ratio": 4.0,
+  "warmer_when_lit": -14.1,
+  "grain_size": 0.037,
+  "grain_way": "vertical lines",
+  "grain_strength": 12.5,
+  "gloss": 0.13,
+  "edge_px": 2.5,
+  "outline": 0.004,
+  "ink_share": 0.0
+ },
+ {
+  "name": "soft drop shadow",
+  "t": 1.2,
+  "box": [
+   0.62,
+   0.4,
+   0.8,
+   0.7
+  ],
+  "kind": "surface",
+  "lit": "#f7e9d8",
+  "shade": "#b1a699",
+  "light_ratio": 2.1,
+  "warmer_when_lit": 1.9,
+  "grain_size": 0.111,
+  "grain_way": "vertical lines",
+  "grain_strength": 8.2,
+  "gloss": 0.14,
+  "edge_px": 2.6,
+  "outline": 0.023,
+  "ink_share": 0.16
+ },
+ {
+  "name": "cloud foot",
+  "t": 5.0,
+  "box": [
+   0.1,
+   0.52,
+   0.6,
+   0.66
+  ],
+  "kind": "surface",
+  "lit": "#fbf6f3",
+  "shade": "#7b655b",
+  "light_ratio": 6.5,
+  "warmer_when_lit": -6.9,
+  "grain_size": 0.062,
+  "grain_way": "vertical lines",
+  "grain_strength": 8.5,
+  "gloss": 0.09,
+  "edge_px": 3.2,
+  "outline": 0.003,
+  "ink_share": 0.01
+ },
+ {
+  "name": "white mask on black",
+  "t": 10.9,
+  "box": [
+   0.36,
+   0.12,
+   0.66,
+   0.32
+  ],
+  "kind": "surface",
+  "lit": "#fbfcfd",
+  "shade": "#494b4e",
+  "light_ratio": 13.9,
+  "warmer_when_lit": 1.8,
+  "grain_size": 0.053,
+  "grain_way": "horizontal lines",
+  "grain_strength": 13.7,
+  "gloss": 0.0,
+  "edge_px": 2.4,
+  "outline": 0.005,
+  "ink_share": 0.05
+ }
+]

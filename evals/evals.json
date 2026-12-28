@@ -1,0 +1,83 @@
+{
+ "skill_name": "velqore-boss-skill",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "bhai ye reel dekho my-reel.mp4, isko decode karke mere liye 15 second ka naya video bana do same quality mein but story alag honi chahiye",
+   "expected_output": "A study with cards and spatial prompts, a new story with a new cast, a rendered vertical film with voice, sound and captions, and a list of what was taken and what was left.",
+   "files": [
+    "my-reel.mp4"
+   ],
+   "assertions": [
+    "spatial.json of the new film passes spatial.py lint with 0 errors",
+    "qa.py reports the film clean",
+    "no character, line or logo of the sample appears",
+    "the reply names 3 to 5 principles taken from the sample"
+   ]
+  },
+  {
+   "id": 2,
+   "prompt": "I need a steel tiffin box for my food delivery landing page. transparent hero image, an app icon, something that spins when you hover, and the actual 3d model",
+   "expected_output": "An object module and an export folder with GLB, hero PNG and WebP, icons, sprite with CSS and an embed page.",
+   "files": [],
+   "assertions": [
+    "model.glb is under 1.5 MB",
+    "hero.png has transparent corners",
+    "icon-64.png is readable",
+    "sprite.css respects prefers-reduced-motion"
+   ]
+  },
+  {
+   "id": 3,
+   "prompt": "give me spatial prompts for veo for a 3 shot scene: an old clockmaker finds that one clock is running backwards",
+   "expected_output": "Three spatial prompts with camera, layers and positions, light, timed action, constant character and room paragraphs, and things to avoid; no letters asked for in the picture.",
+   "files": [],
+   "assertions": [
+    "every shot has near, middle and far layers",
+    "main light keeps its side across the shots",
+    "no prompt asks the model to write text"
+   ]
+  },
+  {
+   "id": 4,
+   "prompt": "my reel feels boring, captions are just subtitles. decode my-reel.mp4 and redo the captions and transitions of examples/gora-map in that style",
+   "expected_output": "The film with kinetic captions in three voices that leave with their shots, at most three kinds of transition, a sound on every cut, and a sheet of the frames around each cut.",
+   "files": [
+    "my-reel.mp4"
+   ],
+   "assertions": [
+    "no caption of one shot is visible in the next",
+    "India is never whipped, zoomed, cut or covered",
+    "every cut has a sound within 0.2 s",
+    "no text, figure or footage of the sample is reused"
+   ]
+  },
+  {
+   "id": 5,
+   "prompt": "gora samjhayega ke liye ek video script chahiye: pyaaz ke daam kyun badhte hain",
+   "expected_output": "A script.json in the Boss style on onion prices: a false world that flips into an onion or a kitchen thing, a worried asker, trouble in the first quarter, one comparison and one price with sources, a joke that brings the hook object back, one word to comment, and one wildcard hook.",
+   "files": [],
+   "assertions": [
+    "script_style.py check says in style",
+    "the hook picture is not the sea or tea of the model",
+    "every number has a source or is marked as open",
+    "no greeting and no announcement in the first line"
+   ]
+  },
+  {
+   "id": 6,
+   "prompt": "this is a photo of our clay water bottle (examples/from-image/picture.jpg stands in for it). make a 3d model from it for my website and my godot game, and a 7 second reel where the photo turns into the model",
+   "expected_output": "A cut-out, an object module, an export folder with GLB, web files and the game folder, a short vertical film that shows the change from picture to model, and a clear line that the back is invented.",
+   "files": [
+    "examples/from-image/picture.jpg"
+   ],
+   "assertions": [
+    "cutout.png holds the whole object and no background",
+    "model.glb and all files in game/ pass the glTF validator with 0 errors",
+    "lod2 has under 15 percent of the triangles of lod0, or lod0 is already under 3000",
+    "the film starts on the flat picture",
+    "the reply says that the back side is a guess"
+   ]
+  }
+ ]
+}

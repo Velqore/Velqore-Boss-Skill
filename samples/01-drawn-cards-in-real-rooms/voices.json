@@ -1,0 +1,451 @@
+{
+ "note": "What each line does, with the measured performance. The spoken text itself stays in the video. Music plays underneath, so pitch is approximate.",
+ "loudness_lufs": -14.1,
+ "loudness_range": 4.0,
+ "true_peak_db": 0.2,
+ "tempo_bpm": 90.9,
+ "tempo_confidence": 0.14,
+ "bass_share": 0.2,
+ "speech_share": 0.76,
+ "hits": [
+  0.09,
+  0.89,
+  2.51,
+  4.56,
+  4.79,
+  5.1,
+  6.34,
+  6.89,
+  7.02,
+  7.19,
+  7.49,
+  8.66,
+  8.99,
+  10.06,
+  10.23,
+  10.51,
+  11.27,
+  11.56,
+  11.92,
+  12.09,
+  12.65,
+  12.91,
+  13.19,
+  13.5,
+  15.05,
+  16.05,
+  18.04,
+  18.49,
+  19.11,
+  19.54,
+  21.05,
+  22.48,
+  23.36,
+  23.51,
+  23.87,
+  24.17,
+  24.92,
+  25.45,
+  25.71,
+  26.36,
+  26.62,
+  26.74,
+  26.88,
+  27.56,
+  29.23,
+  29.56,
+  29.71,
+  29.87,
+  30.54,
+  30.86,
+  32.1,
+  32.34,
+  32.93,
+  33.41,
+  34.5,
+  35.33,
+  36.02,
+  38.93,
+  39.41,
+  39.55,
+  45.62,
+  46.56,
+  46.71,
+  47.09,
+  47.22,
+  47.52,
+  48.18,
+  48.84,
+  53.51,
+  53.69,
+  54.65,
+  55.03,
+  55.98,
+  56.26,
+  56.98,
+  57.79,
+  61.46,
+  61.67,
+  61.82,
+  62.86,
+  62.98,
+  63.63,
+  64.07,
+  65.03,
+  65.2,
+  65.69,
+  65.97,
+  66.29,
+  67.29,
+  68.79,
+  69.67,
+  70.83,
+  71.81,
+  72.21,
+  72.38,
+  72.74,
+  74.87,
+  76.59
+ ],
+ "near_silences": [
+  [
+   22.25,
+   22.45
+  ],
+  [
+   25.95,
+   26.35
+  ],
+  [
+   30.35,
+   30.55
+  ],
+  [
+   46.1,
+   46.55
+  ],
+  [
+   47.75,
+   48.2
+  ],
+  [
+   48.55,
+   48.85
+  ],
+  [
+   49.45,
+   49.65
+  ],
+  [
+   76.05,
+   76.6
+  ],
+  [
+   77.8,
+   80.25
+  ]
+ ],
+ "cuts_on_a_hit": 0.14,
+ "lines": [
+  {
+   "t": [
+    0.0,
+    4.94
+   ],
+   "who": "narrator",
+   "does": "Sets up the old days: people had to get up themselves to drink water",
+   "pitch": 116,
+   "range": 10.3,
+   "words_per_second": 3.4,
+   "level_db": -13.6
+  },
+  {
+   "t": [
+    4.94,
+    7.76
+   ],
+   "who": "narrator",
+   "does": "Then the parents made one more child: the solution",
+   "pitch": 90,
+   "range": 5.1,
+   "words_per_second": 3.2,
+   "level_db": -14.1
+  },
+  {
+   "t": [
+    8.84,
+    11.3
+   ],
+   "who": "narrator",
+   "does": "Names the hero, a childhood friend",
+   "pitch": 102,
+   "range": 12.2,
+   "words_per_second": 2.8,
+   "level_db": -14.7
+  },
+  {
+   "t": [
+    11.3,
+    14.36
+   ],
+   "who": "hero",
+   "does": "Flattered that someone films him",
+   "pitch": 287,
+   "range": 18.0,
+   "words_per_second": 2.6,
+   "level_db": -12.9
+  },
+  {
+   "t": [
+    14.36,
+    15.98
+   ],
+   "who": "hero",
+   "does": "Offers the cameraman a glass, then sees he must fetch it",
+   "pitch": 165,
+   "range": 11.2,
+   "words_per_second": 3.7,
+   "level_db": -12.7
+  },
+  {
+   "t": [
+    17.84,
+    20.06
+   ],
+   "who": "narrator",
+   "does": "Asks how old he really is",
+   "pitch": 107,
+   "range": 12.5,
+   "words_per_second": 2.7,
+   "level_db": -13.9
+  },
+  {
+   "t": [
+    20.06,
+    22.24
+   ],
+   "who": "narrator",
+   "does": "Calls his age a matter of dispute",
+   "pitch": 116,
+   "range": 8.3,
+   "words_per_second": 3.7,
+   "level_db": -14.7
+  },
+  {
+   "t": [
+    22.24,
+    24.62
+   ],
+   "who": "hero",
+   "does": "Asks his mother to let him go on a trip",
+   "pitch": 110,
+   "range": 22.8,
+   "words_per_second": 2.5,
+   "level_db": -14.9
+  },
+  {
+   "t": [
+    24.62,
+    25.9
+   ],
+   "who": "mother",
+   "does": "Mother: you are still small",
+   "pitch": 140,
+   "range": 10.9,
+   "words_per_second": 3.1,
+   "level_db": -14.3
+  },
+  {
+   "t": [
+    27.36,
+    28.8
+   ],
+   "who": "father",
+   "does": "Father: so big already",
+   "pitch": 107,
+   "range": 6.9,
+   "words_per_second": 2.8,
+   "level_db": -12.5
+  },
+  {
+   "t": [
+    28.8,
+    30.26
+   ],
+   "who": "father",
+   "does": "Father: when will you get a job",
+   "pitch": 118,
+   "range": 7.8,
+   "words_per_second": 2.1,
+   "level_db": -13.3
+  },
+  {
+   "t": [
+    30.26,
+    32.38
+   ],
+   "who": "father",
+   "does": "Narrator: walking from one room to the next",
+   "pitch": 123,
+   "range": 7.5,
+   "words_per_second": 3.8,
+   "level_db": -13.4
+  },
+  {
+   "t": [
+    32.38,
+    33.6
+   ],
+   "who": "narrator",
+   "does": "he has grown up (swear word)",
+   "pitch": 90,
+   "range": 10.1,
+   "words_per_second": 4.1,
+   "level_db": -13.9
+  },
+  {
+   "t": [
+    34.14,
+    37.28
+   ],
+   "who": "narrator",
+   "does": "Today his life will change",
+   "pitch": 94,
+   "range": 7.3,
+   "words_per_second": 2.5,
+   "level_db": -13.8
+  },
+  {
+   "t": [
+    37.28,
+    40.42
+   ],
+   "who": "narrator",
+   "does": "His elder brother has a son",
+   "pitch": 97,
+   "range": 8.5,
+   "words_per_second": 3.2,
+   "level_db": -15.3
+  },
+  {
+   "t": [
+    40.42,
+    42.56
+   ],
+   "who": "hero",
+   "does": "Tells the baby to grow up fast",
+   "pitch": 99,
+   "range": 5.2,
+   "words_per_second": 2.8,
+   "level_db": -15.0
+  },
+  {
+   "t": [
+    42.56,
+    45.02
+   ],
+   "who": "narrator",
+   "does": "You may think he loves children",
+   "pitch": 102,
+   "range": 14.2,
+   "words_per_second": 4.1,
+   "level_db": -13.5
+  },
+  {
+   "t": [
+    45.56,
+    46.08
+   ],
+   "who": "narrator",
+   "does": "No (one swear word)",
+   "pitch": 84,
+   "range": 2.6,
+   "words_per_second": 1.9,
+   "level_db": -12.6
+  },
+  {
+   "t": [
+    46.08,
+    47.68
+   ],
+   "who": "narrator",
+   "does": "He has found his replacement",
+   "pitch": 87,
+   "range": 4.4,
+   "words_per_second": 2.5,
+   "level_db": -16.2
+  },
+  {
+   "t": [
+    53.5,
+    55.7
+   ],
+   "who": "hero, six years older",
+   "does": "Orders the child to bring water",
+   "pitch": 178,
+   "range": 23.8,
+   "words_per_second": 1.8,
+   "level_db": -14.3
+  },
+  {
+   "t": [
+    57.75,
+    64.26
+   ],
+   "who": "child",
+   "does": "Child screams for grandmother, she storms in and scolds",
+   "pitch": 354,
+   "range": 15.9,
+   "words_per_second": 1.4,
+   "level_db": -14.8
+  },
+  {
+   "t": [
+    64.26,
+    66.68
+   ],
+   "who": "grandmother",
+   "does": "Grandmother: he makes a small child work",
+   "pitch": 261,
+   "range": 15.8,
+   "words_per_second": 2.5,
+   "level_db": -15.6
+  },
+  {
+   "t": [
+    68.28,
+    71.98
+   ],
+   "who": "child",
+   "does": "Child: since you are going anyway, one for me too",
+   "pitch": 260,
+   "range": 14.4,
+   "words_per_second": 2.2,
+   "level_db": -13.3
+  },
+  {
+   "t": [
+    71.98,
+    73.52
+   ],
+   "who": "child",
+   "does": "Cameraman: one for me too",
+   "pitch": 123,
+   "range": 14.4,
+   "words_per_second": 1.9,
+   "level_db": -14.3
+  },
+  {
+   "t": [
+    73.52,
+    75.94
+   ],
+   "who": "narrator",
+   "does": "Screams at the cameraman",
+   "pitch": 189,
+   "range": 12.2,
+   "words_per_second": 2.1,
+   "level_db": -11.2
+  }
+ ]
+}

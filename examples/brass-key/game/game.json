@@ -1,0 +1,31 @@
+{
+ "size_m": [
+  0.0384,
+  0.0934,
+  0.0092
+ ],
+ "pivot": "centre of the base",
+ "up": "y",
+ "levels": {
+  "lod0": {
+   "triangles": 31688,
+   "draw_calls": 2,
+   "kb": 571
+  },
+  "lod1": {
+   "triangles": 11090,
+   "draw_calls": 2,
+   "kb": 209
+  },
+  "lod2": {
+   "triangles": 2534,
+   "draw_calls": 2,
+   "kb": 58
+  },
+  "collider": {
+   "triangles": 64,
+   "draw_calls": 0,
+   "kb": 4
+  }
+ }
+}

@@ -1,0 +1,4 @@
+/* spins on hover, stands still for people who ask for less motion */
+.spin{width:240px;height:240px;background:url(sprite.webp) 0 0/5760px 240px no-repeat}
+@media (prefers-reduced-motion:no-preference){.spin:hover,.spin:focus-visible{animation:spin 1.6s steps(24) infinite}}
+@keyframes spin{to{background-position:-5760px 0}}

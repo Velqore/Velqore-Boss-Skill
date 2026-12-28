@@ -1,0 +1,25 @@
+{
+ "object": "cutting-chai.js",
+ "triangles": 26584,
+ "materials": 4,
+ "size": [
+  0.582,
+  0.861,
+  0.582
+ ],
+ "rig": "studio",
+ "background": "#1d2a24",
+ "files": {
+  "hero.png": "1023.9 KB",
+  "hero.webp": "87.4 KB",
+  "icon-192.png": "33.2 KB",
+  "icon-512.png": "141.4 KB",
+  "icon-64.png": "6.4 KB",
+  "model.glb": "1234.5 KB",
+  "og.jpg": "22.7 KB",
+  "sprite.css": "0.3 KB",
+  "sprite.webp": "114.5 KB",
+  "turntable.mp4": "130.8 KB",
+  "turntable.webm": "217 KB"
+ }
+}

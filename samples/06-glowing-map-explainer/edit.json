@@ -1,0 +1,98 @@
+[
+ {
+  "t": 0.0,
+  "what": "start",
+  "bass": {
+   "db_over_usual": 5.7,
+   "offset": 0.21
+  },
+  "highs": {
+   "db_over_usual": 10.8,
+   "offset": 0.16
+  },
+  "sides": {
+   "db_over_usual": -1.2,
+   "offset": 0.1
+  }
+ },
+ {
+  "t": 3.17,
+  "what": "cut to shot 2",
+  "bass": {
+   "db_over_usual": 5.7,
+   "offset": 0.11
+  },
+  "highs": {
+   "db_over_usual": 15.1,
+   "offset": 0.16
+  },
+  "sides": {
+   "db_over_usual": 12.3,
+   "offset": 0.21
+  }
+ },
+ {
+  "t": 3.64,
+  "what": "cut to shot 3",
+  "bass": {
+   "db_over_usual": 7.1,
+   "offset": -0.01
+  },
+  "highs": {
+   "db_over_usual": 17.0,
+   "offset": 0.13
+  },
+  "sides": {
+   "db_over_usual": 13.4,
+   "offset": -0.03
+  }
+ },
+ {
+  "t": 18.18,
+  "what": "cut to shot 4",
+  "bass": {
+   "db_over_usual": 7.0,
+   "offset": -0.17
+  },
+  "highs": {
+   "db_over_usual": 8.1,
+   "offset": -0.12
+  },
+  "sides": {
+   "db_over_usual": 9.2,
+   "offset": -0.12
+  }
+ },
+ {
+  "t": 35.8,
+  "what": "cut to shot 5",
+  "bass": {
+   "db_over_usual": 6.2,
+   "offset": 0.18
+  },
+  "highs": {
+   "db_over_usual": 12.8,
+   "offset": 0.19
+  },
+  "sides": {
+   "db_over_usual": 7.1,
+   "offset": 0.11
+  }
+ },
+ {
+  "t": 54.45,
+  "what": "cut to shot 6",
+  "bass": {
+   "db_over_usual": 6.1,
+   "offset": 0.21
+  },
+  "highs": {
+   "db_over_usual": 18.2,
+   "offset": 0.06
+  },
+  "sides": {
+   "db_over_usual": 4.4,
+   "offset": 0.2
+  }
+ }
+]

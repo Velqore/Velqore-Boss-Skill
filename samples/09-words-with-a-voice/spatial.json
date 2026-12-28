@@ -1,0 +1,203 @@
+{
+ "title": "Sample 09: words with a voice",
+ "credit": "Third-party reel of an actor reading a love letter at a \"Letters Live\" evening, with moving words. Voice, picture and letter belong to their owners. Study of technique only.",
+ "note": "Key shots only; all cuts are in measured.json. Boxes were read off the frames, z is an estimate. Spoken text is not copied.",
+ "frame": {
+  "w": 716,
+  "h": 1280,
+  "fps": 30
+ },
+ "look": {
+  "material": "stage footage on pure black, thin white letters with a soft glow",
+  "palette": [
+   "black",
+   "white",
+   "skin"
+  ],
+  "finish": "soft glow, no colour",
+  "avoid": "any second effect"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    0,
+    15
+   ],
+   "job": "one man, one letter",
+   "place": "dark stage",
+   "camera": {
+    "shot": "Medium wide",
+    "height": 1.5,
+    "angle": "level",
+    "lens": 70,
+    "pitch": 0,
+    "move": "still",
+    "hand": 0.05,
+    "focus": "man"
+   },
+   "layers": [
+    {
+     "id": "desk",
+     "what": "lectern with a white sign, microphone",
+     "z": 3,
+     "box": [
+      0.12,
+      0.54,
+      0.8,
+      0.72
+     ]
+    },
+    {
+     "id": "man",
+     "what": "reader in a dark jacket",
+     "z": 3.4,
+     "box": [
+      0.28,
+      0.3,
+      0.72,
+      0.6
+     ],
+     "face": [
+      0.4,
+      0.32,
+      0.56,
+      0.42
+     ]
+    },
+    {
+     "id": "dark",
+     "what": "black",
+     "z": 9,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front right",
+    "key": "one stage light on a man in the dark",
+    "colour": "#ffe2c0",
+    "ratio": "16:1",
+    "pattern": "face and shirt only, the rest is black"
+   },
+   "action": [
+    [
+     0,
+     "he looks down at the page"
+    ],
+    [
+     1,
+     "first words light up"
+    ],
+    [
+     13,
+     "a pause without any text"
+    ]
+   ],
+   "text": [
+    {
+     "say": "a line in small capitals",
+     "box": [
+      0.18,
+      0.44,
+      0.82,
+      0.52
+     ]
+    }
+   ],
+   "sound": [
+    "voice, room, nothing else"
+   ],
+   "out": "hard cut",
+   "flat": true
+  },
+  {
+   "id": "s02",
+   "t": [
+    15,
+    32
+   ],
+   "job": "closer when it gets private",
+   "place": "dark stage",
+   "camera": {
+    "shot": "Medium close-up",
+    "height": 1.5,
+    "angle": "level",
+    "lens": 110,
+    "pitch": 0,
+    "move": "still",
+    "hand": 0.05,
+    "focus": "man"
+   },
+   "layers": [
+    {
+     "id": "man",
+     "what": "the same man, head and shoulders",
+     "z": 2,
+     "box": [
+      0.18,
+      0.28,
+      0.88,
+      0.7
+     ],
+     "face": [
+      0.36,
+      0.3,
+      0.66,
+      0.48
+     ]
+    },
+    {
+     "id": "dark",
+     "what": "black",
+     "z": 9,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front right",
+    "key": "one stage light on a man in the dark",
+    "colour": "#ffe2c0",
+    "ratio": "16:1",
+    "pattern": "face and shirt only, the rest is black"
+   },
+   "action": [
+    [
+     0,
+     "words now stand left of him, then across his chest"
+    ],
+    [
+     9,
+     "the longest line of the film"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two lines",
+     "box": [
+      0.05,
+      0.53,
+      0.95,
+      0.6
+     ]
+    }
+   ],
+   "sound": [
+    "one soft pad"
+   ],
+   "out": "hard cut",
+   "flat": true
+  }
+ ]
+}

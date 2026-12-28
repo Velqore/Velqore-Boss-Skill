@@ -1,0 +1,398 @@
+{
+ "loudness_lufs": -14.2,
+ "loudness_range": 3.6,
+ "true_peak_db": -0.5,
+ "tempo_bpm": 85.7,
+ "tempo_confidence": 0.2,
+ "bass_share": 0.19,
+ "speech_share": 0.86,
+ "hits": [
+  0.06,
+  2.6,
+  2.85,
+  3.38,
+  4.15,
+  4.47,
+  5.65,
+  6.35,
+  6.96,
+  7.68,
+  9.44,
+  9.7,
+  10.21,
+  10.75,
+  11.02,
+  11.72,
+  12.77,
+  13.21,
+  13.81,
+  15.3
+ ],
+ "near_silences": [
+  [
+   16.7,
+   18.65
+  ]
+ ],
+ "cuts_on_a_hit": 0.78,
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 5.1,
+   "voice": {
+    "pitch": 102,
+    "low": 82,
+    "high": 136,
+    "range_semitones": 8.7,
+    "level_db": -13.3,
+    "body": 4833
+   },
+   "words_per_second": 3.3
+  },
+  {
+   "start": 5.1,
+   "end": 10.7,
+   "voice": {
+    "pitch": 107,
+    "low": 81,
+    "high": 139,
+    "range_semitones": 9.3,
+    "level_db": -13.7,
+    "body": 5040
+   },
+   "words_per_second": 3.0
+  },
+  {
+   "start": 10.7,
+   "end": 15.74,
+   "voice": {
+    "pitch": 93,
+    "low": 81,
+    "high": 137,
+    "range_semitones": 9.1,
+    "level_db": -14.8,
+    "body": 5060
+   },
+   "words_per_second": 3.2
+  },
+  {
+   "start": 15.74,
+   "end": 16.16,
+   "voice": {
+    "pitch": 115,
+    "low": 75,
+    "high": 154,
+    "range_semitones": 12.4,
+    "level_db": -18.4,
+    "body": 4880
+   },
+   "words_per_second": 2.4
+  }
+ ],
+ "events": [
+  {
+   "t": 0.05,
+   "event": "figure rises",
+   "low": {
+    "db_over_usual": 16.3,
+    "offset": 0.09
+   },
+   "high": {
+    "db_over_usual": 19.0,
+    "offset": 0.13
+   },
+   "side": {
+    "db_over_usual": 12.8,
+    "offset": 0.1
+   }
+  },
+  {
+   "t": 1.05,
+   "event": "AURA rises",
+   "low": {
+    "db_over_usual": 5.5,
+    "offset": -0.18
+   },
+   "high": {
+    "db_over_usual": 1.1,
+    "offset": 0.2
+   },
+   "side": {
+    "db_over_usual": 5.5,
+    "offset": -0.07
+   }
+  },
+  {
+   "t": 1.75,
+   "event": "cut to 2",
+   "low": {
+    "db_over_usual": 20.1,
+    "offset": 0.0
+   },
+   "high": {
+    "db_over_usual": 20.9,
+    "offset": 0.15
+   },
+   "side": {
+    "db_over_usual": 15.7,
+    "offset": 0.0
+   }
+  },
+  {
+   "t": 2.8,
+   "event": "THE TIMELINE",
+   "low": {
+    "db_over_usual": 5.5,
+    "offset": 0.21
+   },
+   "high": {
+    "db_over_usual": 18.2,
+    "offset": 0.07
+   },
+   "side": {
+    "db_over_usual": 4.2,
+    "offset": -0.11
+   }
+  },
+  {
+   "t": 4.13,
+   "event": "slide cut",
+   "low": {
+    "db_over_usual": 4.3,
+    "offset": -0.13
+   },
+   "high": {
+    "db_over_usual": 20.9,
+    "offset": 0.15
+   },
+   "side": {
+    "db_over_usual": 4.1,
+    "offset": 0.12
+   }
+  },
+  {
+   "t": 5.0,
+   "event": "under control",
+   "low": {
+    "db_over_usual": 9.1,
+    "offset": -0.04
+   },
+   "high": {
+    "db_over_usual": 19.3,
+    "offset": 0.17
+   },
+   "side": {
+    "db_over_usual": 9.8,
+    "offset": 0.18
+   }
+  },
+  {
+   "t": 5.7,
+   "event": "whip up cut",
+   "low": {
+    "db_over_usual": 16.7,
+    "offset": 0.03
+   },
+   "high": {
+    "db_over_usual": 12.8,
+    "offset": -0.01
+   },
+   "side": {
+    "db_over_usual": 16.0,
+    "offset": 0.03
+   }
+  },
+  {
+   "t": 6.6,
+   "event": "grid spins",
+   "low": {
+    "db_over_usual": 5.7,
+    "offset": 0.06
+   },
+   "high": {
+    "db_over_usual": 14.8,
+    "offset": -0.09
+   },
+   "side": {
+    "db_over_usual": 2.0,
+    "offset": -0.17
+   }
+  },
+  {
+   "t": 6.95,
+   "event": "screen swaps",
+   "low": {
+    "db_over_usual": 11.5,
+    "offset": 0.17
+   },
+   "high": {
+    "db_over_usual": 14.1,
+    "offset": 0.21
+   },
+   "side": {
+    "db_over_usual": 2.9,
+    "offset": 0.18
+   }
+  },
+  {
+   "t": 7.68,
+   "event": "cut",
+   "low": {
+    "db_over_usual": 13.9,
+    "offset": 0.15
+   },
+   "high": {
+    "db_over_usual": 17.4,
+    "offset": 0.16
+   },
+   "side": {
+    "db_over_usual": 3.3,
+    "offset": -0.13
+   }
+  },
+  {
+   "t": 8.8,
+   "event": "it's moment",
+   "low": {
+    "db_over_usual": 6.2,
+    "offset": -0.08
+   },
+   "high": {
+    "db_over_usual": 18.5,
+    "offset": 0.03
+   },
+   "side": {
+    "db_over_usual": 2.3,
+    "offset": -0.06
+   }
+  },
+  {
+   "t": 9.48,
+   "event": "light to dark",
+   "low": {
+    "db_over_usual": 10.9,
+    "offset": 0.08
+   },
+   "high": {
+    "db_over_usual": 13.0,
+    "offset": 0.07
+   },
+   "side": {
+    "db_over_usual": 4.7,
+    "offset": 0.04
+   }
+  },
+  {
+   "t": 10.75,
+   "event": "without forcing it",
+   "low": {
+    "db_over_usual": 7.4,
+    "offset": 0.17
+   },
+   "high": {
+    "db_over_usual": 18.7,
+    "offset": 0.08
+   },
+   "side": {
+    "db_over_usual": 6.9,
+    "offset": -0.04
+   }
+  },
+  {
+   "t": 11.0,
+   "event": "glow builds",
+   "low": {
+    "db_over_usual": 7.9,
+    "offset": -0.08
+   },
+   "high": {
+    "db_over_usual": 17.2,
+    "offset": -0.03
+   },
+   "side": {
+    "db_over_usual": 5.6,
+    "offset": -0.18
+   }
+  },
+  {
+   "t": 11.74,
+   "event": "dark to light",
+   "low": {
+    "db_over_usual": 10.1,
+    "offset": 0.09
+   },
+   "high": {
+    "db_over_usual": 20.5,
+    "offset": 0.07
+   },
+   "side": {
+    "db_over_usual": 1.0,
+    "offset": 0.17
+   }
+  },
+  {
+   "t": 13.9,
+   "event": "split screen",
+   "low": {
+    "db_over_usual": 16.2,
+    "offset": -0.01
+   },
+   "high": {
+    "db_over_usual": 17.9,
+    "offset": 0.15
+   },
+   "side": {
+    "db_over_usual": 11.8,
+    "offset": -0.01
+   }
+  },
+  {
+   "t": 14.4,
+   "event": "DECISION",
+   "low": {
+    "db_over_usual": 6.2,
+    "offset": 0.09
+   },
+   "high": {
+    "db_over_usual": 20.9,
+    "offset": -0.08
+   },
+   "side": {
+    "db_over_usual": 2.2,
+    "offset": 0.11
+   }
+  },
+  {
+   "t": 16.2,
+   "event": "end card",
+   "low": {
+    "db_over_usual": 23.4,
+    "offset": -0.18
+   },
+   "high": {
+    "db_over_usual": 22.0,
+    "offset": -0.08
+   },
+   "side": {
+    "db_over_usual": 5.1,
+    "offset": -0.09
+   }
+  },
+  {
+   "t": 16.8,
+   "event": "comment",
+   "low": {
+    "db_over_usual": 72.8,
+    "offset": -0.14
+   },
+   "high": {
+    "db_over_usual": 29.1,
+    "offset": -0.14
+   },
+   "side": {
+    "db_over_usual": 80.4,
+    "offset": -0.15
+   }
+  }
+ ]
+}

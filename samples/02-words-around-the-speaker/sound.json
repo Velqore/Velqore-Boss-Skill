@@ -1,0 +1,370 @@
+{
+ "loudness_lufs": -14.2,
+ "loudness_range": 2.3,
+ "true_peak_db": -0.9,
+ "tempo_bpm": 127.7,
+ "tempo_confidence": 0.21,
+ "bass_share": 0.17,
+ "speech_share": 0.96,
+ "hits": [
+  0.68,
+  3.08,
+  3.57,
+  3.73,
+  5.13,
+  5.6,
+  6.22,
+  6.47,
+  6.77,
+  6.99,
+  7.19,
+  7.34,
+  10.07,
+  10.45,
+  11.38,
+  11.96
+ ],
+ "near_silences": [],
+ "cuts_on_a_hit": 0.33,
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.5,
+   "voice": {
+    "pitch": 136,
+    "low": 98,
+    "high": 477,
+    "range_semitones": 27.4,
+    "level_db": -13.8,
+    "body": 4279
+   },
+   "words_per_second": 4.0
+  },
+  {
+   "start": 2.52,
+   "end": 5.02,
+   "voice": {
+    "pitch": 132,
+    "low": 108,
+    "high": 212,
+    "range_semitones": 11.7,
+    "level_db": -12.3,
+    "body": 3909
+   },
+   "words_per_second": 5.2
+  },
+  {
+   "start": 5.18,
+   "end": 7.4,
+   "voice": {
+    "pitch": 111,
+    "low": 104,
+    "high": 160,
+    "range_semitones": 7.5,
+    "level_db": -13.1,
+    "body": 4223
+   },
+   "words_per_second": 4.5
+  },
+  {
+   "start": 7.54,
+   "end": 10.12,
+   "voice": {
+    "pitch": 122,
+    "low": 108,
+    "high": 146,
+    "range_semitones": 5.2,
+    "level_db": -13.6,
+    "body": 3955
+   },
+   "words_per_second": 5.4
+  },
+  {
+   "start": 10.26,
+   "end": 13.4,
+   "voice": {
+    "pitch": 129,
+    "low": 88,
+    "high": 259,
+    "range_semitones": 18.8,
+    "level_db": -14.4,
+    "body": 3969
+   },
+   "words_per_second": 4.5
+  }
+ ],
+ "events": [
+  {
+   "t": 0.07,
+   "event": "ring + big word",
+   "low": {
+    "db_over_usual": 12.7,
+    "offset": -0.01
+   },
+   "high": {
+    "db_over_usual": 22.2,
+    "offset": 0.14
+   },
+   "side": {
+    "db_over_usual": 10.2,
+    "offset": 0.17
+   }
+  },
+  {
+   "t": 0.6,
+   "event": "dot dissolve",
+   "low": {
+    "db_over_usual": 7.1,
+    "offset": 0.2
+   },
+   "high": {
+    "db_over_usual": 20.4,
+    "offset": 0.03
+   },
+   "side": {
+    "db_over_usual": 8.2,
+    "offset": -0.07
+   }
+  },
+  {
+   "t": 0.95,
+   "event": "card slides in",
+   "low": {
+    "db_over_usual": 10.1,
+    "offset": -0.06
+   },
+   "high": {
+    "db_over_usual": 5.5,
+    "offset": -0.04
+   },
+   "side": {
+    "db_over_usual": 5.7,
+    "offset": -0.13
+   }
+  },
+  {
+   "t": 1.95,
+   "event": "2nd card",
+   "low": {
+    "db_over_usual": 1.8,
+    "offset": -0.03
+   },
+   "high": {
+    "db_over_usual": 15.9,
+    "offset": 0.0
+   },
+   "side": {
+    "db_over_usual": 8.5,
+    "offset": -0.1
+   }
+  },
+  {
+   "t": 2.56,
+   "event": "cut to desk",
+   "low": {
+    "db_over_usual": 10.0,
+    "offset": -0.08
+   },
+   "high": {
+    "db_over_usual": 16.4,
+    "offset": 0.16
+   },
+   "side": {
+    "db_over_usual": 0.3,
+    "offset": -0.18
+   }
+  },
+  {
+   "t": 3.0,
+   "event": "desk settles",
+   "low": {
+    "db_over_usual": 15.7,
+    "offset": -0.03
+   },
+   "high": {
+    "db_over_usual": 18.3,
+    "offset": -0.17
+   },
+   "side": {
+    "db_over_usual": 3.7,
+    "offset": 0.04
+   }
+  },
+  {
+   "t": 3.78,
+   "event": "camera tilts",
+   "low": {
+    "db_over_usual": 13.6,
+    "offset": -0.01
+   },
+   "high": {
+    "db_over_usual": 16.1,
+    "offset": -0.03
+   },
+   "side": {
+    "db_over_usual": 5.6,
+    "offset": -0.15
+   }
+  },
+  {
+   "t": 4.5,
+   "event": "word written",
+   "low": {
+    "db_over_usual": 7.7,
+    "offset": 0.2
+   },
+   "high": {
+    "db_over_usual": 21.0,
+    "offset": 0.2
+   },
+   "side": {
+    "db_over_usual": 2.1,
+    "offset": -0.08
+   }
+  },
+  {
+   "t": 5.12,
+   "event": "cut back",
+   "low": {
+    "db_over_usual": 9.8,
+    "offset": -0.01
+   },
+   "high": {
+    "db_over_usual": 30.4,
+    "offset": 0.03
+   },
+   "side": {
+    "db_over_usual": 6.1,
+    "offset": -0.03
+   }
+  },
+  {
+   "t": 5.5,
+   "event": "ABILITY lands",
+   "low": {
+    "db_over_usual": 7.3,
+    "offset": 0.21
+   },
+   "high": {
+    "db_over_usual": 15.4,
+    "offset": 0.0
+   },
+   "side": {
+    "db_over_usual": 4.4,
+    "offset": 0.03
+   }
+  },
+  {
+   "t": 7.52,
+   "event": "cut in letterbox",
+   "low": {
+    "db_over_usual": 11.3,
+    "offset": -0.17
+   },
+   "high": {
+    "db_over_usual": 14.7,
+    "offset": -0.17
+   },
+   "side": {
+    "db_over_usual": 3.6,
+    "offset": -0.03
+   }
+  },
+  {
+   "t": 8.8,
+   "event": "bars open",
+   "low": {
+    "db_over_usual": 14.4,
+    "offset": 0.18
+   },
+   "high": {
+    "db_over_usual": 11.9,
+    "offset": -0.18
+   },
+   "side": {
+    "db_over_usual": 10.4,
+    "offset": 0.08
+   }
+  },
+  {
+   "t": 10.05,
+   "event": "cut back",
+   "low": {
+    "db_over_usual": 13.8,
+    "offset": 0.16
+   },
+   "high": {
+    "db_over_usual": 8.8,
+    "offset": 0.04
+   },
+   "side": {
+    "db_over_usual": 3.4,
+    "offset": 0.19
+   }
+  },
+  {
+   "t": 10.45,
+   "event": "HEATING spark",
+   "low": {
+    "db_over_usual": 12.3,
+    "offset": -0.14
+   },
+   "high": {
+    "db_over_usual": 18.6,
+    "offset": -0.07
+   },
+   "side": {
+    "db_over_usual": 6.1,
+    "offset": -0.16
+   }
+  },
+  {
+   "t": 11.2,
+   "event": "COOLING spark",
+   "low": {
+    "db_over_usual": 5.1,
+    "offset": -0.13
+   },
+   "high": {
+    "db_over_usual": 9.1,
+    "offset": 0.16
+   },
+   "side": {
+    "db_over_usual": 3.4,
+    "offset": 0.15
+   }
+  },
+  {
+   "t": 11.5,
+   "event": "ring",
+   "low": {
+    "db_over_usual": 10.2,
+    "offset": 0.04
+   },
+   "high": {
+    "db_over_usual": 10.6,
+    "offset": 0.08
+   },
+   "side": {
+    "db_over_usual": 3.8,
+    "offset": 0.16
+   }
+  },
+  {
+   "t": 11.8,
+   "event": "labels",
+   "low": {
+    "db_over_usual": 10.4,
+    "offset": 0.19
+   },
+   "high": {
+    "db_over_usual": 12.5,
+    "offset": 0.04
+   },
+   "side": {
+    "db_over_usual": 4.0,
+    "offset": -0.14
+   }
+  }
+ ]
+}

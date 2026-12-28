@@ -1,0 +1,90 @@
+[
+ {
+  "name": "cream page",
+  "t": 0.9,
+  "box": [
+   0.05,
+   0.3,
+   0.3,
+   0.42
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "black veil",
+  "t": 1.2,
+  "box": [
+   0.4,
+   0.52,
+   0.6,
+   0.7
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "orange cloak",
+  "t": 1.2,
+  "box": [
+   0.1,
+   0.78,
+   0.4,
+   0.95
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "key phrase, letters lit from below",
+  "t": 3.7,
+  "box": [
+   0.05,
+   0.19,
+   0.92,
+   0.26
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "gold note",
+  "t": 9.0,
+  "box": [
+   0.3,
+   0.34,
+   0.62,
+   0.58
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "soft drop shadow",
+  "t": 1.2,
+  "box": [
+   0.62,
+   0.4,
+   0.8,
+   0.7
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "cloud foot",
+  "t": 5.0,
+  "box": [
+   0.1,
+   0.52,
+   0.6,
+   0.66
+  ],
+  "kind": "surface"
+ },
+ {
+  "name": "white mask on black",
+  "t": 10.9,
+  "box": [
+   0.36,
+   0.12,
+   0.66,
+   0.32
+  ],
+  "kind": "surface"
+ }
+]

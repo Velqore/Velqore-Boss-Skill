@@ -1,0 +1,18 @@
+{
+  "name": "velqore-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frame-exact 3D film, object and web-asset engine: three.js drawn in a headless browser, piped to ffmpeg",
+  "scripts": {
+    "still": "node run.js still",
+    "render": "node run.js render"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.0.0",
+    "@fontsource/baloo-2": "^5.0.0",
+    "@fontsource/barlow-condensed": "^5.0.0",
+    "@fontsource/kalam": "^5.3.1",
+    "meshoptimizer": "^0.22.0",
+    "three": "0.170.0"
+  }
+}

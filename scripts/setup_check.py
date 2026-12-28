@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+"""See what is installed and what each missing piece would give you.   python3 setup_check.py"""
+import importlib.util as u, os, shutil, subprocess
+H = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); ok = lambda b, n, w, fix: print(('ok      ' if b else 'MISSING ') + f'{n:22s}{w}' + ('' if b else f'\n        -> {fix}')); mod = lambda m: u.find_spec(m) is not None
+for n, w, f in (('ffmpeg', 'everything', 'apt-get install ffmpeg / brew install ffmpeg'), ('node', 'drawing films and objects', 'install Node 20 or newer')): ok(shutil.which(n), n, w, f)
+for m, p, w in (('numpy', 'numpy', 'everything'), ('cv2', 'opencv-python-headless', 'decoding video and materials'), ('scipy', 'scipy', 'sound'), ('soundfile', 'soundfile', 'voice and sound'), ('edge_tts', 'edge-tts', 'free voices (needs internet)'), ('parselmouth', 'praat-parselmouth', 'performance of voices'), ('faster_whisper', 'faster-whisper', 'reading the words of a sample'), ('onnxruntime', 'onnxruntime', 'depth maps')): ok(mod(m), p, w, f'pip install {p}')
+ok(os.path.isdir(H + '/engine/node_modules/three'), 'engine packages', 'drawing', 'cd engine && npm install'); pw = subprocess.run(['node', '-e', "try{require('playwright')}catch{require('playwright-core')}"], capture_output=True).returncode == 0 if shutil.which('node') else False; ok(pw, 'playwright', 'the browser that draws', 'npm i -g playwright && npx playwright install chromium')
+d = os.environ.get('DEPTH_ONNX', ''); ok(os.path.exists(d), 'depth model', 'near/mid/far in decoded shots (optional)', 'download onnx/model_quantized.onnx from huggingface.co/onnx-community/depth-anything-v2-small (Apache-2.0, 27 MB) and set DEPTH_ONNX to its path')
+c = os.environ.get('CUTOUT_ONNX', ''); ok(os.path.exists(c), 'cut-out model', 'pictures to 3D from busy photos (optional)', 'download onnx/model.onnx from huggingface.co/onnx-community/BiRefNet_lite-ONNX (MIT, 225 MB) and set CUTOUT_ONNX to its path')

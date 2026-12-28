@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Dadi ki Chaabi: a tiny game</title>
+<style>
+  html,body{margin:0;height:100%;background:#1d2a24;overflow:hidden;touch-action:none;font:700 18px/1.4 system-ui,sans-serif;color:#fff4dc}
+  canvas{position:absolute;inset:0;width:100%;height:100%}
+  #hud{position:absolute;inset:16px 20px auto;display:flex;justify-content:space-between;font-size:22px;text-shadow:0 2px 6px #0008}
+  #card{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:24px;background:#0f1713b0}
+  #card[hidden]{display:none}#card h1{margin:0;font-size:clamp(30px,8vw,54px);line-height:1.1;color:#ffc62e}#card p{margin:0;max-width:22em}
+  button{font:inherit;padding:14px 30px;border:0;border-radius:14px;background:#ffc62e;color:#1d1408;cursor:pointer}button:focus-visible{outline:4px solid #5fe3ff}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="hud" aria-live="polite"><span id="score">0</span><span id="lives"></span></div>
+<div id="card"><h1 id="title">Dadi ki Chaabi</h1><p id="msg">Catch the falling keys in the chai glass. Move with your finger, the mouse or the arrow keys. Three misses and Dadi is locked out.</p><button id="go">Play</button></div>
+<script type="module">
+// The two models come straight out of studio/export.js --game: real metres, pivot on the ground, one light copy per distance.
+import * as THREE from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const $ = id => document.getElementById(id), r = new THREE.WebGLRenderer({ antialias: true }); r.setPixelRatio(Math.min(devicePixelRatio, 2)); r.toneMapping = THREE.ACESFilmicToneMapping; r.shadowMap.enabled = true; document.body.prepend(r.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x2c4438); scene.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), .04).texture; scene.environmentIntensity = .7; const cam = new THREE.PerspectiveCamera(32, 1, .01, 10), sun = new THREE.DirectionalLight(0xffe2b8, 3); sun.position.set(-.4, .9, .5); sun.castShadow = true; Object.assign(sun.shadow.camera, { left: -.4, right: .4, top: .4, bottom: -.4, near: .1, far: 2 }); sun.shadow.mapSize.set(1024, 1024); scene.add(sun);
+const table = new THREE.Mesh(new THREE.BoxGeometry(2, .02, .5), new THREE.MeshStandardMaterial({ color: 0x8a5a33, roughness: .7 })); table.position.y = -.01; table.receiveShadow = true; scene.add(table);
+const load = f => new GLTFLoader().loadAsync('assets/' + f).then(g => { g.scene.traverse(o => { if (o.isMesh) o.castShadow = true; }); return g.scene; }), [glass, keyA, keyB] = await Promise.all([load('glass.glb'), load('key.glb'), load('key-far.glb')]); scene.add(glass);
+const lod = () => { const l = new THREE.LOD(); [[keyA, 0], [keyB, .95]].forEach(([m, d]) => { const c = m.clone(); c.position.y = -.045; l.addLevel(c, d); }); return l; }, keys = Array.from({ length: 6 }, () => { const k = lod(); k.visible = false; scene.add(k); return k; });
+const R = .034, TOP = .085, S = { on: false, score: 0, lives: 3, next: 0, t: 0, x: 0, want: 0, bump: 0 }, half = () => Math.min(.24, .30 * cam.aspect), held = new Set();
+const hud = () => { $('score').textContent = 'Keys: ' + S.score; $('lives').textContent = '♥'.repeat(S.lives); }, start = () => { Object.assign(S, { on: true, score: 0, lives: 3, next: .3, t: 0, x: 0, want: 0 }); keys.forEach(k => { k.visible = false; }); $('card').hidden = true; hud(); }, end = () => { S.on = false; $('title').textContent = S.score + ' keys!'; $('msg').textContent = S.score > 14 ? 'Dadi is proud. Extra biscuit for you.' : 'Dadi is still outside. One more try?'; $('go').textContent = 'Play again'; $('card').hidden = false; $('go').focus(); };
+$('go').onclick = start; addEventListener('pointermove', e => { S.want = ((e.clientX / innerWidth) * 2 - 1) * half(); }); addEventListener('keydown', e => held.add(e.key)); addEventListener('keyup', e => held.delete(e.key));
+function step(dt) {
+  if (S.on) { S.t += dt; const k = (held.has('ArrowRight') ? 1 : 0) - (held.has('ArrowLeft') ? 1 : 0); if (k) S.want = S.x + k * .06; S.want = Math.max(-half(), Math.min(half(), S.want)); S.x += (S.want - S.x) * Math.min(1, dt * 14); S.next -= dt;
+    if (S.next < 0) { const f = keys.find(q => !q.visible); if (f) { f.visible = true; f.position.set((Math.random() * 2 - 1) * half() * .92, .62, 0); f.userData = { v: .10, spin: (Math.random() - .5) * 7 }; } S.next = Math.max(.42, 1.15 - S.t * .018); }
+    for (const q of keys) if (q.visible) { q.userData.v += dt * (.30 + S.t * .006); q.position.y -= q.userData.v * dt; q.rotation.z += q.userData.spin * dt; q.rotation.y += 2 * dt; if (q.position.y < TOP && q.position.y > TOP - .05 && Math.abs(q.position.x - S.x) < R) { q.visible = false; S.score++; S.bump = 1; hud(); } else if (q.position.y < .01) { q.visible = false; S.lives--; hud(); if (S.lives < 1) { end(); break; } } } }
+  S.bump *= Math.exp(-dt * 9); glass.position.x = S.x; glass.scale.set(1 + .12 * S.bump, 1 - .12 * S.bump, 1 + .12 * S.bump); glass.rotation.z = (S.x - S.want) * 1.6;
+}
+const size = () => { r.setSize(innerWidth, innerHeight, false); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); const d = cam.aspect < 1 ? 1.12 : .98; cam.position.set(0, .42, d); cam.lookAt(0, .24, 0); }; addEventListener('resize', size); size(); hud(); let last = performance.now(); r.setAnimationLoop(now => { step(Math.min(.05, (now - last) / 1000)); last = now; r.render(scene, cam); }); window.game = { S, keys, step, start, info: r.info };
+</script>
+</body>
+</html>

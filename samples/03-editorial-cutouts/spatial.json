@@ -1,0 +1,1003 @@
+{
+ "title": "Sample 03 editorial cutouts",
+ "credit": "Third-party reel, saved as \"Comment (XML) to get the project file. This Alight Motion edit breaks down a smooth before-after\". Mark seen in the picture: \"feather frames (by marvix.motion)\". Study of technique only.",
+ "note": "Boxes were read off frame grids, z is metres from the lens and is an estimate for flat graphics. Spoken text is not copied; \"say\" only describes the amount of text.",
+ "frame": {
+  "w": 720,
+  "h": 1280,
+  "fps": 30
+ },
+ "look": {
+  "material": "cut-out renders and photos on a cream page, like a printed magazine; thin technical marks around them",
+  "palette": [
+   "cream #fdeedd covers 62-82 % of the picture",
+   "black objects",
+   "orange-red #e8450e for one phrase per shot and one detail of the object"
+  ],
+  "finish": "no grain, soft shadows, clouds at the foot of figures hide the cut edge",
+  "avoid": "more than one accent colour, busy backgrounds, two objects of the same importance"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    0,
+    1.73
+   ],
+   "job": "hook: a strange proud figure on an empty page",
+   "place": "cream page",
+   "camera": {
+    "shot": "Medium close shot of a cut-out",
+    "height": 1.4,
+    "angle": "level",
+    "lens": 60,
+    "pitch": 0,
+    "move": "the page flies up 0.49 of a frame in 5 frames, then drifts -2 % until the cut",
+    "hand": 0.2,
+    "focus": "king"
+   },
+   "layers": [
+    {
+     "id": "small",
+     "what": "four lines of tiny text, blurred until frame 8",
+     "z": 0.9,
+     "box": [
+      0.58,
+      0.86,
+      0.9,
+      0.94
+     ]
+    },
+    {
+     "id": "king",
+     "what": "black veiled figure with a crown, orange cloak",
+     "z": 1.5,
+     "box": [
+      0.0,
+      0.32,
+      0.72,
+      1
+     ],
+     "face": [
+      0.45,
+      0.48,
+      0.66,
+      0.72
+     ]
+    },
+    {
+     "id": "box",
+     "what": "dashed selection frame with eight handles",
+     "z": 1.6,
+     "box": [
+      0.12,
+      0.43,
+      0.86,
+      0.75
+     ]
+    },
+    {
+     "id": "ground",
+     "what": "plain cream page",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top left",
+    "key": "soft studio light",
+    "colour": "#fdeedd",
+    "ratio": "3:1",
+    "pattern": "one soft drop shadow to the lower right of every object"
+   },
+   "action": [
+    [
+     0,
+     "everything rises from below, blurred along the way"
+    ],
+    [
+     0.13,
+     "small words appear one after another"
+    ],
+    [
+     1.02,
+     "the key word climbs out of a mist, letter by letter"
+    ],
+    [
+     1.35,
+     "a small slanted word closes the line"
+    ]
+   ],
+   "text": [
+    {
+     "say": "small line, key word",
+     "box": [
+      0.22,
+      0.17,
+      0.7,
+      0.27
+     ]
+    }
+   ],
+   "sound": [
+    "thump and air on frame 1"
+   ],
+   "out": "hard cut on the bass",
+   "flat": true
+  },
+  {
+   "id": "s02",
+   "t": [
+    1.73,
+    4.13
+   ],
+   "job": "a character for the job",
+   "place": "cream page",
+   "camera": {
+    "shot": "Medium shot",
+    "height": 1.4,
+    "angle": "level",
+    "lens": 50,
+    "pitch": 0,
+    "move": "push in +12 %, slides in from the right",
+    "hand": 0.2,
+    "focus": "robot"
+   },
+   "layers": [
+    {
+     "id": "blocks",
+     "what": "coloured timeline blocks, near and soft",
+     "z": 0.6,
+     "box": [
+      0,
+      0.68,
+      0.95,
+      0.94
+     ],
+     "sharp": false
+    },
+    {
+     "id": "robot",
+     "what": "person in a hoodie with an editing console for a head, pen in the hand",
+     "z": 1.5,
+     "box": [
+      0.05,
+      0.4,
+      1,
+      1
+     ],
+     "face": [
+      0.22,
+      0.4,
+      0.75,
+      0.58
+     ]
+    },
+    {
+     "id": "ground",
+     "what": "plain cream page",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top left",
+    "key": "soft studio light",
+    "colour": "#fdeedd",
+    "ratio": "3:1",
+    "pattern": "one soft drop shadow to the lower right of every object"
+   },
+   "action": [
+    [
+     0,
+     "the figure rises with the blocks"
+    ],
+    [
+     0.1,
+     "first line, word by word"
+    ],
+    [
+     1.0,
+     "the key phrase in capitals, 3 times larger"
+    ],
+    [
+     1.8,
+     "handwriting overlaps its foot"
+    ]
+   ],
+   "text": [
+    {
+     "say": "three voices: small, big, hand",
+     "box": [
+      0.05,
+      0.16,
+      0.92,
+      0.28
+     ]
+    }
+   ],
+   "sound": [
+    "flick on the key phrase"
+   ],
+   "out": "whole page slides left",
+   "flat": true
+  },
+  {
+   "id": "s03",
+   "t": [
+    4.13,
+    5.7
+   ],
+   "job": "calm after the storm",
+   "place": "cream page",
+   "camera": {
+    "shot": "Full figure",
+    "height": 1.5,
+    "angle": "level",
+    "lens": 50,
+    "pitch": 0,
+    "move": "page slides in from the right and slows down",
+    "hand": 0.2,
+    "focus": "spartan"
+   },
+   "layers": [
+    {
+     "id": "cloud",
+     "what": "clouds over the lower third",
+     "z": 0.9,
+     "box": [
+      0,
+      0.52,
+      1,
+      0.75
+     ],
+     "sharp": false
+    },
+    {
+     "id": "spartan",
+     "what": "ancient warrior with spear and shield",
+     "z": 1.8,
+     "box": [
+      0.05,
+      0.12,
+      1,
+      0.65
+     ],
+     "face": [
+      0.4,
+      0.17,
+      0.6,
+      0.36
+     ]
+    },
+    {
+     "id": "ground",
+     "what": "plain cream page",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top left",
+    "key": "soft studio light",
+    "colour": "#fdeedd",
+    "ratio": "3:1",
+    "pattern": "one soft drop shadow to the lower right of every object"
+   },
+   "action": [
+    [
+     0.1,
+     "handwritten words, one by one"
+    ],
+    [
+     0.85,
+     "the key phrase rises out of the cloud"
+    ],
+    [
+     1.3,
+     "the page speeds up, upwards, into the next picture"
+    ]
+   ],
+   "text": [
+    {
+     "say": "hand first, then big",
+     "box": [
+      0.05,
+      0.66,
+      0.9,
+      0.77
+     ]
+    }
+   ],
+   "sound": [
+    "air"
+   ],
+   "out": "whip up",
+   "flat": true
+  },
+  {
+   "id": "s04",
+   "t": [
+    5.7,
+    6.87
+   ],
+   "job": "the problem inside a phone",
+   "place": "grid page",
+   "camera": {
+    "shot": "Phone, frontal",
+    "height": 1.2,
+    "angle": "level",
+    "lens": 60,
+    "pitch": 0,
+    "move": "arrives from below, stops, then the page turns 60 degrees around the phone",
+    "hand": 0.2,
+    "focus": "phone"
+   },
+   "layers": [
+    {
+     "id": "phone",
+     "what": "phone with a talking head",
+     "z": 1.2,
+     "box": [
+      0.3,
+      0.3,
+      0.7,
+      0.76
+     ],
+     "face": [
+      0.42,
+      0.38,
+      0.6,
+      0.54
+     ]
+    },
+    {
+     "id": "plate",
+     "what": "square of thin grid lines with labels on its sides",
+     "z": 1.4,
+     "box": [
+      0.08,
+      0.24,
+      0.92,
+      0.86
+     ]
+    },
+    {
+     "id": "ground",
+     "what": "plain cream page",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top left",
+    "key": "even light",
+    "colour": "#fdeedd",
+    "ratio": "3:1",
+    "pattern": "one soft drop shadow to the lower right of every object"
+   },
+   "action": [
+    [
+     0,
+     "the page decelerates"
+    ],
+    [
+     0.15,
+     "two words with loose, uneven baselines"
+    ],
+    [
+     0.6,
+     "the plate turns, the words are dragged along the circle"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two uneven words",
+     "box": [
+      0.24,
+      0.75,
+      0.75,
+      0.82
+     ]
+    }
+   ],
+   "sound": [
+    "whoosh with the turn"
+   ],
+   "out": "the phone screen changes during the turn",
+   "flat": true
+  },
+  {
+   "id": "s05",
+   "t": [
+    6.87,
+    7.67
+   ],
+   "job": "the solution, same phone",
+   "place": "grid page",
+   "camera": {
+    "shot": "Phone, frontal",
+    "height": 1.2,
+    "angle": "level",
+    "lens": 60,
+    "pitch": 0,
+    "move": "the turn comes to rest",
+    "hand": 0.2,
+    "focus": "phone"
+   },
+   "layers": [
+    {
+     "id": "phone",
+     "what": "the same phone, now a tidy feed",
+     "z": 1.2,
+     "box": [
+      0.27,
+      0.22,
+      0.75,
+      0.78
+     ]
+    },
+    {
+     "id": "plate",
+     "what": "the grid comes to rest straight",
+     "z": 1.4,
+     "box": [
+      0.0,
+      0.2,
+      1,
+      0.86
+     ]
+    },
+    {
+     "id": "ground",
+     "what": "plain cream page",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top left",
+    "key": "even light",
+    "colour": "#fdeedd",
+    "ratio": "3:1",
+    "pattern": "one soft drop shadow to the lower right of every object"
+   },
+   "action": [
+    [
+     0,
+     "the words finish their circle and stand straight"
+    ],
+    [
+     0.3,
+     "the last word is handwriting in the accent colour"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two small words and one in handwriting",
+     "box": [
+      0.17,
+      0.82,
+      0.88,
+      0.88
+     ]
+    }
+   ],
+   "sound": [
+    "soft click"
+   ],
+   "out": "hard cut",
+   "flat": true,
+   "why": "Turn and swap hide the edit: the eye follows the rotation, not the screen."
+  },
+  {
+   "id": "s06",
+   "t": [
+    7.67,
+    9.47
+   ],
+   "job": "one beautiful object for one idea",
+   "place": "cream page with a layout grid",
+   "camera": {
+    "shot": "Object, frontal",
+    "height": 1.2,
+    "angle": "level",
+    "lens": 70,
+    "pitch": 0,
+    "move": "pull out -37 %",
+    "hand": 0.2,
+    "focus": "note"
+   },
+   "layers": [
+    {
+     "id": "flowers",
+     "what": "old botanical flowers creep in from three corners",
+     "z": 0.7,
+     "box": [
+      0,
+      0.0,
+      0.35,
+      0.36
+     ],
+     "sharp": false
+    },
+    {
+     "id": "note",
+     "what": "polished gold music note",
+     "z": 1.3,
+     "box": [
+      0.25,
+      0.25,
+      0.66,
+      0.55
+     ]
+    },
+    {
+     "id": "player",
+     "what": "hairline player with a moving waveform",
+     "z": 1.4,
+     "box": [
+      0.24,
+      0.55,
+      0.76,
+      0.61
+     ]
+    },
+    {
+     "id": "ground",
+     "what": "plain cream page",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top left",
+    "key": "studio light with bright panels in the gold",
+    "colour": "#fdeedd",
+    "ratio": "3:1",
+    "pattern": "one soft drop shadow to the lower right of every object"
+   },
+   "action": [
+    [
+     0,
+     "the camera backs off, flowers grow into the free space"
+    ],
+    [
+     0.2,
+     "small line, word by word"
+    ],
+    [
+     1.0,
+     "the key phrase"
+    ]
+   ],
+   "text": [
+    {
+     "say": "small line, key phrase",
+     "box": [
+      0.2,
+      0.63,
+      0.76,
+      0.72
+     ]
+    }
+   ],
+   "sound": [
+    "one clean bell"
+   ],
+   "out": "cut to black page",
+   "flat": true
+  },
+  {
+   "id": "s07",
+   "t": [
+    9.47,
+    11.73
+   ],
+   "job": "the emotional line turns the page black",
+   "place": "black page",
+   "camera": {
+    "shot": "Medium shot, frontal",
+    "height": 1.4,
+    "angle": "level",
+    "lens": 50,
+    "pitch": 0,
+    "move": "pull out -37 %, fast at first",
+    "hand": 0.2,
+    "focus": "mask"
+   },
+   "layers": [
+    {
+     "id": "hands",
+     "what": "folded hands, bright edges",
+     "z": 1.2,
+     "box": [
+      0.1,
+      0.65,
+      0.95,
+      0.88
+     ]
+    },
+    {
+     "id": "mask",
+     "what": "man in a black suit, white cloth mask with one drawn eye",
+     "z": 1.5,
+     "box": [
+      0.05,
+      0.05,
+      0.98,
+      0.88
+     ],
+     "face": [
+      0.33,
+      0.08,
+      0.68,
+      0.35
+     ]
+    },
+    {
+     "id": "dark",
+     "what": "black page with hairlines",
+     "z": 5,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top",
+    "key": "hard white light on the mask",
+    "colour": "#f4f3f8",
+    "ratio": "20:1",
+    "change": "the suit starts to glow from inside while the last words are said"
+   },
+   "action": [
+    [
+     0,
+     "black for the first time in the film"
+    ],
+    [
+     0.1,
+     "white words"
+    ],
+    [
+     1.28,
+     "orange words with a glow"
+    ],
+    [
+     1.6,
+     "light grows in the chest until the cut"
+    ]
+   ],
+   "text": [
+    {
+     "say": "white line, orange line",
+     "box": [
+      0.06,
+      0.55,
+      0.9,
+      0.66
+     ]
+    }
+   ],
+   "sound": [
+    "the bass drops out, then a rise"
+   ],
+   "out": "light grows into the white of the next page",
+   "why": "The one dark picture sits at 50 % of the film, on the word about feeling."
+  },
+  {
+   "id": "s08",
+   "t": [
+    11.73,
+    13.87
+   ],
+   "job": "back to light, quieter",
+   "place": "cream page",
+   "camera": {
+    "shot": "Object, frontal",
+    "height": 1.4,
+    "angle": "level",
+    "lens": 60,
+    "pitch": 0,
+    "move": "pull out -14 %",
+    "hand": 0.2,
+    "focus": "bust"
+   },
+   "layers": [
+    {
+     "id": "cloud",
+     "what": "clouds over the foot",
+     "z": 0.9,
+     "box": [
+      0,
+      0.56,
+      1,
+      0.75
+     ],
+     "sharp": false
+    },
+    {
+     "id": "bust",
+     "what": "black marble head, copper band over the eyes",
+     "z": 1.5,
+     "box": [
+      0.2,
+      0.18,
+      0.78,
+      0.68
+     ],
+     "face": [
+      0.35,
+      0.28,
+      0.65,
+      0.55
+     ]
+    },
+    {
+     "id": "ground",
+     "what": "plain cream page",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top left",
+    "key": "soft studio light",
+    "colour": "#fdeedd",
+    "ratio": "3:1",
+    "pattern": "one soft drop shadow to the lower right of every object"
+   },
+   "action": [
+    [
+     0.05,
+     "handwritten words"
+    ],
+    [
+     1.0,
+     "the key phrase out of the cloud"
+    ]
+   ],
+   "text": [
+    {
+     "say": "hand first, then big",
+     "box": [
+      0.17,
+      0.66,
+      0.9,
+      0.77
+     ]
+    }
+   ],
+   "sound": [
+    "air"
+   ],
+   "out": "page slides left",
+   "flat": true
+  },
+  {
+   "id": "s09",
+   "t": [
+    13.87,
+    16.67
+   ],
+   "job": "the summary on a split page",
+   "place": "cream above, black below",
+   "camera": {
+    "shot": "Medium shot",
+    "height": 1.5,
+    "angle": "level",
+    "lens": 50,
+    "pitch": 0,
+    "move": "slides in, then the picture holds still for half of the shot",
+    "hand": 0.2,
+    "focus": "hero"
+   },
+   "layers": [
+    {
+     "id": "story",
+     "what": "word in brush letters across the figure, an outlined word behind it",
+     "z": 1.2,
+     "box": [
+      0.1,
+      0.7,
+      0.9,
+      0.88
+     ]
+    },
+    {
+     "id": "hero",
+     "what": "golden warrior, red cloak, stands across the edge",
+     "z": 1.6,
+     "box": [
+      0.05,
+      0.38,
+      0.75,
+      1
+     ],
+     "face": [
+      0.38,
+      0.4,
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "id": "ground",
+     "what": "plain cream page",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "warm fire light",
+    "colour": "#ff9a4a",
+    "ratio": "8:1",
+    "pattern": "gold edges on black"
+   },
+   "action": [
+    [
+     0,
+     "the lower black half and the figure slide in"
+    ],
+    [
+     0.1,
+     "small line"
+    ],
+    [
+     0.55,
+     "key phrase"
+    ],
+    [
+     1.4,
+     "everything stops: time to read"
+    ]
+   ],
+   "text": [
+    {
+     "say": "small, big, hand",
+     "box": [
+      0.19,
+      0.13,
+      0.85,
+      0.25
+     ]
+    }
+   ],
+   "sound": [
+    "last hit"
+   ],
+   "out": "cut to dark"
+  },
+  {
+   "id": "s10",
+   "t": [
+    16.67,
+    18.67
+   ],
+   "job": "the request, in two words",
+   "place": "black page, violet glow",
+   "camera": {
+    "shot": "Text only",
+    "height": 1,
+    "angle": "level",
+    "lens": 50,
+    "pitch": 0,
+    "move": "still",
+    "hand": 0.2,
+    "focus": "words"
+   },
+   "layers": [
+    {
+     "id": "words",
+     "what": "the word to comment, violet with a glow",
+     "z": 1,
+     "box": [
+      0.17,
+      0.46,
+      0.82,
+      0.54
+     ]
+    },
+    {
+     "id": "dark",
+     "what": "black with a violet glow from below",
+     "z": 4,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "below",
+    "key": "violet glow",
+    "colour": "#371a6b",
+    "ratio": "10:1"
+   },
+   "action": [
+    [
+     0,
+     "letters type on"
+    ],
+    [
+     0.5,
+     "music and voice have stopped; two seconds of silence"
+    ]
+   ],
+   "text": [
+    {
+     "say": "comment and one word",
+     "box": [
+      0.17,
+      0.46,
+      0.82,
+      0.54
+     ]
+    }
+   ],
+   "sound": [
+    "silence"
+   ],
+   "out": "ends",
+   "flat": true,
+   "why": "Silence after sixteen loud seconds is the loudest moment."
+  }
+ ]
+}

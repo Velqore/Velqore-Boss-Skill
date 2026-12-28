@@ -1,0 +1,171 @@
+{
+ "style": "boss",
+ "status": "draft: the three slots are facts that must be checked on the day of writing",
+ "topic": "Chips, Taiwan and the phone in your hand",
+ "false_picture": "a glowing city at night, seen from a plane; the camera sinks into the streets",
+ "real_object": "the chip inside Dadi's phone",
+ "callback": "sheher",
+ "tease": "END MEIN: IS VIDEO KA SECRET",
+ "cta_word": "BOSS",
+ "facts": [
+  {
+   "claim": "share of the most advanced chips made in Taiwan",
+   "source": "to check"
+  },
+  {
+   "claim": "chip lines compared with a human hair",
+   "source": "to check"
+  },
+  {
+   "claim": "start of chip production in India",
+   "source": "to check"
+  }
+ ],
+ "lead": 0.1,
+ "tail": 0.42,
+ "gap": 0.035,
+ "pause": 0.1,
+ "speed": 1.1,
+ "cast": {
+  "expert": "gora",
+  "asker": "dadi"
+ },
+ "lines": [
+  {
+   "id": "e1",
+   "who": "expert",
+   "beat": "hook",
+   "feel": "whispers dramatically, then excited",
+   "say": "ये शहर नहीं है, ये दादी का फ़ोन है!",
+   "show": "Yeh SHEHER nahi hai, yeh Dadi ka PHONE hai!"
+  },
+  {
+   "id": "a1",
+   "who": "asker",
+   "beat": "witness",
+   "feel": "shocked, elderly grandmother",
+   "say": "हाय राम! मेरे फ़ोन में शहर?!",
+   "show": "Haaye Ram! Mere phone mein SHEHER?!"
+  },
+  {
+   "id": "e2",
+   "who": "expert",
+   "beat": "bridge",
+   "feel": "laughs",
+   "say": "हाँ दादी! ये chip है, फ़ोन का दिमाग़!",
+   "show": "Haan Dadi! Yeh CHIP hai, phone ka DIMAAG!"
+  },
+  {
+   "id": "e3",
+   "who": "expert",
+   "beat": "trouble",
+   "feel": "suddenly serious",
+   "say": "और ये दिमाग़ एक छोटे से टापू पर बनता है!",
+   "show": "Aur yeh dimaag ek CHHOTE se TAAPU par banta hai!"
+  },
+  {
+   "id": "a2",
+   "who": "asker",
+   "beat": "why",
+   "feel": "worried",
+   "say": "हैं? एक टापू? कहाँ?",
+   "show": "Hain? Ek taapu? KAHAN?"
+  },
+  {
+   "id": "e4",
+   "who": "expert",
+   "beat": "cause",
+   "feel": "intense",
+   "say": "Taiwan! सबसे तेज़ chips, सौ में से «N», वहीं!",
+   "show": "TAIWAN! Sabse tez chips, sau mein se «N», WAHIN!"
+  },
+  {
+   "id": "a3",
+   "who": "asker",
+   "beat": "stake",
+   "feel": "panicking",
+   "say": "अरे! तो मेरा video call?!",
+   "show": "Arre! Toh mera VIDEO CALL?!"
+  },
+  {
+   "id": "e5",
+   "who": "expert",
+   "beat": "way-out",
+   "feel": "confident, excited",
+   "say": "India अपनी chip factory बना रहा है!",
+   "show": "INDIA apni chip FACTORY bana raha hai!"
+  },
+  {
+   "id": "a4",
+   "who": "asker",
+   "beat": "doubt",
+   "feel": "amazed",
+   "say": "Factory? इतनी छोटी चीज़ की?",
+   "show": "FACTORY? Itni CHHOTI cheez ki?"
+  },
+  {
+   "id": "e6",
+   "who": "expert",
+   "beat": "number",
+   "feel": "fast, excited",
+   "say": "एक बाल से भी «N» गुना पतली लकीरें! कुछ ही देश बना पाते हैं!",
+   "show": "Ek BAAL se bhi «N» guna PATLI lakeerein! KUCH hi desh bana paate hain!"
+  },
+  {
+   "id": "a5",
+   "who": "asker",
+   "beat": "home",
+   "feel": "suspicious",
+   "say": "और मेरा फ़ोन सस्ता होगा?",
+   "show": "Aur mera phone SASTA hoga?"
+  },
+  {
+   "id": "e7",
+   "who": "expert",
+   "beat": "answer",
+   "feel": "proud",
+   "say": "अभी नहीं! पहली chips «WHEN» से!",
+   "show": "Abhi NAHI! Pehli chips «WHEN» se!"
+  },
+  {
+   "id": "a6",
+   "who": "asker",
+   "beat": "callback",
+   "feel": "relieved, laughing",
+   "say": "तो इस शहर में मेरा भी घर बना दे!",
+   "show": "Toh is SHEHER mein mera bhi GHAR bana de!"
+  },
+  {
+   "id": "a7",
+   "who": "asker",
+   "beat": "secret-question",
+   "feel": "curious",
+   "say": "पर बेटा, ये शहर बनाया किसने?",
+   "show": "Par beta, yeh sheher BANAYA kisne?"
+  },
+  {
+   "id": "e8",
+   "who": "expert",
+   "beat": "secret",
+   "feel": "mischievously, then excited and fast",
+   "say": "मेरी Boss Skill ने! कोई भी idea डालो, script, आवाज़, set, edit, सब बना देती है!",
+   "show": "Meri BOSS SKILL ne! Koi bhi IDEA daalo, SCRIPT, AWAAZ, SET, EDIT, sab BANA deti hai!"
+  },
+  {
+   "id": "a8",
+   "who": "asker",
+   "beat": "wish",
+   "feel": "thrilled",
+   "say": "मुझे भी चाहिए!",
+   "show": "Mujhe BHI chahiye!"
+  },
+  {
+   "id": "e9",
+   "who": "expert",
+   "beat": "cta",
+   "feel": "excited",
+   "say": "तो comment करो BOSS, skill के लिए! और follow करो, अगला सवाल आपका!",
+   "show": "Toh COMMENT karo BOSS, SKILL ke liye! Aur FOLLOW karo, agla SAWAAL aapka!"
+  }
+ ]
+}

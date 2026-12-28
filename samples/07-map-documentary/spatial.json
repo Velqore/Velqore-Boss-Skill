@@ -1,0 +1,382 @@
+{
+ "title": "Sample 07: map documentary",
+ "credit": "Third-party clip, saved as \"The World's Dirtiest Wood Trade ... Animated GeoLayers map\". Hinglish narration. Study of technique only.",
+ "note": "Key shots only; all cuts are in measured.json. Boxes were read off the frames, z is an estimate. Spoken text is not copied.",
+ "frame": {
+  "w": 960,
+  "h": 720,
+  "fps": 30
+ },
+ "look": {
+  "material": "satellite relief in dark teal, plates like shipping labels with worn white print, photos with white borders",
+  "palette": [
+   "black-teal sea",
+   "olive land",
+   "one red"
+  ],
+  "finish": "vignette, grain, light leaks",
+  "avoid": "second accent colour, thin fonts on the map"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    1,
+    6
+   ],
+   "job": "hook: something hidden on a map",
+   "place": "relief map, South America",
+   "camera": {
+    "shot": "Map from above",
+    "height": 8,
+    "angle": "high angle",
+    "lens": 40,
+    "pitch": -65,
+    "move": "slow push out of black",
+    "hand": 0.05,
+    "focus": "map"
+   },
+   "layers": [
+    {
+     "id": "photo",
+     "what": "photo of a ship full of logs, white border, tilted",
+     "z": 5,
+     "box": [
+      0.1,
+      0.54,
+      0.44,
+      0.86
+     ]
+    },
+    {
+     "id": "plate",
+     "what": "plate with icon and percentage",
+     "z": 5.2,
+     "box": [
+      0.61,
+      0.15,
+      0.95,
+      0.38
+     ]
+    },
+    {
+     "id": "map",
+     "what": "olive rainforest with a dotted river route",
+     "z": 8,
+     "box": [
+      0.1,
+      0.05,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun over a satellite relief",
+    "colour": "#c9b48a",
+    "ratio": "5:1",
+    "pattern": "mountains throw small shadows, corners fall to black"
+   },
+   "action": [
+    [
+     0,
+     "light comes up"
+    ],
+    [
+     0.8,
+     "photo drops in and turns 3 degrees"
+    ],
+    [
+     2.2,
+     "the plate opens from a line"
+    ]
+   ],
+   "text": [
+    {
+     "say": "number and label",
+     "box": [
+      0.62,
+      0.16,
+      0.94,
+      0.37
+     ]
+    }
+   ],
+   "sound": [
+    "low drone, paper"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s02",
+   "t": [
+    6,
+    9.5
+   ],
+   "job": "the guilty place turns red",
+   "place": "relief map, Peru",
+   "camera": {
+    "shot": "Map, closer",
+    "height": 4,
+    "angle": "high angle",
+    "lens": 40,
+    "pitch": -55,
+    "move": "pushes in and leans 12 degrees",
+    "hand": 0.05,
+    "focus": "peru"
+   },
+   "layers": [
+    {
+     "id": "ship",
+     "what": "small ship runs along a dotted line",
+     "z": 4,
+     "box": [
+      0.1,
+      0.15,
+      0.2,
+      0.28
+     ]
+    },
+    {
+     "id": "peru",
+     "what": "country rises and fills with red",
+     "z": 4,
+     "box": [
+      0.3,
+      0.22,
+      0.68,
+      0.92
+     ]
+    },
+    {
+     "id": "map",
+     "what": "dark relief",
+     "z": 5,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun over a satellite relief",
+    "colour": "#c9b48a",
+    "ratio": "5:1",
+    "pattern": "mountains throw small shadows, corners fall to black"
+   },
+   "action": [
+    [
+     0,
+     "a white line runs round the border"
+    ],
+    [
+     0.5,
+     "red floods in"
+    ],
+    [
+     1.6,
+     "the ship is stopped, a warning sign appears"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "deep hit"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s03",
+   "t": [
+    13,
+    20.5
+   ],
+   "job": "a person",
+   "place": "river bank",
+   "camera": {
+    "shot": "Medium wide from behind",
+    "height": 1.6,
+    "angle": "level",
+    "lens": 35,
+    "pitch": 0,
+    "move": "slow slide, layers move apart",
+    "hand": 0.2,
+    "focus": "man"
+   },
+   "layers": [
+    {
+     "id": "leaves",
+     "what": "dark branches, soft",
+     "z": 0.6,
+     "box": [
+      0,
+      0,
+      0.35,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "man",
+     "what": "forest inspector with a clipboard, from behind",
+     "z": 2,
+     "box": [
+      0.6,
+      0.16,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "ship",
+     "what": "ship with logs on brown water",
+     "z": 30,
+     "box": [
+      0.24,
+      0.46,
+      0.56,
+      0.72
+     ]
+    },
+    {
+     "id": "hills",
+     "what": "green hills in mist",
+     "z": 200,
+     "box": [
+      0,
+      0,
+      1,
+      0.6
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "white mist light",
+    "colour": "#dfe8dc",
+    "ratio": "9:1",
+    "pattern": "he is almost a silhouette"
+   },
+   "action": [
+    [
+     0,
+     "name plate opens"
+    ],
+    [
+     3,
+     "his eyes follow the ship: a thin line connects them"
+    ]
+   ],
+   "text": [
+    {
+     "say": "name and job",
+     "box": [
+      0.17,
+      0.33,
+      0.55,
+      0.46
+     ]
+    }
+   ],
+   "sound": [
+    "river, birds, then low strings"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s04",
+   "t": [
+    38,
+    46
+   ],
+   "job": "goods in a row",
+   "place": "relief map, China",
+   "camera": {
+    "shot": "Map from above",
+    "height": 7,
+    "angle": "high angle",
+    "lens": 40,
+    "pitch": -70,
+    "move": "still",
+    "hand": 0.0,
+    "focus": "cards"
+   },
+   "layers": [
+    {
+     "id": "cards",
+     "what": "four photo cards with small labels",
+     "z": 5,
+     "box": [
+      0.0,
+      0.3,
+      1,
+      0.62
+     ]
+    },
+    {
+     "id": "banner",
+     "what": "red banner with three words in quotation marks",
+     "z": 4.8,
+     "box": [
+      0.08,
+      0.68,
+      0.9,
+      0.86
+     ]
+    },
+    {
+     "id": "china",
+     "what": "country in red with white dots along the border",
+     "z": 7,
+     "box": [
+      0.1,
+      0.05,
+      0.9,
+      0.95
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun over a satellite relief",
+    "colour": "#c9b48a",
+    "ratio": "5:1",
+    "pattern": "mountains throw small shadows, corners fall to black"
+   },
+   "action": [
+    [
+     0,
+     "cards open one after another"
+    ],
+    [
+     2,
+     "lines run from the cards to the banner"
+    ],
+    [
+     3.5,
+     "cards change into the finished goods"
+    ]
+   ],
+   "text": [
+    {
+     "say": "three words",
+     "box": [
+      0.1,
+      0.69,
+      0.88,
+      0.85
+     ]
+    }
+   ],
+   "sound": [
+    "four clicks, one stamp"
+   ],
+   "out": "hard cut"
+  }
+ ]
+}

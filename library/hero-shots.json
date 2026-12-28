@@ -1,0 +1,2838 @@
+{
+ "title": "Velqore library: hero shots from our own films",
+ "library": true,
+ "note": "Cameras come from replaying the films (library/cameras) where they are 3D; boxes are read off the finished frames. frame \"16:9\" marks wide shots, the rest are 9:16.",
+ "frame": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "look": {},
+ "shots": [
+  {
+   "id": "gardner-frame-loop",
+   "film": "The Empty Frames (Gardner)",
+   "t": [
+    0,
+    2.8
+   ],
+   "job": "hook and loop",
+   "place": "museum wall",
+   "camera": {
+    "shot": "Frontal on one empty golden frame",
+    "height": 2.95,
+    "angle": "level",
+    "fov": 60,
+    "pitch": 0,
+    "move": "one unbroken dolly of 100 m through the whole film; the last wall is the first wall",
+    "hand": 0.1,
+    "focus": "frame"
+   },
+   "layers": [
+    {
+     "id": "rope",
+     "what": "red velvet rope, brass posts",
+     "z": 2.2,
+     "box": [
+      0,
+      0.76,
+      1,
+      0.98
+     ]
+    },
+    {
+     "id": "frame",
+     "what": "ornate empty golden frame, dark felt inside",
+     "z": 3.2,
+     "box": [
+      0.06,
+      0.18,
+      0.94,
+      0.8
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "deep green damask wall",
+     "z": 3.5,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top",
+    "key": "picture light pouring down the gold",
+    "colour": "#ffcf7a",
+    "ratio": "14:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "the year is written where the painting should be"
+    ],
+    [
+     2.2,
+     "the camera goes INTO the empty frame; the inside is the next scene"
+    ]
+   ],
+   "text": [
+    {
+     "say": "EMPTY SINCE 1990",
+     "box": [
+      0.2,
+      0.54,
+      0.8,
+      0.6
+     ]
+    }
+   ],
+   "sound": [
+    "room tone",
+    "low cello"
+   ],
+   "out": "fly through the frame"
+  },
+  {
+   "id": "gardner-tape",
+   "film": "The Empty Frames (Gardner)",
+   "t": [
+    7.4,
+    11
+   ],
+   "job": "the crime",
+   "place": "dark gallery",
+   "camera": {
+    "shot": "Two bound figures under the missing picture",
+    "height": 1.92,
+    "angle": "level",
+    "fov": 63,
+    "pitch": 0,
+    "move": "dolly through the gap between the two heads",
+    "hand": 0.1,
+    "focus": "guards"
+   },
+   "layers": [
+    {
+     "id": "guards",
+     "what": "two guards wrapped in silver tape, only tape and eyes shine",
+     "z": 3,
+     "box": [
+      0.08,
+      0.38,
+      0.94,
+      1.0
+     ],
+     "face": [
+      0.12,
+      0.39,
+      0.88,
+      0.54
+     ]
+    },
+    {
+     "id": "picture",
+     "what": "storm painting in a golden frame",
+     "z": 5,
+     "box": [
+      0.24,
+      0.22,
+      0.78,
+      0.5
+     ]
+    },
+    {
+     "id": "dark",
+     "what": "black room",
+     "z": 9,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top",
+    "key": "one weak spot on the picture",
+    "ratio": "30:1",
+    "colour": "#ffc98a"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "the camera passes between them"
+    ],
+    [
+     1.4,
+     "a knife line of light runs around the canvas"
+    ]
+   ],
+   "text": [
+    {
+     "say": "COPS.",
+     "box": [
+      0.12,
+      0.735,
+      0.88,
+      0.785
+     ]
+    }
+   ],
+   "sound": [
+    "tape",
+    "knife on canvas, soft"
+   ],
+   "out": ""
+  },
+  {
+   "id": "antwerp-dial",
+   "film": "The Sandwich (Antwerp)",
+   "t": [
+    8,
+    14
+   ],
+   "job": "explain a system",
+   "place": "vault corridor",
+   "camera": {
+    "shot": "Vault door with ten rings",
+    "height": 2.6,
+    "angle": "level",
+    "fov": 60,
+    "pitch": 0,
+    "move": "slow push, 2 m in 6 s",
+    "hand": 0.1,
+    "focus": "door"
+   },
+   "layers": [
+    {
+     "id": "floor",
+     "what": "wet black floor that doubles the door",
+     "z": 2.5,
+     "box": [
+      0,
+      0.72,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "door",
+     "what": "round steel door, ten glowing rings, one per lock",
+     "z": 7,
+     "box": [
+      0.1,
+      0.22,
+      0.9,
+      0.72
+     ]
+    },
+    {
+     "id": "walls",
+     "what": "deposit boxes in the dark",
+     "z": 9,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "the locks are the lamps, red",
+    "colour": "#ff3b2e",
+    "ratio": "20:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "ring after ring lights up as the narrator counts"
+    ],
+    [
+     4,
+     "they go out one by one, faster"
+    ]
+   ],
+   "text": [
+    {
+     "say": "SECURITY.",
+     "box": [
+      0.12,
+      0.735,
+      0.88,
+      0.785
+     ]
+    }
+   ],
+   "sound": [
+    "ten rising clicks",
+    "ten falling clicks"
+   ],
+   "out": "",
+   "why": "the number ten is seen, not read"
+  },
+  {
+   "id": "antwerp-diamonds",
+   "film": "The Sandwich (Antwerp)",
+   "t": [
+    16.4,
+    19
+   ],
+   "job": "explosion of value",
+   "place": "vault",
+   "camera": {
+    "shot": "Diamonds burst towards the lens",
+    "height": 2.67,
+    "angle": "level",
+    "fov": 60,
+    "pitch": 0,
+    "move": "dolly through the cloud",
+    "hand": 0.1,
+    "focus": "gems"
+   },
+   "layers": [
+    {
+     "id": "near",
+     "what": "large blurred stones",
+     "z": 0.8,
+     "box": [
+      0.55,
+      0.6,
+      1.1,
+      1.0
+     ],
+     "sharp": false
+    },
+    {
+     "id": "gems",
+     "what": "hundreds of cut stones frozen in slow motion",
+     "z": 3,
+     "box": [
+      0.1,
+      0.1,
+      0.9,
+      0.8
+     ]
+    },
+    {
+     "id": "boxes",
+     "what": "emptied steel boxes",
+     "z": 7,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "cold white from behind so every stone has a bright edge",
+    "colour": "#dfeaff",
+    "ratio": "25:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "time slows to a tenth"
+    ],
+    [
+     1.5,
+     "one stone turns and shows the thief upside down"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "glass wind chime, soft"
+   ],
+   "out": ""
+  },
+  {
+   "id": "kerala-hole",
+   "film": "The Rs 400 Phone (Kerala)",
+   "t": [
+    0,
+    1.9
+   ],
+   "job": "hook and loop",
+   "place": "bank above, restaurant below",
+   "camera": {
+    "shot": "Doll-house cutaway: two floors at once",
+    "height": 3.5,
+    "angle": "level",
+    "fov": 60,
+    "pitch": 0,
+    "move": "slow push; the signature move of the film is vertical",
+    "hand": 0.1,
+    "focus": "gold"
+   },
+   "layers": [
+    {
+     "id": "gold",
+     "what": "gold pours down through a hole in the floor",
+     "z": 7,
+     "box": [
+      0.34,
+      0.22,
+      0.6,
+      0.88
+     ]
+    },
+    {
+     "id": "bank",
+     "what": "upper floor with racks",
+     "z": 7.5,
+     "box": [
+      0,
+      0.18,
+      1,
+      0.52
+     ]
+    },
+    {
+     "id": "hotel",
+     "what": "lower floor, two men look up",
+     "z": 7.5,
+     "box": [
+      0,
+      0.56,
+      1,
+      0.92
+     ],
+     "face": [
+      0.18,
+      0.66,
+      0.8,
+      0.72
+     ]
+    }
+   ],
+   "light": {
+    "from": "top",
+    "key": "golden shaft through the hole",
+    "colour": "#ffc452",
+    "ratio": "12:1",
+    "fill": "teal night"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "the slab is already falling at frame 1"
+    ],
+    [
+     1.9,
+     "everything runs backwards and the floor closes"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "coins",
+    "reversed air"
+   ],
+   "out": "",
+   "say": "opening line",
+   "flat": 1,
+   "why": "start on the result, then rewind to the cause"
+  },
+  {
+   "id": "kerala-calls",
+   "film": "The Rs 400 Phone (Kerala)",
+   "t": [
+    21.2,
+    24.9
+   ],
+   "job": "make a big number felt",
+   "place": "map of light",
+   "camera": {
+    "shot": "Two million phone calls as lights",
+    "height": 2.18,
+    "angle": "10 degrees down",
+    "fov": 71,
+    "pitch": -10,
+    "move": "crane up, then dive",
+    "hand": 0.1,
+    "focus": "one"
+   },
+   "layers": [
+    {
+     "id": "one",
+     "what": "the one red light that matters",
+     "z": 5,
+     "box": [
+      0.46,
+      0.52,
+      0.54,
+      0.57
+     ]
+    },
+    {
+     "id": "field",
+     "what": "blue points and arcs to the horizon",
+     "z": 30,
+     "box": [
+      0,
+      0.32,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "below",
+    "key": "the lights themselves",
+    "colour": "#7fd0e8",
+    "ratio": "40:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "lights race out to the horizon while a counter runs"
+    ],
+    [
+     2.4,
+     "all go dark except one"
+    ],
+    [
+     3,
+     "dive at the red one"
+    ]
+   ],
+   "text": [
+    {
+     "say": "1,739,650",
+     "box": [
+      0.14,
+      0.21,
+      0.86,
+      0.29
+     ]
+    }
+   ],
+   "sound": [
+    "ticks that thicken",
+    "silence"
+   ],
+   "out": ""
+  },
+  {
+   "id": "gods-bridge",
+   "film": "Indra vs Thor",
+   "t": [
+    5,
+    8.5
+   ],
+   "job": "introduce a fighter",
+   "place": "battlefield under a huge moon",
+   "camera": {
+    "shot": "Hero low against the moon",
+    "height": 0.6,
+    "angle": "10 degrees up",
+    "fov": 30,
+    "pitch": 10,
+    "move": "push in 6 %",
+    "hand": 0.1,
+    "focus": "hero"
+   },
+   "layers": [
+    {
+     "id": "grass",
+     "what": "dark ground line",
+     "z": 1,
+     "box": [
+      0,
+      0.88,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "hero",
+     "what": "fighter in a wide stance, weapon behind the hip",
+     "z": 4,
+     "box": [
+      0.22,
+      0.34,
+      0.82,
+      0.92
+     ],
+     "face": [
+      0.44,
+      0.42,
+      0.64,
+      0.54
+     ]
+    },
+    {
+     "id": "moon",
+     "what": "moon as a halo, 60 % of the frame wide",
+     "z": 200,
+     "box": [
+      0.12,
+      0.18,
+      0.94,
+      0.62
+     ]
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "moon rim light, colour of the god: gold or ice",
+    "ratio": "10:1",
+    "colour": "#ffe2a0"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "cloth moves first"
+    ],
+    [
+     1.0,
+     "name card slams in letter by letter, soft"
+    ],
+    [
+     2.6,
+     "weapon lights up the underside of the chin"
+    ]
+   ],
+   "text": [
+    {
+     "say": "INDRA",
+     "box": [
+      0.12,
+      0.735,
+      0.88,
+      0.785
+     ]
+    }
+   ],
+   "sound": [
+    "wind",
+    "one drum"
+   ],
+   "out": "",
+   "style": "flat colour with one shadow tone, black contour 5 px, hatching in the shade"
+  },
+  {
+   "id": "gods-split",
+   "film": "Indra vs Thor",
+   "t": [
+    9,
+    11
+   ],
+   "job": "stand-off",
+   "place": "split screen",
+   "camera": {
+    "shot": "Diagonal split, two close-ups",
+    "height": 1.6,
+    "angle": "level",
+    "fov": 35,
+    "pitch": 0,
+    "move": "two opposite pans",
+    "hand": 0.1,
+    "focus": "both"
+   },
+   "layers": [
+    {
+     "id": "line",
+     "what": "white-hot diagonal crack",
+     "z": 0.9,
+     "box": [
+      0,
+      0.38,
+      1,
+      0.62
+     ]
+    },
+    {
+     "id": "both",
+     "what": "two faces, left cold blue, right warm red",
+     "z": 1.4,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "face": [
+      0.15,
+      0.1,
+      0.85,
+      0.7
+     ]
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "each half has its own key colour",
+    "ratio": "8:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "the halves slide in from opposite sides"
+    ],
+    [
+     1.2,
+     "both push against the line; it bends towards the weaker one"
+    ]
+   ],
+   "text": [
+    {
+     "say": "NOBODY MOVES",
+     "box": [
+      0.12,
+      0.735,
+      0.88,
+      0.785
+     ]
+    }
+   ],
+   "sound": [
+    "two notes that clash"
+   ],
+   "out": "",
+   "flat": 1
+  },
+  {
+   "id": "gods-ink-hit",
+   "film": "Indra vs Thor",
+   "t": [
+    14,
+    14.4
+   ],
+   "job": "the hit",
+   "place": "anywhere",
+   "camera": {
+    "shot": "Impact frames in pure black and white",
+    "height": 1.6,
+    "angle": "level",
+    "fov": 30,
+    "pitch": 0,
+    "move": "3-frame punch in 15 %",
+    "hand": 0.1,
+    "focus": "hit"
+   },
+   "layers": [
+    {
+     "id": "hit",
+     "what": "both bodies as ink blots, speed lines to the contact point",
+     "z": 2,
+     "box": [
+      0.1,
+      0.2,
+      0.9,
+      0.9
+     ]
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "the hit itself, two tones only",
+    "ratio": "1-bit"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "frame 1 white with black bodies"
+    ],
+    [
+     0.07,
+     "frame 2 inverted"
+    ],
+    [
+     0.13,
+     "frame 3 normal colour, 12 px shake that dies in 6 frames"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "deep soft thud, high end cut at 2 kHz"
+   ],
+   "out": "",
+   "flat": 1,
+   "why": "contrast replaces loudness: no bang needed"
+  },
+  {
+   "id": "aura-street",
+   "film": "Aura Town Ep 1",
+   "t": [
+    0,
+    6.5
+   ],
+   "job": "build a world in one shot",
+   "place": "night street",
+   "camera": {
+    "shot": "Street at head height, numbers float over every head",
+    "height": 2.9,
+    "angle": "3 degrees down",
+    "fov": 38,
+    "pitch": 0,
+    "move": "dolly in 2.2 m",
+    "hand": 0.1,
+    "focus": "walker"
+   },
+   "layers": [
+    {
+     "id": "near",
+     "what": "passer-by, dark, close",
+     "z": 2,
+     "box": [
+      -0.1,
+      0.45,
+      0.25,
+      1.0
+     ],
+     "sharp": false
+    },
+    {
+     "id": "walker",
+     "what": "girl with a zero over her head",
+     "z": 6,
+     "box": [
+      0.42,
+      0.4,
+      0.62,
+      0.8
+     ],
+     "face": [
+      0.45,
+      0.44,
+      0.59,
+      0.52
+     ]
+    },
+    {
+     "id": "street",
+     "what": "lit windows, wet stones",
+     "z": 16,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back right",
+    "key": "warm windows",
+    "fill": "violet night",
+    "colour": "#ffb45a",
+    "ratio": "16:1",
+    "practical": "the numbers glow and light the hair below them"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "people part for high numbers"
+    ],
+    [
+     3,
+     "nobody sees the zero"
+    ]
+   ],
+   "text": [
+    {
+     "say": "AURA DECIDES",
+     "box": [
+      0.12,
+      0.735,
+      0.88,
+      0.785
+     ]
+    }
+   ],
+   "sound": [
+    "crowd murmur",
+    "one low hum per big number"
+   ],
+   "out": ""
+  },
+  {
+   "id": "aura-scan",
+   "film": "Aura Town Ep 1",
+   "t": [
+    35,
+    36.8
+   ],
+   "job": "reveal from below",
+   "place": "scan machine",
+   "camera": {
+    "shot": "Straight up from the floor of the machine",
+    "height": 1.02,
+    "angle": "30 degrees up",
+    "fov": 52,
+    "pitch": 30,
+    "move": "locked off, only the numbers move",
+    "hand": 0.1,
+    "focus": "girl"
+   },
+   "layers": [
+    {
+     "id": "ring",
+     "what": "glowing floor ring, very close",
+     "z": 0.6,
+     "box": [
+      0,
+      0.8,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "girl",
+     "what": "girl from below against the counter",
+     "z": 3,
+     "box": [
+      0.3,
+      0.28,
+      0.7,
+      0.9
+     ],
+     "face": [
+      0.4,
+      0.34,
+      0.6,
+      0.48
+     ]
+    },
+    {
+     "id": "count",
+     "what": "counter hanging in the dark",
+     "z": 7,
+     "box": [
+      0.14,
+      0.12,
+      0.86,
+      0.26
+     ]
+    }
+   ],
+   "light": {
+    "from": "below",
+    "key": "ring light from the floor",
+    "colour": "#a06bff",
+    "ratio": "18:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "the counter starts to run"
+    ],
+    [
+     1.2,
+     "it runs out of digits"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "ticks to a held note"
+   ],
+   "out": ""
+  },
+  {
+   "id": "gora-bridge-talk",
+   "film": "Ek Jahaaz, Do Khareedar",
+   "t": [
+    20,
+    27
+   ],
+   "job": "host talks to you",
+   "place": "ship bridge at sunset",
+   "camera": {
+    "shot": "Host three-quarter, one prop, one screen",
+    "height": 1.76,
+    "angle": "7 degrees down",
+    "fov": 41,
+    "pitch": -7,
+    "move": "push in 0.9 m over the line, tiny sway",
+    "hand": 0.1,
+    "focus": "gora"
+   },
+   "layers": [
+    {
+     "id": "wheel",
+     "what": "steering wheel, near, soft",
+     "z": 1.4,
+     "box": [
+      0.0,
+      0.7,
+      0.4,
+      1.0
+     ],
+     "sharp": false
+    },
+    {
+     "id": "gora",
+     "what": "host, chest up, right of centre, hands explain",
+     "z": 4.0,
+     "box": [
+      0.44,
+      0.16,
+      0.86,
+      1.0
+     ],
+     "face": [
+      0.54,
+      0.2,
+      0.76,
+      0.52
+     ]
+    },
+    {
+     "id": "sea",
+     "what": "window with the sea and one ship",
+     "z": 30,
+     "box": [
+      0,
+      0.05,
+      1,
+      0.55
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back left",
+    "key": "orange sun through the windows",
+    "fill": "cool blue screen from below, a third of the key",
+    "colour": "#ffb25a",
+    "ratio": "7:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "first gesture lands on the first noun"
+    ],
+    [
+     2.5,
+     "he turns to the prop when he names it"
+    ],
+    [
+     5,
+     "back to the lens for the point"
+    ]
+   ],
+   "text": [
+    {
+     "say": "PAANCH HAATH",
+     "box": [
+      0.3,
+      0.86,
+      0.7,
+      0.94
+     ]
+    }
+   ],
+   "sound": [
+    "bridge hum",
+    "sea"
+   ],
+   "out": "",
+   "frame": "16:9"
+  },
+  {
+   "id": "gora-haveli",
+   "film": "Ek Jahaaz, Do Khareedar",
+   "t": [
+    180,
+    186
+   ],
+   "job": "turn a statistic into a thing",
+   "place": "old mansion courtyard",
+   "camera": {
+    "shot": "Glass tank in the middle of a mansion shows the gas level",
+    "height": 1.84,
+    "angle": "level",
+    "fov": 41,
+    "pitch": 0,
+    "move": "push 0.5 m",
+    "hand": 0.1,
+    "focus": "tank"
+   },
+   "layers": [
+    {
+     "id": "gora",
+     "what": "host at the side, points with the open hand",
+     "z": 4,
+     "box": [
+      0.06,
+      0.18,
+      0.36,
+      1.0
+     ],
+     "face": [
+      0.14,
+      0.22,
+      0.3,
+      0.5
+     ]
+    },
+    {
+     "id": "tank",
+     "what": "two-storey glass tank with a glowing level and marks",
+     "z": 6,
+     "box": [
+      0.44,
+      0.1,
+      0.74,
+      0.92
+     ]
+    },
+    {
+     "id": "mansion",
+     "what": "27 lit doors around the yard",
+     "z": 12,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top",
+    "key": "the liquid is the lamp, blue",
+    "fill": "warm windows",
+    "colour": "#6fc3ff",
+    "ratio": "9:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "the level drops while he speaks the number"
+    ],
+    [
+     3,
+     "a second, older mark lights up higher: the comparison"
+    ]
+   ],
+   "text": [
+    {
+     "say": "55%",
+     "box": [
+      0.6,
+      0.36,
+      0.72,
+      0.46
+     ]
+    }
+   ],
+   "sound": [
+    "liquid",
+    "one tick at the mark"
+   ],
+   "out": "",
+   "frame": "16:9",
+   "why": "one number, one physical object, one comparison mark"
+  },
+  {
+   "id": "gora-empty-pit",
+   "film": "Ek Jahaaz, Do Khareedar",
+   "t": [
+    420,
+    424
+   ],
+   "job": "the shock",
+   "place": "vault",
+   "camera": {
+    "shot": "The host stands at an empty hole",
+    "height": 2.24,
+    "angle": "44 degrees down at the end",
+    "fov": 44,
+    "pitch": 0,
+    "move": "arc up 2 m and tilt down 40 degrees",
+    "hand": 0.1,
+    "focus": "pit"
+   },
+   "layers": [
+    {
+     "id": "gora",
+     "what": "host at the rim, silent",
+     "z": 5,
+     "box": [
+      0.6,
+      0.14,
+      0.82,
+      0.86
+     ],
+     "face": [
+      0.66,
+      0.18,
+      0.78,
+      0.4
+     ]
+    },
+    {
+     "id": "pit",
+     "what": "round empty pit, dust in the light",
+     "z": 6,
+     "box": [
+      0.12,
+      0.48,
+      0.66,
+      1.0
+     ]
+    },
+    {
+     "id": "hall",
+     "what": "dark hall",
+     "z": 14,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "top",
+    "key": "one shaft into the pit",
+    "colour": "#dfe9f5",
+    "ratio": "30:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "music stops before the sentence"
+    ],
+    [
+     1.2,
+     "the camera rises and looks into the hole"
+    ],
+    [
+     2.6,
+     "nothing is there; hold"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "silence",
+    "one drop"
+   ],
+   "out": "",
+   "frame": "16:9",
+   "why": "silence and an empty object beat any alarm sound"
+  },
+  {
+   "id": "gora-two-phones",
+   "film": "Ek Jahaaz, Do Khareedar",
+   "t": [
+    8,
+    13
+   ],
+   "job": "show a choice",
+   "place": "ship deck",
+   "camera": {
+    "shot": "Two ringing phones, one host between them",
+    "height": 1.7,
+    "angle": "level",
+    "fov": 44,
+    "pitch": 0,
+    "move": "push 0.6 m",
+    "hand": 0.1,
+    "focus": "gora"
+   },
+   "layers": [
+    {
+     "id": "phones",
+     "what": "two phones pushed to the lens, left cold, right warm",
+     "z": 1.2,
+     "box": [
+      0.02,
+      0.3,
+      0.98,
+      0.8
+     ],
+     "sharp": false
+    },
+    {
+     "id": "gora",
+     "what": "host between them, eyes jump left and right",
+     "z": 3.4,
+     "box": [
+      0.36,
+      0.1,
+      0.64,
+      1.0
+     ],
+     "face": [
+      0.42,
+      0.16,
+      0.58,
+      0.46
+     ]
+    },
+    {
+     "id": "sea",
+     "what": "night sea",
+     "z": 60,
+     "box": [
+      0,
+      0,
+      1,
+      0.6
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "each phone lights its own half of the face",
+    "ratio": "6:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "left phone rings and lights up"
+    ],
+    [
+     1.4,
+     "right phone answers"
+    ],
+    [
+     3.6,
+     "both ring together, he looks at us"
+    ]
+   ],
+   "text": [
+    {
+     "say": "SIRF EK",
+     "box": [
+      0.36,
+      0.84,
+      0.64,
+      0.93
+     ]
+    }
+   ],
+   "sound": [
+    "two ringtones a third apart"
+   ],
+   "out": "",
+   "frame": "16:9"
+  },
+  {
+   "id": "map-suitcase",
+   "film": "Europe in India (Short)",
+   "t": [
+    2.5,
+    11.5
+   ],
+   "job": "satisfying process",
+   "place": "desk with a map",
+   "camera": {
+    "shot": "Looking down at India as an open suitcase",
+    "height": 5.2,
+    "angle": "38 degrees down",
+    "fov": 43,
+    "pitch": -38,
+    "move": "locked: the eye follows the pieces, not the camera",
+    "hand": 0.1,
+    "focus": "india"
+   },
+   "layers": [
+    {
+     "id": "hand",
+     "what": "host leans over the far edge, drops countries",
+     "z": 7.5,
+     "box": [
+      0.2,
+      0.12,
+      0.8,
+      0.36
+     ],
+     "face": [
+      0.38,
+      0.14,
+      0.62,
+      0.28
+     ]
+    },
+    {
+     "id": "india",
+     "what": "India as a tray with a raised rim, complete with both island groups",
+     "z": 7,
+     "box": [
+      0.12,
+      0.36,
+      0.94,
+      0.72
+     ],
+     "map": "india",
+     "complete": true
+    },
+    {
+     "id": "desk",
+     "what": "dark wood desk",
+     "z": 7.6,
+     "box": [
+      0,
+      0.2,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back left",
+    "key": "desk lamp",
+    "colour": "#ffdca8",
+    "ratio": "6:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "a country drops in, bounces once, settles"
+    ],
+    [
+     4,
+     "they rain in faster than you can name them"
+    ],
+    [
+     8,
+     "the last gap closes"
+    ]
+   ],
+   "text": [
+    {
+     "say": "37 OF 44",
+     "box": [
+      0.3,
+      0.735,
+      0.7,
+      0.785
+     ]
+    }
+   ],
+   "sound": [
+    "soft wooden clicks, one note higher each time"
+   ],
+   "out": "",
+   "why": "true equal-area sizes; India never covered",
+   "flat": 1
+  },
+  {
+   "id": "map-pulled-block",
+   "film": "Himalaya gone (Short)",
+   "t": [
+    2.5,
+    8
+   ],
+   "job": "cause and effect",
+   "place": "relief map",
+   "camera": {
+    "shot": "A mountain range is lifted out like a drawer",
+    "height": 4.5,
+    "angle": "38 degrees down",
+    "fov": 45,
+    "pitch": -38,
+    "move": "locked",
+    "hand": 0.1,
+    "focus": "block"
+   },
+   "layers": [
+    {
+     "id": "block",
+     "what": "the range as a cut block with visible earth layers, lifted",
+     "z": 5.5,
+     "box": [
+      0.18,
+      0.2,
+      0.84,
+      0.36
+     ]
+    },
+    {
+     "id": "india",
+     "what": "relief of India, complete, islands visible",
+     "z": 6.4,
+     "box": [
+      0.1,
+      0.4,
+      0.94,
+      0.74
+     ],
+     "map": "india",
+     "complete": true
+    },
+    {
+     "id": "table",
+     "what": "table",
+     "z": 7,
+     "box": [
+      0,
+      0.1,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun so every ridge throws a shadow",
+    "colour": "#fff0d0",
+    "ratio": "8:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "the block slides up and out"
+    ],
+    [
+     1.2,
+     "cold air pours through the gap as mist"
+    ],
+    [
+     3,
+     "frost creeps over the plain, city by city"
+    ]
+   ],
+   "text": [
+    {
+     "say": "HIMALAYA GAYAB",
+     "box": [
+      0.14,
+      0.755,
+      0.86,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "stone creak",
+    "wind"
+   ],
+   "out": "",
+   "flat": 1
+  },
+  {
+   "id": "map-walk",
+   "film": "India to Europe on foot (Short)",
+   "t": [
+    0,
+    6.5
+   ],
+   "job": "follow a line",
+   "place": "relief of Asia",
+   "camera": {
+    "shot": "Side view along the route",
+    "height": 10.6,
+    "angle": "50 degrees down",
+    "fov": 44,
+    "pitch": -50,
+    "move": "track beside him 0.4 m a second",
+    "hand": 0.1,
+    "focus": "route"
+   },
+   "layers": [
+    {
+     "id": "gora",
+     "what": "small host walks on the line",
+     "z": 12,
+     "box": [
+      0.4,
+      0.4,
+      0.6,
+      0.6
+     ],
+     "face": [
+      0.45,
+      0.41,
+      0.55,
+      0.48
+     ]
+    },
+    {
+     "id": "route",
+     "what": "dotted route over mountains",
+     "z": 13,
+     "box": [
+      0.1,
+      0.3,
+      0.9,
+      0.72
+     ]
+    },
+    {
+     "id": "land",
+     "what": "relief with country borders",
+     "z": 14,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "back left",
+    "key": "morning sun",
+    "ratio": "6:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "each step prints a dot"
+    ],
+    [
+     4,
+     "a gate drops onto the line: locked border"
+    ]
+   ],
+   "text": [
+    {
+     "say": "KHULA RAASTA?",
+     "box": [
+      0.18,
+      0.735,
+      0.82,
+      0.785
+     ]
+    }
+   ],
+   "sound": [
+    "steps",
+    "soft gate"
+   ],
+   "out": "",
+   "flat": 1
+  },
+  {
+   "id": "map-orbit",
+   "film": "26 Wins of 2026 (Gora)",
+   "t": [
+    0,
+    3.7
+   ],
+   "job": "open on the world",
+   "place": "space",
+   "camera": {
+    "shot": "Fall from orbit onto one glowing country",
+    "height": 900,
+    "angle": "straight in",
+    "fov": 35,
+    "pitch": 0,
+    "move": "exponential zoom, eased at both ends",
+    "hand": 0.1,
+    "focus": "india"
+   },
+   "layers": [
+    {
+     "id": "india",
+     "what": "India glowing orange on a dark satellite globe, complete",
+     "z": 20,
+     "box": [
+      0.34,
+      0.36,
+      0.72,
+      0.6
+     ],
+     "map": "india",
+     "complete": true
+    },
+    {
+     "id": "globe",
+     "what": "dark globe with a thin blue air rim",
+     "z": 22,
+     "box": [
+      -0.2,
+      0.14,
+      1.2,
+      0.9
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "sunset edge",
+    "colour": "#ff9a2e",
+    "ratio": "15:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "globe turns a quarter"
+    ],
+    [
+     1.6,
+     "dive; the outline draws itself"
+    ],
+    [
+     3.2,
+     "first pin lands"
+    ]
+   ],
+   "text": [
+    {
+     "say": "26 WINS",
+     "box": [
+      0.22,
+      0.68,
+      0.78,
+      0.76
+     ]
+    }
+   ],
+   "sound": [
+    "air",
+    "one pin"
+   ],
+   "out": "",
+   "flat": 1
+  },
+  {
+   "id": "door-explainer",
+   "film": "India trade doors",
+   "t": [
+    17,
+    30
+   ],
+   "job": "one deal, one door",
+   "place": "carved haveli door",
+   "camera": {
+    "shot": "Wooden door opens on the result",
+    "height": 1.6,
+    "angle": "level",
+    "fov": 35,
+    "pitch": 0,
+    "move": "push through the door",
+    "hand": 0.1,
+    "focus": "door"
+   },
+   "layers": [
+    {
+     "id": "frame",
+     "what": "stone arch, close",
+     "z": 1,
+     "box": [
+      0.28,
+      0.0,
+      0.72,
+      1.0
+     ],
+     "sharp": false
+    },
+    {
+     "id": "door",
+     "what": "carved door with a status plate",
+     "z": 2.4,
+     "box": [
+      0.32,
+      0.08,
+      0.68,
+      1.0
+     ]
+    },
+    {
+     "id": "goods",
+     "what": "port with the goods behind it",
+     "z": 12,
+     "box": [
+      0.38,
+      0.2,
+      0.62,
+      0.8
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "light falls out when the door opens",
+    "colour": "#ffd9a0",
+    "ratio": "10:1"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "plate turns from locked to open"
+    ],
+    [
+     1,
+     "door swings, light runs over the floor to us"
+    ]
+   ],
+   "text": [
+    {
+     "say": "OPEN SINCE 1 JUNE",
+     "box": [
+      0.33,
+      0.84,
+      0.67,
+      0.92
+     ]
+    }
+   ],
+   "sound": [
+    "wood",
+    "latch"
+   ],
+   "out": "",
+   "frame": "16:9"
+  },
+  {
+   "id": "paper-dadi",
+   "film": "Ek Chaabi (made with this skill)",
+   "t": [
+    7.0,
+    9.4
+   ],
+   "job": "the punchline face",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "Grandmother fills the frame, bars of light cross her",
+    "height": 0.98,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "pop in 28 cm in 0.3 s, then creep",
+    "hand": 0.9,
+    "focus": "dadi"
+   },
+   "layers": [
+    {
+     "id": "dadi",
+     "what": "paper puppet grandmother, brass pins, block-print sari, one tooth",
+     "z": 1.6,
+     "box": [
+      0,
+      0.36,
+      1.0,
+      1.0
+     ],
+     "face": [
+      0.12,
+      0.44,
+      0.74,
+      0.74
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "plaster wall, photo, calendar",
+     "z": 2.9,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille",
+    "pattern": "bars and a flower in shadow",
+    "colour": "#ffdca0",
+    "ratio": "9:1",
+    "change": "the bars leave the wall and slide over her face as she says the word"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "she snaps up, arm out"
+    ],
+    [
+     0.6,
+     "freeze on twos, only the light moves"
+    ],
+    [
+     1.5,
+     "the light reaches her eyes on the key word"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Khabardar!",
+     "box": [
+      0.28,
+      0.745,
+      0.72,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "soft thud",
+    "paper"
+   ],
+   "out": "",
+   "why": "camera and light run at 30 frames, puppets at 12: that is the handmade feeling"
+  },
+  {
+   "id": "paper-lapse",
+   "film": "Ek Chaabi (made with this skill)",
+   "t": [
+    9.4,
+    11
+   ],
+   "job": "time jump without a title",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "A key on a nail, nine days in a second and a half",
+    "height": 1.42,
+    "angle": "level",
+    "fov": 46,
+    "pitch": 0,
+    "move": "push in 36 cm",
+    "hand": 0.1,
+    "focus": "keyy"
+   },
+   "layers": [
+    {
+     "id": "keyy",
+     "what": "brass key on a nail, swinging to rest",
+     "z": 1.1,
+     "box": [
+      0.5,
+      0.5,
+      0.62,
+      0.7
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "plaster wall, photo frame above",
+     "z": 1.2,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "the sun rises and sets nine times",
+    "pattern": "window bars sweep the wall",
+    "colour": "#ffd08a",
+    "ratio": "10:1",
+    "change": "day 1 takes 0.36 s, day 9 takes 0.10 s"
+   },
+   "air": "light haze",
+   "action": [
+    [
+     0,
+     "bars sweep, dark, sweep"
+    ],
+    [
+     0.55,
+     "the calendar page behind has changed"
+    ],
+    [
+     1.4,
+     "stops at noon"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Bees saal",
+     "box": [
+      0.3,
+      0.745,
+      0.7,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "ticks that speed up",
+    "one bell"
+   ],
+   "out": "",
+   "flat": 1
+  },
+  {
+   "id": "promo-apart",
+   "t": [
+    2.94,
+    6.01
+   ],
+   "job": "reveal: it is code",
+   "place": "dark blue workshop",
+   "camera": {
+    "shot": "Room as an open stage model",
+    "height": 4.3,
+    "fov": 40,
+    "move": "fly out 10 m in 1.2 s, then dive to her floating head",
+    "angle": "18 degrees down",
+    "focus": "dadi"
+   },
+   "layers": [
+    {
+     "id": "dadi",
+     "what": "her head, body and arms hang apart in the air",
+     "z": 9,
+     "box": [
+      0.25,
+      0.45,
+      0.62,
+      0.62
+     ],
+     "face": [
+      0.3,
+      0.46,
+      0.42,
+      0.54
+     ]
+    },
+    {
+     "id": "room",
+     "what": "room without ceiling and right wall",
+     "z": 11,
+     "box": [
+      0,
+      0.22,
+      1,
+      0.8
+     ]
+    },
+    {
+     "id": "void",
+     "what": "dark workshop",
+     "z": 30,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "ceiling and wall slide away"
+    ],
+    [
+     1.1,
+     "she looks down for her body"
+    ]
+   ],
+   "text": [
+    {
+     "say": "YEH CODE HAI!",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word",
+   "film": "Promo: Velqore Boss Skill",
+   "why": "a flat picture turns out to be a place: the strongest way to explain depth",
+   "flat": 1
+  },
+  {
+   "id": "promo-door",
+   "t": [
+    6.01,
+    9.36
+   ],
+   "job": "any video is a closed door",
+   "place": "dark blue workshop",
+   "camera": {
+    "shot": "The finished picture as a double door with a play-button keyhole",
+    "height": 1.7,
+    "fov": 40,
+    "move": "drift, then swing to the side to see the key turn",
+    "angle": "level",
+    "focus": "keyy"
+   },
+   "layers": [
+    {
+     "id": "keyy",
+     "what": "large brass key flies in",
+     "z": 5,
+     "box": [
+      0.3,
+      0.56,
+      0.62,
+      0.7
+     ]
+    },
+    {
+     "id": "door",
+     "what": "the flat picture, split in the middle",
+     "z": 6.5,
+     "box": [
+      0.1,
+      0.1,
+      0.9,
+      0.86
+     ]
+    },
+    {
+     "id": "room",
+     "what": "the set waiting behind it",
+     "z": 10,
+     "box": [
+      0,
+      0.3,
+      1,
+      0.8
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "door drops in"
+    ],
+    [
+     1.5,
+     "key arrives"
+    ],
+    [
+     2.2,
+     "turns, doors swing, the parts float out"
+    ]
+   ],
+   "text": [
+    {
+     "say": "KOI BHI VIDEO DO",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word",
+   "film": "Promo: Velqore Boss Skill",
+   "why": "the play button is a keyhole; the metaphor explains the product without a sentence",
+   "flat": 1
+  },
+  {
+   "id": "promo-rewind",
+   "t": [
+    21.51,
+    23.83
+   ],
+   "job": "proof: this film made itself",
+   "place": "wall of source code",
+   "camera": {
+    "shot": "This film runs backwards on a screen inside itself",
+    "height": 0,
+    "fov": 40,
+    "move": "push 0.7 m, then dive into the first frame",
+    "angle": "level",
+    "focus": "screen"
+   },
+   "layers": [
+    {
+     "id": "screen",
+     "what": "the film so far, in reverse",
+     "z": 7.5,
+     "box": [
+      0.14,
+      0.1,
+      0.86,
+      0.76
+     ]
+    },
+    {
+     "id": "code",
+     "what": "its real source code",
+     "z": 9.2,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "frame counter falls"
+    ],
+    [
+     1.7,
+     "frame 0"
+    ]
+   ],
+   "text": [
+    {
+     "say": "ISI NE BANAYA",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word",
+   "film": "Promo: Velqore Boss Skill",
+   "why": "the film contains itself, so the claim proves itself",
+   "flat": 1
+  },
+  {
+   "id": "promo-lock",
+   "t": [
+    23.83,
+    25.31
+   ],
+   "job": "payoff: the key has a lock",
+   "place": "old door",
+   "camera": {
+    "shot": "Brass padlock on a studded door",
+    "height": 0.1,
+    "fov": 34,
+    "move": "push 0.8 m",
+    "angle": "level",
+    "focus": "lock"
+   },
+   "layers": [
+    {
+     "id": "keyy",
+     "what": "the key from Ek Chaabi",
+     "z": 2.6,
+     "box": [
+      0.36,
+      0.38,
+      0.62,
+      0.62
+     ]
+    },
+    {
+     "id": "lock",
+     "what": "padlock engraved VELQORE BOSS SKILL",
+     "z": 2.9,
+     "box": [
+      0.12,
+      0.12,
+      0.86,
+      0.74
+     ]
+    },
+    {
+     "id": "door",
+     "what": "iron door",
+     "z": 3.1,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "key slides in"
+    ],
+    [
+     0.35,
+     "quarter turn"
+    ],
+    [
+     0.7,
+     "shackle jumps"
+    ]
+   ],
+   "text": [
+    {
+     "say": "BOSS SKILL",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word",
+   "film": "Promo: Velqore Boss Skill",
+   "why": "an object from an earlier story comes back and finally makes sense",
+   "flat": 1
+  },
+  {
+   "id": "promo-hall",
+   "t": [
+    25.31,
+    26.44
+   ],
+   "job": "address",
+   "place": "hall of films",
+   "camera": {
+    "shot": "Doors open on a hall of glowing films",
+    "height": 0.1,
+    "fov": 54,
+    "move": "glide in 2 m",
+    "angle": "level",
+    "focus": "hall"
+   },
+   "layers": [
+    {
+     "id": "card",
+     "what": "name and address",
+     "z": 1,
+     "box": [
+      0.05,
+      0.09,
+      0.95,
+      0.3
+     ],
+     "overlay": 1
+    },
+    {
+     "id": "hall",
+     "what": "twelve films on both walls, mirrored in the floor",
+     "z": 4,
+     "box": [
+      0,
+      0.3,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "light",
+     "what": "warm light at the end",
+     "z": 14,
+     "box": [
+      0.3,
+      0.3,
+      0.7,
+      0.63
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "doors swing"
+    ],
+    [
+     0.5,
+     "name and address stand still for two seconds"
+    ]
+   ],
+   "text": [
+    {
+     "say": "GITHUB PAR!",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word",
+   "film": "Promo: Velqore Boss Skill",
+   "why": "name and address stand still while the background moves",
+   "flat": 1
+  },
+  {
+   "id": "ad-burst",
+   "t": [
+    4.62,
+    6.1
+   ],
+   "job": "product entrance",
+   "place": "West 42nd Street at sunset",
+   "camera": {
+    "shot": "Car drives out of the steam and through its own name",
+    "height": 0.42,
+    "fov": 33,
+    "move": "still; lens tightens to 25, then opens to 46 as the car passes",
+    "angle": "level",
+    "focus": "car"
+   },
+   "layers": [
+    {
+     "id": "zebra",
+     "what": "white zebra stripes",
+     "z": 2,
+     "box": [
+      0,
+      0.66,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "car",
+     "what": "green racing car, head-on",
+     "z": 14,
+     "box": [
+      0.2,
+      0.42,
+      0.95,
+      0.72
+     ]
+    },
+    {
+     "id": "word",
+     "what": "BOSS, 6.7 m wide, stands in the street",
+     "z": 21,
+     "box": [
+      0.1,
+      0.2,
+      0.93,
+      0.44
+     ]
+    },
+    {
+     "id": "steam",
+     "what": "bank of steam, parted by the car",
+     "z": 27,
+     "box": [
+      0,
+      0.1,
+      1,
+      0.6
+     ],
+     "sharp": false
+    },
+    {
+     "id": "sun",
+     "what": "low sun between towers",
+     "z": 900,
+     "box": [
+      0.15,
+      0.35,
+      0.4,
+      0.52
+     ]
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "evening sun at the end of the street",
+    "fill": "warm soft light from the camera side",
+    "ratio": "6:1",
+    "colour": "#ffa758"
+   },
+   "action": [
+    [
+     0,
+     "word stands"
+    ],
+    [
+     0.2,
+     "car breaks through at 90 m/s"
+    ],
+    [
+     0.4,
+     "slow: 13 m/s, half a second"
+    ],
+    [
+     1.2,
+     "away past the lens"
+    ]
+   ],
+   "text": [
+    {
+     "say": "That... is the BOSS.",
+     "box": [
+      0.1,
+      0.2,
+      0.93,
+      0.44
+     ]
+    }
+   ],
+   "sound": [
+    "silence",
+    "engine comes in",
+    "air when it passes"
+   ],
+   "out": "cut on the beat",
+   "film": "Boss One NYC (car advert)",
+   "why": "fast, slow, fast: the slow part sells the product"
+  },
+  {
+   "id": "ad-freeze",
+   "t": [
+    12.14,
+    18.42
+   ],
+   "job": "three reasons to want it",
+   "place": "crossing on 42nd Street",
+   "camera": {
+    "shot": "The world stands still, one camera move around the car",
+    "height": 0.8,
+    "fov": 42,
+    "move": "half circle, 9 m to 4 m and back",
+    "angle": "level",
+    "focus": "the part that is named"
+   },
+   "layers": [
+    {
+     "id": "birds",
+     "what": "pigeons hang in the air",
+     "z": 3,
+     "box": [
+      0,
+      0.05,
+      1,
+      0.5
+     ]
+    },
+    {
+     "id": "car",
+     "what": "car in a drift, smoke and sparks frozen",
+     "z": 5,
+     "box": [
+      0,
+      0.42,
+      1,
+      0.8
+     ]
+    },
+    {
+     "id": "street",
+     "what": "cabs, shops, people with phones",
+     "z": 20,
+     "box": [
+      0,
+      0.2,
+      1,
+      0.6
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "evening sun at the end of the street",
+    "fill": "warm soft light from the camera side",
+    "ratio": "6:1",
+    "colour": "#ffa758"
+   },
+   "action": [
+    [
+     0,
+     "flash, everything stops"
+    ],
+    [
+     2.4,
+     "front wing"
+    ],
+    [
+     3.9,
+     "side"
+    ],
+    [
+     5.2,
+     "back, gold"
+    ],
+    [
+     6.2,
+     "time starts again"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Carved in carbon.",
+     "box": [
+      0.08,
+      0.14,
+      0.9,
+      0.3
+     ]
+    }
+   ],
+   "sound": [
+    "music and engine vanish",
+    "one heartbeat",
+    "soft bells"
+   ],
+   "out": "cut on the beat",
+   "film": "Boss One NYC (car advert)",
+   "why": "after noise, silence makes people look"
+  },
+  {
+   "id": "ad-bridge",
+   "t": [
+    18.74,
+    20.02
+   ],
+   "job": "release",
+   "place": "Brooklyn Bridge",
+   "camera": {
+    "shot": "Low on the road, the car shoots past into the arch",
+    "height": 0.55,
+    "fov": 58,
+    "move": "still, tilts down 1 m",
+    "angle": "level",
+    "focus": "arch"
+   },
+   "layers": [
+    {
+     "id": "road",
+     "what": "dark road with one white line",
+     "z": 1,
+     "box": [
+      0,
+      0.72,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "car",
+     "what": "car enters from the left",
+     "z": 4,
+     "box": [
+      0,
+      0.6,
+      0.4,
+      0.75
+     ]
+    },
+    {
+     "id": "arch",
+     "what": "stone arch, 48 m, golden",
+     "z": 27,
+     "box": [
+      0,
+      0,
+      1,
+      0.74
+     ]
+    },
+    {
+     "id": "cables",
+     "what": "web of cables, second tower",
+     "z": 100,
+     "box": [
+      0.25,
+      0.1,
+      0.75,
+      0.72
+     ]
+    }
+   ],
+   "light": {
+    "from": "behind the camera",
+    "key": "evening sun on the stone",
+    "fill": "sky",
+    "ratio": "5:1",
+    "colour": "#ffb26a"
+   },
+   "action": [
+    [
+     0,
+     "empty bridge"
+    ],
+    [
+     0.25,
+     "car flies past"
+    ],
+    [
+     1.2,
+     "gone in the arch"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "pitch falls as it passes"
+   ],
+   "out": "cut on the beat",
+   "film": "Boss One NYC (car advert)",
+   "why": "a tall thing makes a fast thing look faster"
+  },
+  {
+   "id": "ad-dadi",
+   "t": [
+    25.66,
+    27.9
+   ],
+   "job": "the punchline",
+   "place": "zebra crossing",
+   "camera": {
+    "shot": "Over the halo of the stopped car: one small grandmother",
+    "height": 1.42,
+    "fov": 40,
+    "move": "slow push 30 cm",
+    "angle": "level",
+    "focus": "grandmother"
+   },
+   "layers": [
+    {
+     "id": "halo",
+     "what": "halo, mirror and nose of the car",
+     "z": 1.2,
+     "box": [
+      0,
+      0.78,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "dadi",
+     "what": "paper grandmother with chai, finger up",
+     "z": 6,
+     "box": [
+      0.3,
+      0.38,
+      0.75,
+      0.74
+     ]
+    },
+    {
+     "id": "street",
+     "what": "cabs wait in soft lights",
+     "z": 40,
+     "box": [
+      0,
+      0.1,
+      1,
+      0.55
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "behind the camera",
+    "key": "low sun on her face",
+    "fill": "none",
+    "ratio": "6:1",
+    "colour": "#ffbe7c"
+   },
+   "action": [
+    [
+     0,
+     "she lifts the finger"
+    ],
+    [
+     0.9,
+     "wags it"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Dheere chala!",
+     "box": [
+      0.12,
+      0.16,
+      0.88,
+      0.28
+     ]
+    }
+   ],
+   "sound": [
+    "engine purrs very quietly",
+    "tanpura"
+   ],
+   "out": "cut on the beat",
+   "film": "Boss One NYC (car advert)",
+   "why": "the strongest thing in the film is stopped by the softest"
+  }
+ ]
+}

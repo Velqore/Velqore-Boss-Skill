@@ -1,0 +1,12 @@
+// A glass of cutting chai: ribbed tumbler, milky tea, a ring of foam. Transparent object, so it tests glass on see-through backgrounds.
+export const meta = { name: 'Cutting chai', size: [.06, .085, .06], elevation: 20, azimuth: 20 };
+export function build(K, o = {}) {
+  const { THREE, group, lathe, torus, hash, phy, mat, PI, sin, cos } = K, g = group(0, 0, 0, o.parent || K.scene), H = .085, r = y => .0215 + .0065 * (y / H);
+  const ribs = (geo, amp, top) => { const p = geo.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), R = Math.hypot(x, z), a = Math.atan2(z, x), k = Math.min(1, Math.max(0, (top - y) / .006)) * Math.min(1, Math.max(0, (y - .006) / .006)), q = 1 + amp * k * (Math.abs(sin(a * 6)) - .5); p.setX(i, x * q); p.setZ(i, z * q); } geo.computeVertexNormals(); return geo; };
+  const glass = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: .04, metalness: 0, transparent: true, opacity: .20, clearcoat: 1, clearcoatRoughness: .03, side: THREE.DoubleSide, depthWrite: false, envMapIntensity: 2.2 }), out = []; for (let i = 0; i <= 40; i++) out.push([r(i / 40 * H), i / 40 * H]);
+  const wall = lathe([[0, 0], [.018, 0], ...out], glass, 0, 0, 0, g, { c: false }); wall.geometry.dispose(); wall.geometry = ribs(new THREE.LatheGeometry([[0, 0], [.018, 0], ...out].map(p => new THREE.Vector2(...p)), 120), .055, H * .74); wall.renderOrder = 3;
+  torus(r(H), .0011, new THREE.MeshPhysicalMaterial({ color: 0xf4fbff, roughness: .05, transparent: true, opacity: .75, clearcoat: 1 }), 0, H, 0, g, { r: [PI / 2, 0, 0], n: 8, m: 64, c: false });
+  const L = .066, tea = [[0, .0062]]; for (let i = 0; i <= 24; i++) { const y = .0062 + (L - .0062) * i / 24; tea.push([r(y) * .925, y]); } tea.push([0, L]); const T = lathe([[0, 0], [1, 1]], phy(null, o.tea || 0xb8693a, { roughness: .28, clearcoat: .5, sheen: .3 }), 0, 0, 0, g); T.geometry.dispose(); T.geometry = ribs(new THREE.LatheGeometry(tea.map(p => new THREE.Vector2(...p)), 120), .045, H * .74);
+  const foam = phy(null, 0xe2b98c, { roughness: .6 }); torus(r(L) * .88, .0011, foam, 0, L, 0, g, { r: [PI / 2, 0, 0], n: 8, m: 60 }); for (let i = 0; i < 46; i++) { const a = hash(i) * 2 * PI, q = r(L) * (.60 + .27 * hash(i + 9)); K.add(new THREE.IcosahedronGeometry(.0006 + .0011 * hash(i + 5), 2), foam, cos(a) * q, L + .0002, sin(a) * q, g, { s: [1, .5, 1] }); }
+  g.scale.setScalar(o.scale || 1); return g;
+}

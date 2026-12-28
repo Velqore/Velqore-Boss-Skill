@@ -1,0 +1,357 @@
+{
+ "title": "Sample 06: glowing map explainer",
+ "credit": "Third-party reel by \"Avinash\" (watermark BY AVINASH), about a possible BRICS currency. Study of technique only.",
+ "note": "Key shots only; all cuts are in measured.json. Boxes were read off the frames, z is an estimate. Spoken text is not copied.",
+ "frame": {
+  "w": 720,
+  "h": 1280,
+  "fps": 30
+ },
+ "look": {
+  "material": "grey satellite relief, countries filled with one colour and a thick white glowing border, cut-out photos, 3D numbers",
+  "palette": [
+   "near black",
+   "violet, teal, red: one colour per country",
+   "green for good, red for bad"
+  ],
+  "finish": "strong glow, hard vignette",
+  "avoid": "white backgrounds, labels on every country"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    0,
+    1.4
+   ],
+   "job": "hook: the viewer's own country, lit",
+   "place": "dark world map",
+   "camera": {
+    "shot": "Map from above",
+    "height": 3,
+    "angle": "high angle",
+    "lens": 35,
+    "pitch": -60,
+    "move": "fast fall towards India, soft stop",
+    "hand": 0.05,
+    "focus": "india"
+   },
+   "layers": [
+    {
+     "id": "head",
+     "what": "cut-out portrait",
+     "z": 2.6,
+     "box": [
+      0.3,
+      0.66,
+      0.66,
+      1
+     ]
+    },
+    {
+     "id": "india",
+     "what": "country in red with a glowing white border",
+     "z": 3,
+     "box": [
+      0.12,
+      0.42,
+      0.98,
+      0.98
+     ]
+    },
+    {
+     "id": "land",
+     "what": "grey relief",
+     "z": 3.1,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "every border is its own light, the land is almost black",
+    "colour": "#ffffff",
+    "ratio": "12:1",
+    "pattern": "white glow leaks over the coast"
+   },
+   "action": [
+    [
+     0,
+     "border draws itself"
+    ],
+    [
+     0.4,
+     "colour fills up"
+    ],
+    [
+     0.7,
+     "portrait rises"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "deep hit, air"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s02",
+   "t": [
+    1.4,
+    4
+   ],
+   "job": "the group",
+   "place": "dark world map",
+   "camera": {
+    "shot": "Map from above, wide",
+    "height": 9,
+    "angle": "high angle",
+    "lens": 35,
+    "pitch": -50,
+    "move": "pulls back and tilts",
+    "hand": 0.05,
+    "focus": "note"
+   },
+   "layers": [
+    {
+     "id": "note",
+     "what": "large banknote with flags",
+     "z": 7,
+     "box": [
+      0.38,
+      0.4,
+      0.66,
+      0.55
+     ]
+    },
+    {
+     "id": "lands",
+     "what": "three lit countries",
+     "z": 9,
+     "box": [
+      0.05,
+      0.3,
+      1,
+      0.72
+     ]
+    },
+    {
+     "id": "dark",
+     "what": "night side of the map",
+     "z": 12,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "every border is its own light, the land is almost black",
+    "colour": "#ffffff",
+    "ratio": "12:1",
+    "pattern": "white glow leaks over the coast"
+   },
+   "action": [
+    [
+     0,
+     "country after country lights up on its name"
+    ],
+    [
+     1.2,
+     "the note lands between them"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "one hit per country"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s03",
+   "t": [
+    4.5,
+    10
+   ],
+   "job": "proof",
+   "place": "dark world map",
+   "camera": {
+    "shot": "Map, tilted",
+    "height": 7,
+    "angle": "high angle",
+    "lens": 35,
+    "pitch": -45,
+    "move": "drifts, leans 6 degrees",
+    "hand": 0.05,
+    "focus": "paper"
+   },
+   "layers": [
+    {
+     "id": "paper",
+     "what": "torn white paper with one sentence",
+     "z": 4,
+     "box": [
+      0.05,
+      0.12,
+      0.8,
+      0.34
+     ]
+    },
+    {
+     "id": "ring",
+     "what": "flags on a red line that closes to a circle",
+     "z": 7,
+     "box": [
+      0.05,
+      0.35,
+      1,
+      0.9
+     ]
+    },
+    {
+     "id": "map",
+     "what": "lit countries",
+     "z": 8,
+     "box": [
+      0,
+      0.2,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "every border is its own light, the land is almost black",
+    "colour": "#ffffff",
+    "ratio": "12:1",
+    "pattern": "white glow leaks over the coast"
+   },
+   "action": [
+    [
+     0,
+     "text types itself"
+    ],
+    [
+     1.2,
+     "highlighter runs over the key words"
+    ],
+    [
+     2.5,
+     "flags travel along the circle"
+    ]
+   ],
+   "text": [
+    {
+     "say": "one sentence on paper",
+     "box": [
+      0.08,
+      0.14,
+      0.78,
+      0.33
+     ]
+    }
+   ],
+   "sound": [
+    "marker on paper"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s04",
+   "t": [
+    19,
+    23
+   ],
+   "job": "consequence",
+   "place": "dark world map",
+   "camera": {
+    "shot": "Map, sideways flight",
+    "height": 6,
+    "angle": "high angle",
+    "lens": 35,
+    "pitch": -50,
+    "move": "whip to Europe, stop",
+    "hand": 0.05,
+    "focus": "europe"
+   },
+   "layers": [
+    {
+     "id": "word",
+     "what": "red 3D words on the land",
+     "z": 5.5,
+     "box": [
+      0.32,
+      0.55,
+      0.98,
+      0.72
+     ]
+    },
+    {
+     "id": "europe",
+     "what": "countries turn red, a falling line inside them",
+     "z": 6,
+     "box": [
+      0.3,
+      0.2,
+      1,
+      0.75
+     ]
+    },
+    {
+     "id": "map",
+     "what": "dark map",
+     "z": 7,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "every border is its own light, the land is almost black",
+    "colour": "#ffffff",
+    "ratio": "12:1",
+    "pattern": "white glow leaks over the coast"
+   },
+   "action": [
+    [
+     0,
+     "colour changes from white to red"
+    ],
+    [
+     0.6,
+     "number counts up"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two words on the map",
+     "box": [
+      0.32,
+      0.55,
+      0.96,
+      0.72
+     ]
+    }
+   ],
+   "sound": [
+    "falling tone"
+   ],
+   "out": "hard cut"
+  }
+ ]
+}

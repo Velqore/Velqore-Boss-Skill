@@ -1,0 +1,820 @@
+{
+ "title": "Sample 04 talk into graphics",
+ "credit": "Third-party reel, saved as \"Recent works for my client, I am a video editor since 1 year\". The editor is not named in the picture. Study of technique only.",
+ "note": "Boxes were read off frame grids, z is metres from the lens and is an estimate for flat graphics. Spoken text is not copied; \"say\" only describes the amount of text.",
+ "frame": {
+  "w": 720,
+  "h": 1280,
+  "fps": 30
+ },
+ "look": {
+  "material": "low-key interview footage; graphics made of light: hairlines, dark glass, one neon colour at a time",
+  "palette": [
+   "near black #09060a",
+   "skin and grey #857d74",
+   "one light colour per idea: cyan, green, yellow, orange"
+  ],
+  "finish": "dark vignette below the chest so that white words always have a quiet ground",
+  "avoid": "boxes behind words, more than one glowing colour in a shot, two fonts of equal weight"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    0,
+    1.45
+   ],
+   "job": "hook: he is already in the middle of a thought",
+   "place": "dark studio",
+   "camera": {
+    "shot": "Medium close shot",
+    "height": "seated eye level",
+    "angle": "level",
+    "lens": 60,
+    "pitch": 0,
+    "move": "starts 28 % closer and pulls out in 10 frames",
+    "hand": 0.2,
+    "focus": "man"
+   },
+   "layers": [
+    {
+     "id": "mic",
+     "what": "black microphone, near and soft",
+     "z": 0.7,
+     "box": [
+      0.62,
+      0.42,
+      1,
+      0.72
+     ],
+     "sharp": false
+    },
+    {
+     "id": "man",
+     "what": "bearded man with folded arms",
+     "z": 1.3,
+     "box": [
+      0.0,
+      0.1,
+      0.95,
+      0.95
+     ],
+     "face": [
+      0.28,
+      0.14,
+      0.7,
+      0.45
+     ]
+    },
+    {
+     "id": "room",
+     "what": "blue and green room, soft",
+     "z": 4,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "one hard warm key on the face, blue practical light behind",
+    "colour": "#e0a070",
+    "ratio": "10:1",
+    "pattern": "half of the face in shadow, picture falls to black below the chest"
+   },
+   "action": [
+    [
+     0,
+     "the frame opens"
+    ],
+    [
+     0.06,
+     "words appear one at a time on his chest, each one grey first, then white"
+    ],
+    [
+     0.88,
+     "the key word in a serif, a cyan line draws itself under it"
+    ]
+   ],
+   "text": [
+    {
+     "say": "small line, key word underlined",
+     "box": [
+      0.2,
+      0.55,
+      0.75,
+      0.65
+     ]
+    }
+   ],
+   "sound": [
+    "air",
+    "bright touch with the line"
+   ],
+   "out": "the light goes down"
+  },
+  {
+   "id": "s02",
+   "t": [
+    1.45,
+    5.05
+   ],
+   "job": "the list becomes a thing",
+   "place": "dark studio",
+   "camera": {
+    "shot": "The same shot, 85 % darker",
+    "height": "seated eye level",
+    "angle": "level",
+    "lens": 60,
+    "pitch": 0,
+    "move": "locked, the card moves",
+    "hand": 0.2,
+    "focus": "card"
+   },
+   "layers": [
+    {
+     "id": "card",
+     "what": "sheet of dark glass with hairlines, rows 01, 02, 03",
+     "z": 0.9,
+     "box": [
+      0.12,
+      0.28,
+      0.9,
+      0.76
+     ]
+    },
+    {
+     "id": "man",
+     "what": "the man, almost black",
+     "z": 1.3,
+     "box": [
+      0.0,
+      0.1,
+      0.95,
+      0.95
+     ],
+     "sharp": false
+    },
+    {
+     "id": "room",
+     "what": "black room",
+     "z": 4,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "the glass itself, lines at 60 % white",
+    "colour": "#d8d8dc",
+    "ratio": "6:1"
+   },
+   "action": [
+    [
+     0,
+     "the card swings in from a steep angle, 8 frames"
+    ],
+    [
+     0.4,
+     "each row is filled word by word as he says it"
+    ],
+    [
+     2.2,
+     "the card turns to the other side, slowly"
+    ]
+   ],
+   "text": [
+    {
+     "say": "three numbered rows",
+     "box": [
+      0.2,
+      0.34,
+      0.84,
+      0.6
+     ]
+    }
+   ],
+   "sound": [
+    "soft tick for each row"
+   ],
+   "out": "the card blurs, a line starts on top of it"
+  },
+  {
+   "id": "s03",
+   "t": [
+    5.05,
+    7.23
+   ],
+   "job": "the promise draws itself",
+   "place": "dark studio",
+   "camera": {
+    "shot": "The same shot, blurred",
+    "height": "seated eye level",
+    "angle": "level",
+    "lens": 60,
+    "pitch": 0,
+    "move": "locked",
+    "hand": 0.2,
+    "focus": "line"
+   },
+   "layers": [
+    {
+     "id": "line",
+     "what": "neon line that climbs, two lines of text beside its start",
+     "z": 0.8,
+     "box": [
+      0.15,
+      0.33,
+      0.8,
+      0.66
+     ]
+    },
+    {
+     "id": "card",
+     "what": "the glass card, out of focus",
+     "z": 1.0,
+     "box": [
+      0.3,
+      0.35,
+      0.75,
+      0.75
+     ],
+     "sharp": false
+    },
+    {
+     "id": "room",
+     "what": "man and room, nearly black, green light",
+     "z": 2,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "green neon",
+    "colour": "#39ff6a",
+    "ratio": "12:1"
+   },
+   "action": [
+    [
+     0,
+     "the line starts at the lower left"
+    ],
+    [
+     0.5,
+     "text lights up"
+    ],
+    [
+     1.6,
+     "it breaks upwards at the end and everything stays for a second"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two short lines",
+     "box": [
+      0.18,
+      0.33,
+      0.62,
+      0.4
+     ]
+    }
+   ],
+   "sound": [
+    "rise"
+   ],
+   "out": "hard cut on a high hit"
+  },
+  {
+   "id": "s04",
+   "t": [
+    7.23,
+    9.17
+   ],
+   "job": "the claim, from the mouth",
+   "place": "grey studio",
+   "camera": {
+    "shot": "Profile close shot",
+    "height": "eye level",
+    "angle": "level",
+    "lens": 85,
+    "pitch": 0,
+    "move": "handheld only",
+    "hand": 0.2,
+    "focus": "face"
+   },
+   "layers": [
+    {
+     "id": "mic",
+     "what": "black microphone, near and soft",
+     "z": 0.7,
+     "box": [
+      0.68,
+      0.7,
+      1,
+      0.98
+     ],
+     "sharp": false
+    },
+    {
+     "id": "face",
+     "what": "his profile, looks right",
+     "z": 0.9,
+     "box": [
+      0.0,
+      0.03,
+      0.62,
+      0.96
+     ],
+     "face": [
+      0.1,
+      0.08,
+      0.6,
+      0.7
+     ]
+    },
+    {
+     "id": "big",
+     "what": "the big word starts behind his forehead",
+     "z": 1.4,
+     "box": [
+      0.5,
+      0.18,
+      0.95,
+      0.3
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "grey wall, empty space on the right",
+     "z": 3,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "soft side light",
+    "colour": "#d8b8a0",
+    "ratio": "8:1",
+    "pattern": "shadow on the lower half"
+   },
+   "action": [
+    [
+     0,
+     "a small blue arrow leaves his mouth and pulls the words out"
+    ],
+    [
+     0.7,
+     "the big word glows yellow behind the head"
+    ],
+    [
+     1.3,
+     "the end of the sentence under it"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two words, one of them big",
+     "box": [
+      0.62,
+      0.62,
+      0.94,
+      0.7
+     ]
+    }
+   ],
+   "sound": [
+    "high touch, then bass"
+   ],
+   "out": "the picture closes into a circle"
+  },
+  {
+   "id": "s05",
+   "t": [
+    9.17,
+    13.95
+   ],
+   "job": "three reasons, he stays in the picture",
+   "place": "dark page",
+   "camera": {
+    "shot": "Circle portrait and list",
+    "height": 1.2,
+    "angle": "level",
+    "lens": 50,
+    "pitch": 0,
+    "move": "pull out -73 %, moves to the right",
+    "hand": 0.2,
+    "focus": "disc"
+   },
+   "layers": [
+    {
+     "id": "disc",
+     "what": "his profile inside a pale disc at the left edge",
+     "z": 1.0,
+     "box": [
+      0,
+      0.31,
+      0.34,
+      0.65
+     ],
+     "face": [
+      0.08,
+      0.34,
+      0.26,
+      0.56
+     ]
+    },
+    {
+     "id": "list",
+     "what": "three lines with small yellow arrows",
+     "z": 1.1,
+     "box": [
+      0.4,
+      0.36,
+      0.95,
+      0.63
+     ]
+    },
+    {
+     "id": "stars",
+     "what": "four-pointed yellow stars, some blurred",
+     "z": 1.6,
+     "box": [
+      0.4,
+      0.05,
+      0.98,
+      0.92
+     ],
+     "sharp": false
+    },
+    {
+     "id": "dark",
+     "what": "dark grey page",
+     "z": 5,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "even",
+    "colour": "#c8c8c8",
+    "ratio": "4:1"
+   },
+   "action": [
+    [
+     0,
+     "the frame becomes a disc and rolls aside in 8 frames"
+    ],
+    [
+     0.3,
+     "line one, word by word"
+    ],
+    [
+     1.9,
+     "line two"
+    ],
+    [
+     3.0,
+     "line three"
+    ],
+    [
+     4.6,
+     "everything overexposes"
+    ]
+   ],
+   "text": [
+    {
+     "say": "three lines",
+     "box": [
+      0.44,
+      0.36,
+      0.94,
+      0.62
+     ]
+    }
+   ],
+   "sound": [
+    "tick per line"
+   ],
+   "out": "white flash, 3 frames up, 4 down",
+   "flat": true
+  },
+  {
+   "id": "s06",
+   "t": [
+    13.95,
+    14.95
+   ],
+   "job": "the turn, close",
+   "place": "dark studio",
+   "camera": {
+    "shot": "Close shot",
+    "height": "eye level",
+    "angle": "level",
+    "lens": 85,
+    "pitch": 0,
+    "move": "comes out of the flash, still",
+    "hand": 0.2,
+    "focus": "man"
+   },
+   "layers": [
+    {
+     "id": "mic",
+     "what": "black microphone, near and soft",
+     "z": 0.7,
+     "box": [
+      0.7,
+      0.7,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "man",
+     "what": "his face, frontal",
+     "z": 0.9,
+     "box": [
+      0,
+      0.0,
+      1,
+      0.95
+     ],
+     "face": [
+      0.15,
+      0.05,
+      0.85,
+      0.7
+     ]
+    },
+    {
+     "id": "dark",
+     "what": "black",
+     "z": 3,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "one hard warm key on the face, blue practical light behind",
+    "colour": "#e0a070",
+    "ratio": "10:1",
+    "pattern": "half of the face in shadow, picture falls to black below the chest"
+   },
+   "action": [
+    [
+     0,
+     "four frames of falling light"
+    ],
+    [
+     0.35,
+     "the key word, larger, under the first"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two words",
+     "box": [
+      0.1,
+      0.71,
+      0.6,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "the strongest thump of the film"
+   ],
+   "out": "the frame gets smaller",
+   "why": "The closest shot belongs to the most important sentence."
+  },
+  {
+   "id": "s07",
+   "t": [
+    14.95,
+    18.17
+   ],
+   "job": "his picture was only one of many",
+   "place": "photo album on a phone",
+   "camera": {
+    "shot": "Phone screen, frontal",
+    "height": 1,
+    "angle": "level",
+    "lens": 50,
+    "pitch": 0,
+    "move": "zoom out in 6 frames; pictures slide by one place",
+    "hand": 0.2,
+    "focus": "photo"
+   },
+   "layers": [
+    {
+     "id": "photo",
+     "what": "the film continues inside a photo with round corners",
+     "z": 1,
+     "box": [
+      0.18,
+      0.17,
+      0.82,
+      0.83
+     ],
+     "face": [
+      0.25,
+      0.2,
+      0.75,
+      0.55
+     ]
+    },
+    {
+     "id": "ui",
+     "what": "white album page with thumbnails and thin blue icons",
+     "z": 1.1,
+     "box": [
+      0.05,
+      0.05,
+      0.95,
+      0.93
+     ]
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "white screen",
+    "colour": "#fcfdff",
+    "ratio": "2:1"
+   },
+   "action": [
+    [
+     0,
+     "the full frame shrinks into the album"
+    ],
+    [
+     0.75,
+     "swipe: a dark street replaces him"
+    ],
+    [
+     1.2,
+     "words at two corners, one in a serif"
+    ],
+    [
+     2.85,
+     "the photo closes into a soft pill and disappears"
+    ]
+   ],
+   "text": [
+    {
+     "say": "two short pieces",
+     "box": [
+      0.22,
+      0.67,
+      0.6,
+      0.76
+     ]
+    }
+   ],
+   "sound": [
+    "the widest sound of the film"
+   ],
+   "out": "white to black through a dot",
+   "flat": true
+  },
+  {
+   "id": "s08",
+   "t": [
+    18.17,
+    22.67
+   ],
+   "job": "the way to the goal, as navigation",
+   "place": "black road map",
+   "camera": {
+    "shot": "Map from above",
+    "height": 2,
+    "angle": "straight down",
+    "lens": 35,
+    "pitch": -90,
+    "move": "follows the arrow, turns with it, rushes, then stops",
+    "hand": 0.4,
+    "focus": "arrow"
+   },
+   "layers": [
+    {
+     "id": "dash",
+     "what": "white dashes drift past",
+     "z": 0.6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "arrow",
+     "what": "orange disc with a white arrow",
+     "z": 1.5,
+     "box": [
+      0.3,
+      0.38,
+      0.7,
+      0.62
+     ]
+    },
+    {
+     "id": "road",
+     "what": "grey roads, the driven part is yellow; numbers 01, 17, 86 on white discs",
+     "z": 1.6,
+     "box": [
+      0.1,
+      0,
+      0.9,
+      1
+     ]
+    },
+    {
+     "id": "cup",
+     "what": "gold trophy at the end of the line",
+     "z": 1.4,
+     "box": [
+      0.28,
+      0.18,
+      0.75,
+      0.57
+     ]
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "the line itself",
+    "colour": "#f6e12f",
+    "ratio": "16:1"
+   },
+   "action": [
+    [
+     0,
+     "arrow pops up, a white ring closes around it"
+    ],
+    [
+     1.1,
+     "the map races under it with motion blur, numbers fly by"
+    ],
+    [
+     2.6,
+     "it stops at the last number"
+    ],
+    [
+     2.9,
+     "the trophy grows out of the arrow, one word beside it"
+    ]
+   ],
+   "text": [
+    {
+     "say": "one word",
+     "box": [
+      0.22,
+      0.41,
+      0.45,
+      0.47
+     ]
+    }
+   ],
+   "sound": [
+    "ticks",
+    "bass on the trophy"
+   ],
+   "out": "ends on the picture",
+   "why": "An abstract sentence gets a place, a direction and an arrival."
+  }
+ ]
+}

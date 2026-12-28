@@ -1,0 +1,1023 @@
+{
+ "title": "Promo: Velqore Boss Skill",
+ "frame": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "look": {
+  "material": "paper puppets with torn edges and brass pins, plaster, printed tiles, old brass and steel; everything measured is drawn in thin cyan light",
+  "palette": [
+   "midnight #0a1628",
+   "plaster #cdb48a",
+   "brass #b8842f",
+   "cyan #5fe3ff only for measurements",
+   "yellow #ffc62e only for the spoken word"
+  ],
+  "finish": "shallow focus, soft bloom, film grain",
+  "avoid": "floating interface clutter, robot imagery, neon grids, letters drawn by a model"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    0,
+    2.94
+   ],
+   "job": "hook: a shot nobody filmed",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "Grandmother in a camera viewfinder",
+    "height": 0.98,
+    "fov": 40,
+    "move": "6 cm push; the recording sign is struck out on \"nahi\"",
+    "angle": "level",
+    "focus": "dadi"
+   },
+   "layers": [
+    {
+     "id": "dadi",
+     "what": "paper grandmother, eyes follow the lens",
+     "z": 1.6,
+     "box": [
+      0,
+      0.36,
+      1,
+      1
+     ],
+     "face": [
+      0.1,
+      0.44,
+      0.74,
+      0.72
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "window bars sweeping over plaster",
+     "z": 2.9,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "viewfinder on"
+    ],
+    [
+     1.9,
+     "red line through REC"
+    ]
+   ],
+   "text": [
+    {
+     "say": "YEH SHOT",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s02",
+   "t": [
+    2.94,
+    6.01
+   ],
+   "job": "reveal: it is code",
+   "place": "dark blue workshop",
+   "camera": {
+    "shot": "Room as an open stage model",
+    "height": 4.3,
+    "fov": 40,
+    "move": "fly out 10 m in 1.2 s, then dive to her floating head",
+    "angle": "18 degrees down",
+    "focus": "dadi"
+   },
+   "layers": [
+    {
+     "id": "dadi",
+     "what": "her head, body and arms hang apart in the air",
+     "z": 9,
+     "box": [
+      0.25,
+      0.45,
+      0.62,
+      0.62
+     ],
+     "face": [
+      0.3,
+      0.46,
+      0.42,
+      0.54
+     ]
+    },
+    {
+     "id": "room",
+     "what": "room without ceiling and right wall",
+     "z": 11,
+     "box": [
+      0,
+      0.22,
+      1,
+      0.8
+     ]
+    },
+    {
+     "id": "void",
+     "what": "dark workshop",
+     "z": 30,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "ceiling and wall slide away"
+    ],
+    [
+     1.1,
+     "she looks down for her body"
+    ]
+   ],
+   "text": [
+    {
+     "say": "YEH CODE HAI!",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s03",
+   "t": [
+    6.01,
+    9.36
+   ],
+   "job": "any video is a closed door",
+   "place": "dark blue workshop",
+   "camera": {
+    "shot": "The finished picture as a double door with a play-button keyhole",
+    "height": 1.7,
+    "fov": 40,
+    "move": "drift, then swing to the side to see the key turn",
+    "angle": "level",
+    "focus": "keyy"
+   },
+   "layers": [
+    {
+     "id": "keyy",
+     "what": "large brass key flies in",
+     "z": 5,
+     "box": [
+      0.3,
+      0.56,
+      0.62,
+      0.7
+     ]
+    },
+    {
+     "id": "door",
+     "what": "the flat picture, split in the middle",
+     "z": 6.5,
+     "box": [
+      0.1,
+      0.1,
+      0.9,
+      0.86
+     ]
+    },
+    {
+     "id": "room",
+     "what": "the set waiting behind it",
+     "z": 10,
+     "box": [
+      0,
+      0.3,
+      1,
+      0.8
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "door drops in"
+    ],
+    [
+     1.5,
+     "key arrives"
+    ],
+    [
+     2.2,
+     "turns, doors swing, the parts float out"
+    ]
+   ],
+   "text": [
+    {
+     "say": "KOI BHI VIDEO DO",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s04",
+   "t": [
+    9.36,
+    13.48
+   ],
+   "job": "five measurements, one per word",
+   "place": "the opened set",
+   "camera": {
+    "shot": "Five quick stations",
+    "height": 1.4,
+    "fov": 38,
+    "move": "snap to a new station on every word, settle in 0.2 s",
+    "angle": "level",
+    "focus": "dadi"
+   },
+   "layers": [
+    {
+     "id": "label",
+     "what": "measured label on a leader line",
+     "z": 2,
+     "box": [
+      0.3,
+      0.14,
+      0.95,
+      0.24
+     ]
+    },
+    {
+     "id": "dadi",
+     "what": "grandmother in pieces, or whole for LIGHT",
+     "z": 3.5,
+     "box": [
+      0.25,
+      0.38,
+      0.75,
+      0.9
+     ],
+     "face": [
+      0.3,
+      0.39,
+      0.6,
+      0.52
+     ]
+    },
+    {
+     "id": "set",
+     "what": "room parts",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "camera: cone of lines"
+    ],
+    [
+     0.8,
+     "light: half her face in the sun"
+    ],
+    [
+     1.5,
+     "depth: ruler on the floor"
+    ],
+    [
+     2.3,
+     "material: four spheres"
+    ],
+    [
+     3.3,
+     "voice: bars"
+    ]
+   ],
+   "text": [
+    {
+     "say": "CAMERA!",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s05",
+   "t": [
+    13.48,
+    17.45
+   ],
+   "job": "written down",
+   "place": "dark",
+   "camera": {
+    "shot": "Code card",
+    "height": 0,
+    "fov": 40,
+    "move": "slow turn, spins away at the end",
+    "angle": "level",
+    "focus": "card"
+   },
+   "layers": [
+    {
+     "id": "card",
+     "what": "spatial.json writes itself",
+     "z": 8,
+     "box": [
+      0.1,
+      0.13,
+      0.9,
+      0.74
+     ]
+    },
+    {
+     "id": "dark",
+     "what": "blue black",
+     "z": 30,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "typing"
+    ],
+    [
+     1.8,
+     "a light bar reads every line"
+    ],
+    [
+     3.4,
+     "spins into the next shot"
+    ]
+   ],
+   "text": [
+    {
+     "say": "SPATIAL PROMPT",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s06",
+   "t": [
+    17.45,
+    18.82
+   ],
+   "job": "result one: films",
+   "place": "dark",
+   "camera": {
+    "shot": "Curved wall of nine running films",
+    "height": 0,
+    "fov": 46,
+    "move": "push 2 m",
+    "angle": "level",
+    "focus": "mid"
+   },
+   "layers": [
+    {
+     "id": "mid",
+     "what": "centre film",
+     "z": 6.3,
+     "box": [
+      0.35,
+      0.26,
+      0.65,
+      0.56
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "eight more",
+     "z": 6.6,
+     "box": [
+      0,
+      0,
+      1,
+      0.95
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "screens snap in one after another"
+    ],
+    [
+     0.8,
+     "all play"
+    ]
+   ],
+   "text": [
+    {
+     "say": "NAYE VIDEOS",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s07",
+   "t": [
+    18.82,
+    19.87
+   ],
+   "job": "result two: objects",
+   "place": "round table",
+   "camera": {
+    "shot": "Key, chai and padlock, scanned from light to matter",
+    "height": 1.35,
+    "fov": 36,
+    "move": "slow slide",
+    "angle": "level",
+    "focus": "keyy"
+   },
+   "layers": [
+    {
+     "id": "keyy",
+     "what": "brass key",
+     "z": 6,
+     "box": [
+      0.4,
+      0.32,
+      0.6,
+      0.66
+     ]
+    },
+    {
+     "id": "side",
+     "what": "chai glass and padlock",
+     "z": 6.6,
+     "box": [
+      0.08,
+      0.3,
+      0.95,
+      0.66
+     ]
+    },
+    {
+     "id": "table",
+     "what": "dark table with a brass edge",
+     "z": 7,
+     "box": [
+      0,
+      0.6,
+      1,
+      0.9
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back right",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "a ring of light rises"
+    ],
+    [
+     0.7,
+     "below it everything is solid"
+    ]
+   ],
+   "text": [
+    {
+     "say": "3D OBJECTS",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s08",
+   "t": [
+    19.87,
+    21.51
+   ],
+   "job": "result three: web",
+   "place": "dark",
+   "camera": {
+    "shot": "Phone page with a live glass on it",
+    "height": 0,
+    "fov": 40,
+    "move": "rises from below, turns to us",
+    "angle": "level",
+    "focus": "hand"
+   },
+   "layers": [
+    {
+     "id": "hand",
+     "what": "cursor drags the glass",
+     "z": 5.9,
+     "box": [
+      0.4,
+      0.5,
+      0.75,
+      0.66
+     ]
+    },
+    {
+     "id": "page",
+     "what": "page",
+     "z": 7,
+     "box": [
+      0.12,
+      0.06,
+      0.88,
+      0.73
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "page arrives"
+    ],
+    [
+     0.55,
+     "cursor turns the glass"
+    ]
+   ],
+   "text": [
+    {
+     "say": "WEBSITE ASSETS!",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s09",
+   "t": [
+    21.51,
+    23.83
+   ],
+   "job": "proof: this film made itself",
+   "place": "wall of source code",
+   "camera": {
+    "shot": "This film runs backwards on a screen inside itself",
+    "height": 0,
+    "fov": 40,
+    "move": "push 0.7 m, then dive into the first frame",
+    "angle": "level",
+    "focus": "screen"
+   },
+   "layers": [
+    {
+     "id": "screen",
+     "what": "the film so far, in reverse",
+     "z": 7.5,
+     "box": [
+      0.14,
+      0.1,
+      0.86,
+      0.76
+     ]
+    },
+    {
+     "id": "code",
+     "what": "its real source code",
+     "z": 9.2,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "frame counter falls"
+    ],
+    [
+     1.7,
+     "frame 0"
+    ]
+   ],
+   "text": [
+    {
+     "say": "ISI NE BANAYA",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s10",
+   "t": [
+    23.83,
+    25.31
+   ],
+   "job": "payoff: the key has a lock",
+   "place": "old door",
+   "camera": {
+    "shot": "Brass padlock on a studded door",
+    "height": 0.1,
+    "fov": 34,
+    "move": "push 0.8 m",
+    "angle": "level",
+    "focus": "lock"
+   },
+   "layers": [
+    {
+     "id": "keyy",
+     "what": "the key from Ek Chaabi",
+     "z": 2.6,
+     "box": [
+      0.36,
+      0.38,
+      0.62,
+      0.62
+     ]
+    },
+    {
+     "id": "lock",
+     "what": "padlock engraved VELQORE BOSS SKILL",
+     "z": 2.9,
+     "box": [
+      0.12,
+      0.12,
+      0.86,
+      0.74
+     ]
+    },
+    {
+     "id": "door",
+     "what": "iron door",
+     "z": 3.1,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "key slides in"
+    ],
+    [
+     0.35,
+     "quarter turn"
+    ],
+    [
+     0.7,
+     "shackle jumps"
+    ]
+   ],
+   "text": [
+    {
+     "say": "BOSS SKILL",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s11",
+   "t": [
+    25.31,
+    26.44
+   ],
+   "job": "address",
+   "place": "hall of films",
+   "camera": {
+    "shot": "Doors open on a hall of glowing films",
+    "height": 0.1,
+    "fov": 54,
+    "move": "glide in 2 m",
+    "angle": "level",
+    "focus": "hall"
+   },
+   "layers": [
+    {
+     "id": "card",
+     "what": "name and address",
+     "z": 1,
+     "box": [
+      0.05,
+      0.09,
+      0.95,
+      0.3
+     ],
+     "overlay": 1
+    },
+    {
+     "id": "hall",
+     "what": "twelve films on both walls, mirrored in the floor",
+     "z": 4,
+     "box": [
+      0,
+      0.3,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "light",
+     "what": "warm light at the end",
+     "z": 14,
+     "box": [
+      0.3,
+      0.3,
+      0.7,
+      0.63
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "doors swing"
+    ],
+    [
+     0.5,
+     "name and address stand still for two seconds"
+    ]
+   ],
+   "text": [
+    {
+     "say": "GITHUB PAR!",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  },
+  {
+   "id": "s12",
+   "t": [
+    26.44,
+    27.87
+   ],
+   "job": "slogan and loop",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "Same framing as shot one",
+    "height": 0.98,
+    "fov": 40,
+    "move": "hold; the last frame is the first",
+    "angle": "level",
+    "focus": "dadi"
+   },
+   "layers": [
+    {
+     "id": "dadi",
+     "what": "grandmother, arm up, one-tooth smile",
+     "z": 1.5,
+     "box": [
+      0,
+      0.36,
+      1,
+      1
+     ],
+     "face": [
+      0.1,
+      0.44,
+      0.74,
+      0.72
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "wall",
+     "z": 2.9,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm sun",
+    "fill": "blue workshop light",
+    "ratio": "8:1",
+    "colour": "#ffe0ac"
+   },
+   "action": [
+    [
+     0,
+     "two words"
+    ],
+    [
+     0.9,
+     "arm sinks, smile goes, REC comes back"
+    ]
+   ],
+   "text": [
+    {
+     "say": "KAAM AAYEGI!",
+     "box": [
+      0.12,
+      0.745,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "sound": [
+    "see sound.py"
+   ],
+   "out": "on the word"
+  }
+ ]
+}

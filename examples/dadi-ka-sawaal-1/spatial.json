@@ -1,0 +1,1825 @@
+{
+ "title": "Dadi Ka Sawaal 1: meri chai mein jahaaz",
+ "frame": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "look": {
+  "material": "torn kraft-paper grandmother and a smooth 3D cartoon host in one real-feeling kitchen; maps made of flour and spices",
+  "palette": [
+   "ochre #d2a86a",
+   "bottle green #2f6b5a",
+   "steel",
+   "blue flame",
+   "yellow #ffc62e for the key word"
+  ],
+  "finish": "sun bars, light haze, grain, soft bloom",
+  "avoid": "flat light, floating objects, text over faces or over India"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    0,
+    1.45
+   ],
+   "job": "hook: a ship fights a storm",
+   "place": "a pan of tea, 20 cm wide",
+   "camera": {
+    "shot": "Ship at water height",
+    "height": 1.15,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "rolls with the waves, 8 cm from the ship",
+    "hand": 0.4,
+    "focus": "ship",
+    "blur_px": 16
+   },
+   "layers": [
+    {
+     "id": "water",
+     "what": "dark blue water with foam, later tea brown",
+     "z": 0.04,
+     "box": [
+      0,
+      0.55,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "ship",
+     "what": "paper boat with two red gas cylinders",
+     "z": 0.08,
+     "box": [
+      0.02,
+      0.18,
+      0.98,
+      0.62
+     ]
+    },
+    {
+     "id": "face",
+     "what": "giant face of the grandmother behind the clouds",
+     "z": 0.95,
+     "box": [
+      0.05,
+      0,
+      0.95,
+      0.4
+     ],
+     "face": [
+      0.12,
+      0.02,
+      0.86,
+      0.34
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "back left",
+    "key": "cold storm light, two far lightnings",
+    "colour": "#bfd6ff",
+    "ratio": "14:1",
+    "pattern": "one bright path on the water",
+    "change": "on NAHI the clouds open and warm kitchen light falls in"
+   },
+   "action": [
+    [
+     0.34,
+     "lightning"
+    ],
+    [
+     0.62,
+     "second lightning"
+    ],
+    [
+     0.75,
+     "the clouds open: a giant face looks down, the sea turns into tea"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Yeh SAMUNDAR nahi hai",
+     "box": [
+      0.12,
+      0.62,
+      0.9,
+      0.79
+     ]
+    }
+   ],
+   "sound": [
+    "wind and water",
+    "two far thunders, soft"
+   ],
+   "out": "same take",
+   "why": "The first word says sea, the picture agrees, then both are taken away."
+  },
+  {
+   "id": "s02",
+   "t": [
+    1.45,
+    3.06
+   ],
+   "job": "the scale flips",
+   "place": "kitchen",
+   "camera": {
+    "shot": "Exponential pull back to a medium close-up",
+    "height": 1.44,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "from 8 cm to 1.3 m in 0.8 s",
+    "hand": 0.4,
+    "focus": "dadi",
+    "blur_px": 9
+   },
+   "layers": [
+    {
+     "id": "pan",
+     "what": "steel pan with the ship in it",
+     "z": 1.3,
+     "box": [
+      0,
+      0.68,
+      0.45,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "dadi",
+     "what": "paper grandmother bends over the pan",
+     "z": 2.0,
+     "box": [
+      0.1,
+      0.24,
+      1,
+      0.9
+     ],
+     "face": [
+      0.28,
+      0.32,
+      0.66,
+      0.56
+     ]
+    },
+    {
+     "id": "shelf",
+     "what": "ochre plaster, green tiles, steel boxes and spice jars",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille, warm",
+    "colour": "#ffd9a4",
+    "ratio": "8:1",
+    "pattern": "slanted bars on wall and faces"
+   },
+   "action": [
+    [
+     0,
+     "everything shrinks"
+    ],
+    [
+     0.75,
+     "the word CHAI, a spoon-clear clink"
+    ]
+   ],
+   "text": [
+    {
+     "say": "yeh Dadi ki CHAI hai!",
+     "box": [
+      0.16,
+      0.6,
+      0.86,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "rising tone, all storm sounds stop"
+   ],
+   "out": "jump cut, small punch"
+  },
+  {
+   "id": "s03",
+   "t": [
+    3.06,
+    4.98
+   ],
+   "job": "her face carries it",
+   "place": "kitchen",
+   "camera": {
+    "shot": "Close-up",
+    "height": 1.47,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "16 cm in, handheld",
+    "hand": 0.7,
+    "focus": "dadi",
+    "blur_px": 9
+   },
+   "layers": [
+    {
+     "id": "rim",
+     "what": "edge of the pan",
+     "z": 0.8,
+     "box": [
+      0,
+      0.93,
+      0.5,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "dadi",
+     "what": "arms fly up, mouth open",
+     "z": 1.7,
+     "box": [
+      0,
+      0.34,
+      1,
+      1
+     ],
+     "face": [
+      0.24,
+      0.44,
+      0.72,
+      0.72
+     ]
+    },
+    {
+     "id": "word",
+     "what": "the word JAHAAZ?! stands behind her",
+     "z": 2.3,
+     "box": [
+      0.05,
+      0.18,
+      0.97,
+      0.36
+     ]
+    },
+    {
+     "id": "shelf",
+     "what": "ochre plaster, green tiles, steel boxes and spice jars",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille, warm",
+    "colour": "#ffd9a4",
+    "ratio": "8:1",
+    "pattern": "slanted bars on wall and faces"
+   },
+   "action": [
+    [
+     0.2,
+     "Haaye Ram!"
+    ],
+    [
+     1.4,
+     "the word grows behind her head"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Meri chai mein",
+     "box": [
+      0.2,
+      0.73,
+      0.8,
+      0.78
+     ]
+    }
+   ],
+   "sound": [
+    "thud on the word"
+   ],
+   "out": "jump cut"
+  },
+  {
+   "id": "s04",
+   "t": [
+    4.98,
+    7.98
+   ],
+   "job": "the expert laughs, and promises a secret",
+   "place": "kitchen",
+   "camera": {
+    "shot": "Two-shot",
+    "height": 1.44,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "22 cm in",
+    "hand": 0.4,
+    "focus": "gora",
+    "blur_px": 9
+   },
+   "layers": [
+    {
+     "id": "counter",
+     "what": "granite",
+     "z": 1.2,
+     "box": [
+      0,
+      0.76,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "ship",
+     "what": "the ship now floats above her, as big as a cat",
+     "z": 2.4,
+     "box": [
+      0.1,
+      0.15,
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "id": "dadi",
+     "what": "she looks up at it",
+     "z": 3.0,
+     "box": [
+      0,
+      0.38,
+      0.4,
+      0.8
+     ],
+     "face": [
+      0.06,
+      0.44,
+      0.32,
+      0.58
+     ]
+    },
+    {
+     "id": "gora",
+     "what": "cartoon host laughs, then points at the ship",
+     "z": 3.1,
+     "box": [
+      0.4,
+      0.22,
+      1,
+      0.8
+     ],
+     "face": [
+      0.62,
+      0.28,
+      0.95,
+      0.47
+     ]
+    },
+    {
+     "id": "shelf",
+     "what": "ochre plaster, green tiles, steel boxes and spice jars",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille, warm",
+    "colour": "#ffd9a4",
+    "ratio": "8:1",
+    "pattern": "slanted bars on wall and faces"
+   },
+   "action": [
+    [
+     0,
+     "he springs up laughing"
+    ],
+    [
+     1.2,
+     "the ship rises out of the pan"
+    ],
+    [
+     1.4,
+     "small sign: END MEIN: IS VIDEO KA SECRET"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Aise hi JAHAAZ",
+     "box": [
+      0.14,
+      0.62,
+      0.88,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "pop",
+    "three bells"
+   ],
+   "out": "dive into the counter"
+  },
+  {
+   "id": "s05",
+   "t": [
+    7.98,
+    9.79
+   ],
+   "job": "the problem, as a traffic jam",
+   "place": "flour map: Gulf, close",
+   "camera": {
+    "shot": "Slanted top view",
+    "height": 1.3,
+    "angle": "high angle",
+    "fov": 40,
+    "pitch": -60,
+    "move": "lands in 0.45 s",
+    "hand": 0.15,
+    "focus": "ships",
+    "blur_px": 0
+   },
+   "layers": [
+    {
+     "id": "ships",
+     "what": "five paper ships push into each other",
+     "z": 1.5,
+     "box": [
+      0.28,
+      0.28,
+      0.62,
+      0.46
+     ]
+    },
+    {
+     "id": "land",
+     "what": "Gulf states in chilli powder, Iran in pepper",
+     "z": 1.6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun over a stone slab",
+    "colour": "#ffd9a4",
+    "ratio": "6:1",
+    "pattern": "every coast throws a small shadow"
+   },
+   "action": [
+    [
+     0.1,
+     "they sail in one line"
+    ],
+    [
+     1.1,
+     "the first one stops, the others bump into it"
+    ]
+   ],
+   "text": [
+    {
+     "say": "saare jahaaz ATAK gaye",
+     "box": [
+      0.18,
+      0.62,
+      0.82,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "five wooden knocks"
+   ],
+   "out": "blur in place",
+   "flat": true
+  },
+  {
+   "id": "s06",
+   "t": [
+    9.79,
+    11.1
+   ],
+   "job": "two big eyes ask why",
+   "place": "kitchen",
+   "camera": {
+    "shot": "Big close-up",
+    "height": 1.5,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "jumps 20 cm closer on KYUN",
+    "hand": 0.9,
+    "focus": "dadi",
+    "blur_px": 9
+   },
+   "layers": [
+    {
+     "id": "dadi",
+     "what": "her face fills the frame",
+     "z": 1.2,
+     "box": [
+      0,
+      0.25,
+      1,
+      1
+     ],
+     "face": [
+      0.1,
+      0.32,
+      0.92,
+      0.86
+     ]
+    },
+    {
+     "id": "shelf",
+     "what": "ochre plaster, green tiles, steel boxes and spice jars",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille, warm",
+    "colour": "#ffd9a4",
+    "ratio": "8:1",
+    "pattern": "slanted bars on wall and faces"
+   },
+   "action": [
+    [
+     0,
+     "eyes jump left and right"
+    ],
+    [
+     0.85,
+     "they stop"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Atak gaye? KYUN?",
+     "box": [
+      0.2,
+      0.1,
+      0.8,
+      0.26
+     ]
+    }
+   ],
+   "sound": [
+    "short whoosh"
+   ],
+   "out": "soft focus",
+   "flat": true
+  },
+  {
+   "id": "s07",
+   "t": [
+    11.1,
+    13.35
+   ],
+   "job": "the dark moment",
+   "place": "flour map: Gulf, close",
+   "camera": {
+    "shot": "The same map, closer",
+    "height": 1.2,
+    "angle": "high angle",
+    "fov": 40,
+    "pitch": -60,
+    "move": "pushes in as the pin drops",
+    "hand": 0.15,
+    "focus": "pin",
+    "blur_px": 0
+   },
+   "layers": [
+    {
+     "id": "pin",
+     "what": "rolling pin across the strait of Hormuz",
+     "z": 1.3,
+     "box": [
+      0.5,
+      0.2,
+      0.9,
+      0.46
+     ]
+    },
+    {
+     "id": "ships",
+     "what": "ships behind it",
+     "z": 1.4,
+     "box": [
+      0.28,
+      0.28,
+      0.6,
+      0.46
+     ]
+    },
+    {
+     "id": "land",
+     "what": "map in red half-light",
+     "z": 1.5,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "a quarter of the light, red",
+    "colour": "#ff7a4a",
+    "ratio": "14:1",
+    "change": "bars close on JUNG"
+   },
+   "action": [
+    [
+     0.02,
+     "red dust"
+    ],
+    [
+     0.5,
+     "the rolling pin lands"
+    ]
+   ],
+   "text": [
+    {
+     "say": "JUNG! HORMUZ",
+     "box": [
+      0.18,
+      0.62,
+      0.86,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "deep breath",
+    "wooden thud"
+   ],
+   "out": "blurs and darkens",
+   "flat": true
+  },
+  {
+   "id": "s08",
+   "t": [
+    13.35,
+    14.49
+   ],
+   "job": "what it means for her",
+   "place": "kitchen, light goes down",
+   "camera": {
+    "shot": "Low, over the flame",
+    "height": 1.13,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "22 cm in, very handheld",
+    "hand": 1,
+    "focus": "flame",
+    "blur_px": 6
+   },
+   "layers": [
+    {
+     "id": "flame",
+     "what": "the gas flame sputters under the pan",
+     "z": 1.0,
+     "box": [
+      0.18,
+      0.55,
+      0.78,
+      0.92
+     ]
+    },
+    {
+     "id": "dadi",
+     "what": "she throws up her arms behind it",
+     "z": 1.8,
+     "box": [
+      0,
+      0.25,
+      1,
+      0.75
+     ],
+     "face": [
+      0.28,
+      0.36,
+      0.66,
+      0.54
+     ]
+    },
+    {
+     "id": "shelf",
+     "what": "ochre plaster, green tiles, steel boxes and spice jars",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "sun fades to a third",
+    "colour": "#ffd0a0",
+    "ratio": "10:1"
+   },
+   "action": [
+    [
+     0.1,
+     "the flame jumps and shrinks"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Toh mera CHULHA?!",
+     "box": [
+      0.14,
+      0.14,
+      0.86,
+      0.29
+     ]
+    }
+   ],
+   "sound": [
+    "gas sputter"
+   ],
+   "out": "whip"
+  },
+  {
+   "id": "s09",
+   "t": [
+    14.49,
+    16.42
+   ],
+   "job": "the way out: navigation view",
+   "place": "flour map, Gulf of Mexico",
+   "camera": {
+    "shot": "Behind the ship, from above",
+    "height": 1.7,
+    "angle": "steep high angle",
+    "fov": 40,
+    "pitch": -60,
+    "move": "follows its curve",
+    "hand": 0.2,
+    "focus": "ship",
+    "blur_px": 9
+   },
+   "layers": [
+    {
+     "id": "ship",
+     "what": "the ship from behind",
+     "z": 1.9,
+     "box": [
+      0.42,
+      0.52,
+      0.58,
+      0.74
+     ]
+    },
+    {
+     "id": "coast",
+     "what": "US coast in blue powder",
+     "z": 2.0,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun over a stone slab",
+    "colour": "#ffd9a4",
+    "ratio": "6:1",
+    "pattern": "every coast throws a small shadow"
+   },
+   "action": [
+    [
+     0.2,
+     "number 1 and the label USA pop up"
+    ]
+   ],
+   "text": [
+    {
+     "say": "India ne AMERICA se",
+     "box": [
+      0.18,
+      0.62,
+      0.84,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "air",
+    "paper"
+   ],
+   "out": "the frame shrinks to a dot",
+   "flat": true
+  },
+  {
+   "id": "s10",
+   "t": [
+    16.42,
+    19.53
+   ],
+   "job": "how far that is",
+   "place": "flour map, world",
+   "camera": {
+    "shot": "Whole journey, diagonal",
+    "height": 10.7,
+    "angle": "high angle from the south-east",
+    "fov": 40,
+    "pitch": -55,
+    "move": "slow push",
+    "hand": 0.12,
+    "focus": "route",
+    "blur_px": 0
+   },
+   "layers": [
+    {
+     "id": "route",
+     "what": "yellow seeds round Africa, numbers 1, 15, 30, 45",
+     "z": 14,
+     "box": [
+      0,
+      0.28,
+      0.95,
+      0.62
+     ]
+    },
+    {
+     "id": "india",
+     "what": "India, complete",
+     "z": 12,
+     "box": [
+      0.76,
+      0.46,
+      0.98,
+      0.58
+     ]
+    },
+    {
+     "id": "bowl",
+     "what": "bowl of flour",
+     "z": 13,
+     "box": [
+      0.3,
+      0.0,
+      0.7,
+      0.12
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun over a stone slab",
+    "colour": "#ffd9a4",
+    "ratio": "6:1",
+    "pattern": "every coast throws a small shadow"
+   },
+   "action": [
+    [
+     0.1,
+     "the ship runs, numbers light up"
+    ],
+    [
+     1.6,
+     "the short way through the Gulf appears for comparison"
+    ]
+   ],
+   "text": [
+    {
+     "say": "MAHINE bhar ka!",
+     "box": [
+      0.18,
+      0.62,
+      0.8,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "four bells, each higher"
+   ],
+   "out": "blurs and darkens",
+   "map": "india",
+   "complete": true
+  },
+  {
+   "id": "s11",
+   "t": [
+    19.53,
+    22.66
+   ],
+   "job": "6 becomes 34",
+   "place": "dark green room",
+   "camera": {
+    "shot": "Wide, slightly from above",
+    "height": 3.4,
+    "angle": "slightly high",
+    "fov": 40,
+    "pitch": -15,
+    "move": "slow push, backs off on the number",
+    "hand": 0.25,
+    "focus": "number",
+    "blur_px": 0
+   },
+   "layers": [
+    {
+     "id": "field",
+     "what": "one hundred red gas cylinders",
+     "z": 6.4,
+     "box": [
+      0.03,
+      0.5,
+      0.97,
+      0.88
+     ]
+    },
+    {
+     "id": "gora",
+     "what": "host beside the number",
+     "z": 10,
+     "box": [
+      0.66,
+      0.26,
+      0.98,
+      0.56
+     ],
+     "face": [
+      0.76,
+      0.27,
+      0.9,
+      0.36
+     ]
+    },
+    {
+     "id": "number",
+     "what": "6 %, then 34 %, behind the field",
+     "z": 10.6,
+     "box": [
+      0.03,
+      0.28,
+      0.78,
+      0.5
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "dark green plaster",
+     "z": 11,
+     "box": [
+      0,
+      0,
+      1,
+      0.55
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "one warm key",
+    "colour": "#ffd9a4",
+    "ratio": "9:1"
+   },
+   "action": [
+    [
+     1.4,
+     "six cylinders turn blue"
+    ],
+    [
+     2.45,
+     "28 more, half-strength flash"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Import mein AMERICA",
+     "box": [
+      0.18,
+      0.1,
+      0.84,
+      0.24
+     ]
+    }
+   ],
+   "sound": [
+    "music stops before the number"
+   ],
+   "out": "whip",
+   "flat": true
+  },
+  {
+   "id": "s12",
+   "t": [
+    22.66,
+    25.8
+   ],
+   "job": "at home nothing changed",
+   "place": "kitchen",
+   "camera": {
+    "shot": "Close on Dadi, then three-shot",
+    "height": 1.44,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "pulls out 90 cm",
+    "hand": 0.4,
+    "focus": "cyl",
+    "blur_px": 9
+   },
+   "layers": [
+    {
+     "id": "cyl",
+     "what": "red household cylinder with a paper price tag",
+     "z": 2.0,
+     "box": [
+      0.3,
+      0.4,
+      0.7,
+      0.76
+     ]
+    },
+    {
+     "id": "dadi",
+     "what": "suspicious, then surprised",
+     "z": 3.0,
+     "box": [
+      0,
+      0.36,
+      0.36,
+      0.8
+     ],
+     "face": [
+      0.04,
+      0.41,
+      0.28,
+      0.55
+     ]
+    },
+    {
+     "id": "gora",
+     "what": "he leans on the counter",
+     "z": 3.1,
+     "box": [
+      0.56,
+      0.22,
+      1,
+      0.78
+     ],
+     "face": [
+      0.68,
+      0.28,
+      0.95,
+      0.46
+     ]
+    },
+    {
+     "id": "shelf",
+     "what": "ochre plaster, green tiles, steel boxes and spice jars",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille, warm",
+    "colour": "#ffd9a4",
+    "ratio": "8:1",
+    "pattern": "slanted bars on wall and faces"
+   },
+   "action": [
+    [
+     0.1,
+     "Aur DAAM?"
+    ],
+    [
+     1.9,
+     "the tag drops and swings"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Delhi mein, June se wahi!",
+     "box": [
+      0.14,
+      0.71,
+      0.86,
+      0.79
+     ]
+    }
+   ],
+   "sound": [
+    "wood and paper"
+   ],
+   "out": "soft focus"
+  },
+  {
+   "id": "s13",
+   "t": [
+    25.8,
+    27.41
+   ],
+   "job": "the joke",
+   "place": "kitchen",
+   "camera": {
+    "shot": "Medium close-up",
+    "height": 1.42,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "10 cm in, focus goes to the glass",
+    "hand": 0.4,
+    "focus": "dadi",
+    "blur_px": 9
+   },
+   "layers": [
+    {
+     "id": "tea",
+     "what": "glass of tea pushed at the lens",
+     "z": 0.64,
+     "box": [
+      0.72,
+      0.4,
+      1,
+      0.66
+     ]
+    },
+    {
+     "id": "dadi",
+     "what": "she laughs",
+     "z": 1.95,
+     "box": [
+      0.1,
+      0.3,
+      0.98,
+      0.84
+     ],
+     "face": [
+      0.25,
+      0.36,
+      0.62,
+      0.53
+     ]
+    },
+    {
+     "id": "shelf",
+     "what": "ochre plaster, green tiles, steel boxes and spice jars",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille, warm",
+    "colour": "#ffd9a4",
+    "ratio": "8:1",
+    "pattern": "slanted bars on wall and faces"
+   },
+   "action": [
+    [
+     0.7,
+     "the glass comes at you"
+    ]
+   ],
+   "text": [
+    {
+     "say": "CHAI pila de!",
+     "box": [
+      0.1,
+      0.63,
+      0.84,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "two clinks"
+   ],
+   "out": "match cut: this picture is on a phone"
+  },
+  {
+   "id": "s14",
+   "t": [
+    27.41,
+    29.7
+   ],
+   "job": "who made this?",
+   "place": "kitchen counter",
+   "camera": {
+    "shot": "Phone, from full screen to object and back in",
+    "height": 1.01,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "34 cm back, then straight into the screen",
+    "hand": 0.06,
+    "focus": "phone",
+    "blur_px": 7
+   },
+   "layers": [
+    {
+     "id": "phone",
+     "what": "phone with this film, one swipe, then the page of the skill",
+     "z": 0.55,
+     "box": [
+      0.27,
+      0.17,
+      0.73,
+      0.67
+     ]
+    },
+    {
+     "id": "dadi",
+     "what": "she peeps in",
+     "z": 1.7,
+     "box": [
+      0,
+      0.0,
+      0.36,
+      0.52
+     ],
+     "sharp": false
+    },
+    {
+     "id": "gora",
+     "what": "he peeps in",
+     "z": 1.8,
+     "box": [
+      0.62,
+      0.0,
+      1,
+      0.5
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille, warm",
+    "colour": "#ffd9a4",
+    "ratio": "8:1",
+    "pattern": "slanted bars on wall and faces"
+   },
+   "action": [
+    [
+     0,
+     "the screen fills the frame"
+    ],
+    [
+     1.85,
+     "swipe"
+    ],
+    [
+     2.0,
+     "the camera falls into the page"
+    ]
+   ],
+   "text": [
+    {
+     "say": "VIDEO banaya kisne?",
+     "box": [
+      0.2,
+      0.63,
+      0.8,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "falling tone",
+    "swipe"
+   ],
+   "out": "through the screen"
+  },
+  {
+   "id": "s15",
+   "t": [
+    29.7,
+    31.25
+   ],
+   "job": "the name, then something goes in",
+   "place": "dark studio, motion graphics",
+   "camera": {
+    "shot": "Frontal, like a poster",
+    "height": 0,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "pulls back 1.3 m, then rests",
+    "hand": 0,
+    "focus": "card",
+    "blur_px": 0
+   },
+   "layers": [
+    {
+     "id": "card",
+     "what": "page of the repository, turns over and becomes a video",
+     "z": 3.0,
+     "box": [
+      0.24,
+      0.22,
+      0.76,
+      0.8
+     ]
+    },
+    {
+     "id": "words",
+     "what": "BOSS in yellow above, SKILL in cyan below, both behind the card",
+     "z": 3.6,
+     "box": [
+      0.04,
+      0.0,
+      0.96,
+      0.96
+     ]
+    },
+    {
+     "id": "dots",
+     "what": "dot grid drifts",
+     "z": 5.2,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "the drawing itself glows",
+    "colour": "#5fe3ff",
+    "ratio": "20:1"
+   },
+   "action": [
+    [
+     0.1,
+     "BOSS"
+    ],
+    [
+     0.4,
+     "SKILL"
+    ],
+    [
+     0.75,
+     "the card turns over"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Koi bhi VIDEO daalo",
+     "box": [
+      0.2,
+      0.12,
+      0.8,
+      0.24
+     ]
+    }
+   ],
+   "sound": [
+    "two deep notes",
+    "paper"
+   ],
+   "out": "same take",
+   "flat": true
+  },
+  {
+   "id": "s16",
+   "t": [
+    31.25,
+    34.02
+   ],
+   "job": "open it: one layer for each word",
+   "place": "dark studio, motion graphics",
+   "camera": {
+    "shot": "The card lies down, layers rise",
+    "height": 0.2,
+    "angle": "slightly high",
+    "fov": 40,
+    "pitch": -6,
+    "move": "backs off 90 cm while it opens",
+    "hand": 0,
+    "focus": "stack",
+    "blur_px": 0
+   },
+   "layers": [
+    {
+     "id": "stack",
+     "what": "four glass sheets float over the video: focus frame, light beams, motion path, sound wave",
+     "z": 3.4,
+     "box": [
+      0.02,
+      0.24,
+      0.98,
+      0.92
+     ]
+    },
+    {
+     "id": "labels",
+     "what": "CAMERA, LIGHT, MOTION, AWAAZ on thin lines",
+     "z": 3.0,
+     "box": [
+      0.05,
+      0.28,
+      0.95,
+      0.78
+     ]
+    },
+    {
+     "id": "dots",
+     "what": "dot grid",
+     "z": 5.4,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "the drawing itself glows",
+    "colour": "#5fe3ff",
+    "ratio": "20:1"
+   },
+   "action": [
+    [
+     0,
+     "CAMERA"
+    ],
+    [
+     0.65,
+     "LIGHT"
+    ],
+    [
+     1.0,
+     "MOTION"
+    ],
+    [
+     1.4,
+     "AWAAZ, moves with his voice"
+    ],
+    [
+     1.95,
+     "everything spreads"
+    ]
+   ],
+   "text": [
+    {
+     "say": "sab KHOL deti hai",
+     "box": [
+      0.25,
+      0.06,
+      0.75,
+      0.23
+     ]
+    }
+   ],
+   "sound": [
+    "four notes that build a chord"
+   ],
+   "out": "layers fall together",
+   "flat": true
+  },
+  {
+   "id": "s17",
+   "t": [
+    34.02,
+    35.17
+   ],
+   "job": "and something new comes out",
+   "place": "dark studio, motion graphics",
+   "camera": {
+    "shot": "Frontal",
+    "height": 0,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "pushes in",
+    "hand": 0,
+    "focus": "card",
+    "blur_px": 0
+   },
+   "layers": [
+    {
+     "id": "card",
+     "what": "a new picture every 0.15 s: key, room, Dadi, storm",
+     "z": 2.4,
+     "box": [
+      0.06,
+      0.1,
+      0.94,
+      0.9
+     ]
+    },
+    {
+     "id": "dots",
+     "what": "dot grid",
+     "z": 4.6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front",
+    "key": "the drawing itself glows",
+    "colour": "#5fe3ff",
+    "ratio": "20:1"
+   },
+   "action": [
+    [
+     0.4,
+     "soft flash, ring of dots"
+    ],
+    [
+     0.45,
+     "four films in a row"
+    ]
+   ],
+   "text": [
+    {
+     "say": "naya video BANA deti hai",
+     "box": [
+      0.2,
+      0.62,
+      0.8,
+      0.79
+     ]
+    }
+   ],
+   "sound": [
+    "rise, one deep note, chord"
+   ],
+   "out": "whip up",
+   "flat": true
+  },
+  {
+   "id": "s18",
+   "t": [
+    35.17,
+    36.09
+   ],
+   "job": "she wants it",
+   "place": "kitchen",
+   "camera": {
+    "shot": "Close-up",
+    "height": 1.46,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "24 cm in",
+    "hand": 0.8,
+    "focus": "dadi",
+    "blur_px": 9
+   },
+   "layers": [
+    {
+     "id": "dadi",
+     "what": "both arms up, jumping",
+     "z": 1.5,
+     "box": [
+      0,
+      0.28,
+      1,
+      1
+     ],
+     "face": [
+      0.22,
+      0.36,
+      0.76,
+      0.64
+     ]
+    },
+    {
+     "id": "shelf",
+     "what": "ochre plaster, green tiles, steel boxes and spice jars",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille, warm",
+    "colour": "#ffd9a4",
+    "ratio": "8:1",
+    "pattern": "slanted bars on wall and faces"
+   },
+   "action": [
+    [
+     0,
+     "arms shake"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Mujhe bhi CHAHIYE!",
+     "box": [
+      0.14,
+      0.68,
+      0.86,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "music back"
+   ],
+   "out": "whip"
+  },
+  {
+   "id": "s19",
+   "t": [
+    36.09,
+    40.17
+   ],
+   "job": "comment, follow, and back into the storm",
+   "place": "kitchen, then the pan",
+   "camera": {
+    "shot": "Two-shot, then the fall back to 8 cm",
+    "height": 1.45,
+    "angle": "level",
+    "fov": 40,
+    "pitch": 0,
+    "move": "16 cm in, then 2.6 m in 0.6 s",
+    "hand": 0.4,
+    "focus": "gora",
+    "blur_px": 9
+   },
+   "layers": [
+    {
+     "id": "ui",
+     "what": "comment box: BOSS types itself, gets sent; small BOSS bubbles rise; FOLLOW becomes FOLLOWING",
+     "z": 0.5,
+     "box": [
+      0.06,
+      0.1,
+      0.94,
+      0.3
+     ]
+    },
+    {
+     "id": "dadi",
+     "what": "she waves",
+     "z": 3.0,
+     "box": [
+      0,
+      0.38,
+      0.4,
+      0.8
+     ],
+     "face": [
+      0.06,
+      0.44,
+      0.32,
+      0.58
+     ]
+    },
+    {
+     "id": "gora",
+     "what": "he points up, then at you",
+     "z": 3.1,
+     "box": [
+      0.4,
+      0.22,
+      1,
+      0.8
+     ],
+     "face": [
+      0.62,
+      0.3,
+      0.95,
+      0.47
+     ]
+    },
+    {
+     "id": "shelf",
+     "what": "ochre plaster, green tiles, steel boxes and spice jars",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille, warm",
+    "colour": "#ffd9a4",
+    "ratio": "8:1",
+    "pattern": "slanted bars on wall and faces"
+   },
+   "action": [
+    [
+     0.55,
+     "B O S S"
+    ],
+    [
+     1.0,
+     "send"
+    ],
+    [
+     1.9,
+     "FOLLOW"
+    ],
+    [
+     3.45,
+     "the camera falls into the pan, clouds close, the first frame is back"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Toh COMMENT karo",
+     "box": [
+      0.14,
+      0.62,
+      0.86,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "four key clicks, one pop",
+    "wind"
+   ],
+   "out": "loops into the first frame"
+  }
+ ]
+}

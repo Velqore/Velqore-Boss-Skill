@@ -1,0 +1,50 @@
+[
+ {
+  "t": 0.0,
+  "what": "start",
+  "bass": {
+   "db_over_usual": -12.8,
+   "offset": 0.16
+  },
+  "highs": {
+   "db_over_usual": 1.1,
+   "offset": 0.11
+  },
+  "sides": {
+   "db_over_usual": -13.8,
+   "offset": 0.21
+  }
+ },
+ {
+  "t": 14.33,
+  "what": "asked for",
+  "bass": {
+   "db_over_usual": 17.4,
+   "offset": 0.16
+  },
+  "highs": {
+   "db_over_usual": 16.5,
+   "offset": 0.18
+  },
+  "sides": {
+   "db_over_usual": 2.5,
+   "offset": -0.15
+  }
+ },
+ {
+  "t": 33.33,
+  "what": "asked for",
+  "bass": {
+   "db_over_usual": 5.0,
+   "offset": 0.02
+  },
+  "highs": {
+   "db_over_usual": 14.9,
+   "offset": -0.14
+  },
+  "sides": {
+   "db_over_usual": 2.7,
+   "offset": -0.15
+  }
+ }
+]

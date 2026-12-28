@@ -1,0 +1,15 @@
+{
+ "note": "Free edge-tts voices with a performance on top. Pitch is in Hz, rate in percent, melody widens the pitch movement, body moves throat size (over 1 = younger), wobble = old-age shake.",
+ "presets": {
+  "gora": {"voice": "en-US-AndrewMultilingualNeural", "rate": 20, "pitch": 2, "melody": 1.25, "use": "Gora: excited, confident Hinglish host with a foreign lilt. 240-260 words a minute."},
+  "storyteller": {"voice": "en-US-AndrewMultilingualNeural", "rate": 2, "pitch": -4, "melody": 1.15, "use": "Warm, close, dry-humoured narrator. Mock-documentary, bedtime mystery."},
+  "crime": {"voice": "en-US-AndrewMultilingualNeural", "rate": -4, "pitch": -10, "melody": 1.0, "use": "Low, slow, serious. True crime."},
+  "aura": {"voice": "en-US-ChristopherNeural", "rate": -8, "pitch": -12, "melody": 1.0, "use": "Heavy male voice for myth, aura and trailers."},
+  "young-man": {"voice": "hi-IN-MadhurNeural", "rate": 8, "pitch": 6, "melody": 1.3, "use": "Friendly young Indian man, natural Hindi."},
+  "tired-man": {"voice": "hi-IN-MadhurNeural", "rate": -4, "pitch": -6, "melody": 1.05, "use": "Same man, older or fed up."},
+  "kid": {"voice": "hi-IN-SwaraNeural", "rate": 8, "pitch": 30, "melody": 1.35, "body": 1.16, "use": "Small boy or girl. Never use for anything but a cartoon child."},
+  "mummy": {"voice": "hi-IN-SwaraNeural", "rate": 6, "pitch": 0, "melody": 1.4, "use": "Indian mother, quick and scolding."},
+  "dadi": {"voice": "hi-IN-SwaraNeural", "rate": -6, "pitch": -34, "melody": 1.45, "body": 0.93, "wobble": 0.45, "use": "Grandmother: lower, shaky, big swings when she scolds."},
+  "newsreader": {"voice": "hi-IN-MadhurNeural", "rate": 12, "pitch": -2, "melody": 1.1, "use": "Hindi news read."}
+ }
+}

@@ -1,0 +1,4655 @@
+{
+ "a1": {
+  "set": "bow",
+  "start": 0.7,
+  "length": 2.343,
+  "line": "KOHRE MEIN SE NIKLA EK JAHAAZ",
+  "camera": [
+   {
+    "position": [
+     -57.94,
+     6.25,
+     -236
+    ],
+    "look": [
+     0.45,
+     0.09,
+     0.89
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     -56.29,
+     4.78,
+     -236
+    ],
+    "look": [
+     0.43,
+     0.1,
+     0.9
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     -54.6,
+     4.22,
+     -236
+    ],
+    "look": [
+     0.42,
+     0.11,
+     0.9
+    ],
+    "fov": 46
+   }
+  ]
+ },
+ "a2": {
+  "set": "ship",
+  "start": 3.543,
+  "length": 5.384,
+  "line": "ISKE ANDAR ITNI GAS HAI, JITNI 50 LAKH SE ZYADA GHARELU CYLINDER MEIN HOTI HAI",
+  "camera": [
+   {
+    "position": [
+     -90.44,
+     91.4,
+     -188.94
+    ],
+    "look": [
+     0.7,
+     -0.43,
+     0.57
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     -79.04,
+     87.01,
+     -137.17
+    ],
+    "look": [
+     0.69,
+     -0.45,
+     0.56
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     -67.37,
+     82.53,
+     -84.23
+    ],
+    "look": [
+     0.69,
+     -0.48,
+     0.55
+    ],
+    "fov": 46
+   }
+  ]
+ },
+ "a6": {
+  "set": "ship",
+  "start": 20.77,
+  "length": 1.852,
+  "line": "LEFT, EUROPE. RIGHT, INDIA.",
+  "camera": [
+   {
+    "position": [
+     -211.67,
+     126,
+     275.33
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -209.22,
+     126,
+     270.44
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -206.72,
+     126,
+     265.44
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   }
+  ]
+ },
+ "a9": {
+  "set": "ship",
+  "start": 35.327,
+  "length": 1.751,
+  "line": "RUKO! GORA SAMJHAYEGA!",
+  "camera": [
+   {
+    "position": [
+     -187.26,
+     96,
+     249.05
+    ],
+    "look": [
+     0.36,
+     -0.1,
+     -0.93
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     -181.87,
+     96,
+     242.12
+    ],
+    "look": [
+     0.36,
+     -0.1,
+     -0.93
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     -176.36,
+     96,
+     235.03
+    ],
+    "look": [
+     0.35,
+     -0.1,
+     -0.93
+    ],
+    "fov": 46
+   }
+  ]
+ },
+ "b3a": {
+  "set": "ship",
+  "start": 63.325,
+  "length": 7.207,
+  "line": "YEH JAHAAZ LAGBHAG 3 FOOTBALL MAIDAN JITNA LAMBA HAI. AUR ISKE ANDAR KAREEB ₹700 CRORE KI GAS HAI.",
+  "camera": [
+   {
+    "position": [
+     -292,
+     92,
+     -30.97
+    ],
+    "look": [
+     0.97,
+     -0.22,
+     0.06
+    ],
+    "fov": 58
+   },
+   {
+    "position": [
+     -292,
+     92,
+     -8.78
+    ],
+    "look": [
+     0.98,
+     -0.22,
+     0.02
+    ],
+    "fov": 58
+   },
+   {
+    "position": [
+     -292,
+     92,
+     13.93
+    ],
+    "look": [
+     0.98,
+     -0.22,
+     -0.02
+    ],
+    "fov": 58
+   }
+  ]
+ },
+ "c7": {
+  "set": "ship",
+  "start": 139.987,
+  "length": 4.719,
+  "line": "CAPTAIN! MARCH KA MAHINA HAI. LEFT... YA RIGHT? 3 SECOND!",
+  "camera": [
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   }
+  ]
+ },
+ "c8": {
+  "set": "map",
+  "start": 148.105,
+  "length": 7.653,
+  "line": "ASLI DUNIYA MEIN KYA HUA? KAREEB 11 JAHAAZ EUROPE JAA RAHE THE. BEECH SAMANDAR MEIN MUDE... AUR ASIA CHALE GAYE!",
+  "camera": [
+   {
+    "position": [
+     -3.31,
+     11.21,
+     10.4
+    ],
+    "look": [
+     0.02,
+     -0.79,
+     -0.62
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     -2.98,
+     11.19,
+     10.4
+    ],
+    "look": [
+     -0.01,
+     -0.79,
+     -0.62
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     -2.62,
+     11.21,
+     10.4
+    ],
+    "look": [
+     -0.03,
+     -0.79,
+     -0.62
+    ],
+    "fov": 43
+   }
+  ]
+ },
+ "d8": {
+  "set": "ship",
+  "start": 213.377,
+  "length": 4.394,
+  "line": "CAPTAIN! AB NOVEMBER HAI. LEFT... YA RIGHT? 3 SECOND!",
+  "camera": [
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   }
+  ]
+ },
+ "d11": {
+  "set": "ship",
+  "start": 232.472,
+  "length": 4.519,
+  "line": "EK HI SAAL. EK HI JAHAAZ. MARCH MEIN RIGHT... NOVEMBER MEIN LEFT.",
+  "camera": [
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   }
+  ]
+ },
+ "h9": {
+  "set": "ship",
+  "start": 537.172,
+  "length": 6.658,
+  "line": "CAPTAIN... AB RATE BHI NAHI BATAYEGA, KIDHAR JAANA HAI. LEFT... YA RIGHT? 3 SECOND.",
+  "camera": [
+   {
+    "position": [
+     -211.52,
+     125.76,
+     274.8
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47
+   },
+   {
+    "position": [
+     -208.01,
+     124,
+     266.01
+    ],
+    "look": [
+     0.38,
+     -0.15,
+     -0.91
+    ],
+    "fov": 47
+   },
+   {
+    "position": [
+     -204.41,
+     122.2,
+     257.02
+    ],
+    "look": [
+     0.38,
+     -0.15,
+     -0.91
+    ],
+    "fov": 47
+   }
+  ]
+ },
+ "a3": {
+  "set": "phones",
+  "start": 9.377,
+  "length": 4.816,
+  "line": "EK PHONE EUROPE SE! EK PHONE INDIA SE! DONON KO GAS CHAHIYE. ABHI.",
+  "camera": [
+   {
+    "position": [
+     -1.31,
+     53.02,
+     -60.28
+    ],
+    "look": [
+     0.11,
+     -0.13,
+     -0.98
+    ],
+    "fov": 44
+   },
+   {
+    "position": [
+     -0.98,
+     53.68,
+     -59.27
+    ],
+    "look": [
+     0.12,
+     -0.12,
+     -0.99
+    ],
+    "fov": 44
+   },
+   {
+    "position": [
+     -0.06,
+     55.75,
+     -58.06
+    ],
+    "look": [
+     0.12,
+     -0.1,
+     -0.99
+    ],
+    "fov": 44
+   }
+  ]
+ },
+ "a7": {
+  "set": "bridge",
+  "start": 23.022,
+  "length": 7.044,
+  "line": "PAANCH HAATH IS STEERING KO GHUMAYENGE. CHAAR KO AAP PEHCHANTE HO. PAANCHVA... KISI DESH KA HAI HI NAHI.",
+  "camera": [
+   {
+    "position": [
+     0.44,
+     1.76,
+     4.94
+    ],
+    "look": [
+     -0.09,
+     -0.13,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.07,
+     1.74,
+     4.51
+    ],
+    "look": [
+     -0.02,
+     -0.14,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.29,
+     1.76,
+     4.06
+    ],
+    "look": [
+     0.07,
+     -0.16,
+     -0.98
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "i3": {
+  "set": "ship",
+  "start": 558.879,
+  "length": 3.663,
+  "line": "TOH AAJ KA JAWAAB? YEH JAHAAZ... EUROPE JAAYEGA.",
+  "camera": [
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -212,
+     126,
+     276
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   }
+  ]
+ },
+ "a8": {
+  "set": "bridge",
+  "start": 30.366,
+  "length": 4.561,
+  "line": "AUR AAKHIR MEIN EK AISA NUMBER AAYEGA, JISNE MUJHE BHI CHUP KARA DIYA.",
+  "camera": [
+   {
+    "position": [
+     0.36,
+     1.92,
+     3.52
+    ],
+    "look": [
+     -0.15,
+     -0.06,
+     -0.99
+    ],
+    "fov": 36
+   },
+   {
+    "position": [
+     0.34,
+     1.91,
+     3.32
+    ],
+    "look": [
+     -0.16,
+     -0.05,
+     -0.99
+    ],
+    "fov": 36
+   },
+   {
+    "position": [
+     0.34,
+     1.93,
+     3.12
+    ],
+    "look": [
+     -0.18,
+     -0.07,
+     -0.98
+    ],
+    "fov": 36
+   }
+  ]
+ },
+ "a4": {
+  "set": "phones",
+  "start": 14.543,
+  "length": 3.375,
+  "line": "PAR JAHAAZ EK HAI. GAS SIRF EK KO MILEGI.",
+  "camera": [
+   {
+    "position": [
+     -0.65,
+     53.89,
+     -59.48
+    ],
+    "look": [
+     0.14,
+     -0.05,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     -0.06,
+     55.43,
+     -58.78
+    ],
+    "look": [
+     0.17,
+     -0.04,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.5,
+     56.8,
+     -58.38
+    ],
+    "look": [
+     0.19,
+     -0.03,
+     -0.98
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "j2": {
+  "set": "ship",
+  "start": 641.295,
+  "length": 7.243,
+  "line": "AB AAP BATAO, CAPTAIN. AAP JAHAAZ KAHAN BHEJTE? EUROPE... YA INDIA? COMMENT MEIN SIRF 1 WORD.",
+  "camera": [
+   {
+    "position": [
+     -210.7,
+     126,
+     274.26
+    ],
+    "look": [
+     0.38,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -201.14,
+     126,
+     261.51
+    ],
+    "look": [
+     0.37,
+     -0.16,
+     -0.91
+    ],
+    "fov": 47.5
+   },
+   {
+    "position": [
+     -191.36,
+     126,
+     248.48
+    ],
+    "look": [
+     0.36,
+     -0.16,
+     -0.92
+    ],
+    "fov": 47.5
+   }
+  ]
+ },
+ "a10": {
+  "set": "bridge",
+  "start": 37.978,
+  "length": 5.609,
+  "line": "YEH JAHAAZ KAHANI HAI. LEKIN NUMBER ASLI HAIN, AUR SOURCES NEECHE DESCRIPTION MEIN HAIN.",
+  "camera": [
+   {
+    "position": [
+     0.61,
+     1.69,
+     4.3
+    ],
+    "look": [
+     -0.15,
+     -0.07,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.6,
+     1.71,
+     4.3
+    ],
+    "look": [
+     -0.15,
+     -0.07,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.59,
+     1.69,
+     4.3
+    ],
+    "look": [
+     -0.14,
+     -0.06,
+     -0.99
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "c1": {
+  "set": "bridge",
+  "start": 94.818,
+  "length": 1.757,
+  "line": "PEHLA HAATH. HORMUZ.",
+  "camera": [
+   {
+    "position": [
+     -0.36,
+     1.54,
+     4.69
+    ],
+    "look": [
+     0.05,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.36,
+     1.54,
+     4.42
+    ],
+    "look": [
+     0.05,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.36,
+     1.55,
+     4.02
+    ],
+    "look": [
+     0.06,
+     -0.09,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "c10": {
+  "set": "bridge",
+  "start": 164.46,
+  "length": 5.731,
+  "line": "AUR KYUN? KYUNKI ASIA NE ZYADA PAISE DIYE. BAS. YEH BAAT YAAD RAKHNA.",
+  "camera": [
+   {
+    "position": [
+     -0.24,
+     1.85,
+     3.87
+    ],
+    "look": [
+     0.12,
+     -0.08,
+     -0.99
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     -0.26,
+     1.85,
+     3.67
+    ],
+    "look": [
+     0.14,
+     -0.09,
+     -0.99
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     -0.26,
+     1.84,
+     3.46
+    ],
+    "look": [
+     0.15,
+     -0.09,
+     -0.98
+    ],
+    "fov": 38
+   }
+  ]
+ },
+ "d1": {
+  "set": "bridge",
+  "start": 170.991,
+  "length": 1.656,
+  "line": "DOOSRA HAATH. EUROPE.",
+  "camera": [
+   {
+    "position": [
+     0.35,
+     1.56,
+     4.7
+    ],
+    "look": [
+     -0.05,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.36,
+     1.56,
+     4.45
+    ],
+    "look": [
+     -0.05,
+     -0.08,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.36,
+     1.56,
+     4.06
+    ],
+    "look": [
+     -0.06,
+     -0.09,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "e1": {
+  "set": "bridge",
+  "start": 237.79,
+  "length": 1.582,
+  "line": "TEESRA HAATH. RUSSIA.",
+  "camera": [
+   {
+    "position": [
+     -0.35,
+     1.54,
+     4.7
+    ],
+    "look": [
+     0.05,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.36,
+     1.54,
+     4.46
+    ],
+    "look": [
+     0.05,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.36,
+     1.55,
+     4.09
+    ],
+    "look": [
+     0.06,
+     -0.09,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "f1": {
+  "set": "bridge",
+  "start": 317.931,
+  "length": 1.795,
+  "line": "CHAUTHA HAATH. AMERICA.",
+  "camera": [
+   {
+    "position": [
+     0.35,
+     1.54,
+     4.69
+    ],
+    "look": [
+     -0.05,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.35,
+     1.55,
+     4.41
+    ],
+    "look": [
+     -0.05,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.34,
+     1.56,
+     4
+    ],
+    "look": [
+     -0.06,
+     -0.09,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "h1": {
+  "set": "bridge",
+  "start": 474.048,
+  "length": 3.87,
+  "line": "AUR AB, PAANCHVA HAATH. JO KISI DESH KA NAHI HAI.",
+  "camera": [
+   {
+    "position": [
+     -0.36,
+     1.56,
+     4.68
+    ],
+    "look": [
+     0.05,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.35,
+     1.55,
+     3.93
+    ],
+    "look": [
+     0.06,
+     -0.09,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.34,
+     1.54,
+     3.9
+    ],
+    "look": [
+     0.06,
+     -0.09,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "h2": {
+  "set": "bridge",
+  "start": 478.518,
+  "length": 2.355,
+  "line": "IS JAHAAZ KA ASLI CAPTAIN. RATE.",
+  "camera": [
+   {
+    "position": [
+     0.88,
+     0.95,
+     3.3
+    ],
+    "look": [
+     -0.3,
+     0.01,
+     -0.95
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.61,
+     1.02,
+     3.3
+    ],
+    "look": [
+     -0.22,
+     -0.02,
+     -0.98
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.34,
+     1.07,
+     3.3
+    ],
+    "look": [
+     -0.12,
+     -0.03,
+     -0.99
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "i1": {
+  "set": "bridge",
+  "start": 547.429,
+  "length": 2.168,
+  "line": "SOCH LIYA? TOH AB SACH SUNO.",
+  "camera": [
+   {
+    "position": [
+     0,
+     1.86,
+     3.48
+    ],
+    "look": [
+     0,
+     -0.03,
+     -1
+    ],
+    "fov": 34
+   },
+   {
+    "position": [
+     0.01,
+     1.87,
+     3.34
+    ],
+    "look": [
+     -0.01,
+     -0.04,
+     -1
+    ],
+    "fov": 34
+   },
+   {
+    "position": [
+     0.01,
+     1.87,
+     3.19
+    ],
+    "look": [
+     -0.01,
+     -0.04,
+     -1
+    ],
+    "fov": 34
+   }
+  ]
+ },
+ "b1": {
+  "set": "lab",
+  "start": 44.186,
+  "length": 3.149,
+  "line": "PEHLA SAWAAL. GAS KO JAHAAZ MEIN BHARTE KAISE HAIN?",
+  "camera": [
+   {
+    "position": [
+     0.9,
+     1.62,
+     6.4
+    ],
+    "look": [
+     -0.14,
+     0.09,
+     -0.99
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.91,
+     1.82,
+     6.4
+    ],
+    "look": [
+     -0.14,
+     0.1,
+     -0.99
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.91,
+     2.3,
+     6.4
+    ],
+    "look": [
+     -0.14,
+     0.13,
+     -0.98
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "b2": {
+  "set": "lab",
+  "start": 47.636,
+  "length": 7.708,
+  "line": "HAWA JAISI CHEEZ HAI, UD JAAYEGI. ISLIYE USE THANDA KARTE HAIN. ITNA THANDA... -162°C",
+  "camera": [
+   {
+    "position": [
+     0.51,
+     1.74,
+     4.94
+    ],
+    "look": [
+     -0.03,
+     -0.04,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.49,
+     1.76,
+     4.46
+    ],
+    "look": [
+     -0.03,
+     -0.05,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.51,
+     1.74,
+     3.97
+    ],
+    "look": [
+     -0.04,
+     -0.05,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "a5": {
+  "set": "phones",
+  "start": 18.368,
+  "length": 1.602,
+  "line": "AUR CAPTAIN... AAP HO.",
+  "camera": [
+   {
+    "position": [
+     1.27,
+     56.64,
+     -57.71
+    ],
+    "look": [
+     0.04,
+     0.02,
+     -1
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     1.42,
+     56.82,
+     -57.73
+    ],
+    "look": [
+     0.04,
+     0.02,
+     -1
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     1.33,
+     56.65,
+     -57.9
+    ],
+    "look": [
+     0.04,
+     0.02,
+     -1
+    ],
+    "fov": 38
+   }
+  ]
+ },
+ "b3": {
+  "set": "lab",
+  "start": 55.693,
+  "length": 7.281,
+  "line": "GAS PAANI JAISI BAN JAATI HAI, AUR 600 GUNA SIKUD JAATI HAI. EK POORA KAMRA BHAR GAS... EK TUB MEIN!",
+  "camera": [
+   {
+    "position": [
+     -0.29,
+     1.7,
+     5.95
+    ],
+    "look": [
+     0.11,
+     -0.07,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.31,
+     1.7,
+     5.56
+    ],
+    "look": [
+     0.12,
+     -0.08,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.3,
+     1.71,
+     5.17
+    ],
+    "look": [
+     0.12,
+     -0.09,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "b3b": {
+  "set": "phones",
+  "start": 70.882,
+  "length": 10.383,
+  "line": "AUR GAS RUKTI NAHI. HAR DIN 60-70 TONNE GAS APNE AAP UDTI HAI, AUR JAHAAZ USI KO JALAKAR CHALTA HAI. MATLAB CAPTAIN... SOCHNE KA TIME KAM HAI.",
+  "camera": [
+   {
+    "position": [
+     0.32,
+     56.41,
+     -57.9
+    ],
+    "look": [
+     0.18,
+     -0.04,
+     -0.98
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -1.28,
+     54.29,
+     -58.98
+    ],
+    "look": [
+     0.15,
+     -0.05,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.17,
+     54.06,
+     -60.37
+    ],
+    "look": [
+     0.11,
+     -0.08,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "b4": {
+  "set": "lab",
+  "start": 81.715,
+  "length": 6.817,
+  "line": "ISI KO KEHTE HAIN LNG. YAHI CHEEZ AAPKI CNG GAADI, AAPKI KITCHEN, AUR KHET KI KHAAD TAK PAHUNCHTI HAI.",
+  "camera": [
+   {
+    "position": [
+     -0.76,
+     1.75,
+     4.4
+    ],
+    "look": [
+     0.1,
+     -0.11,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.19,
+     1.75,
+     4.4
+    ],
+    "look": [
+     -0.01,
+     -0.11,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     1.16,
+     1.74,
+     4.4
+    ],
+    "look": [
+     -0.13,
+     -0.11,
+     -0.99
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "b5": {
+  "set": "lab",
+  "start": 88.882,
+  "length": 5.236,
+  "line": "AUR INDIA APNI LAGBHAG AADHI GAS AISE HI JAHAAZON SE MANGATA HAI. AADHI!",
+  "camera": [
+   {
+    "position": [
+     0.2,
+     1.69,
+     5.36
+    ],
+    "look": [
+     -0.04,
+     -0.04,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.21,
+     1.71,
+     5.03
+    ],
+    "look": [
+     -0.04,
+     -0.05,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.2,
+     1.69,
+     4.7
+    ],
+    "look": [
+     -0.04,
+     -0.05,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "j3": {
+  "set": "phones",
+  "start": 649.038,
+  "length": 3.352,
+  "line": "FOLLOW KARO, SUBSCRIBE KARO! GORA PHIR SAMJHAYEGA!",
+  "camera": [
+   {
+    "position": [
+     -0.31,
+     55.25,
+     -58.59
+    ],
+    "look": [
+     0.19,
+     -0.03,
+     -0.98
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -1.6,
+     53.75,
+     -58.96
+    ],
+    "look": [
+     0.19,
+     -0.03,
+     -0.98
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -2.08,
+     53.13,
+     -59.23
+    ],
+    "look": [
+     0.19,
+     -0.03,
+     -0.98
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "i3a": {
+  "set": "bridge",
+  "start": 563.442,
+  "length": 2.533,
+  "line": "AUR INDIA KA PHONE? BAJTA REH GAYA.",
+  "camera": [
+   {
+    "position": [
+     -0.36,
+     1.74,
+     3.59
+    ],
+    "look": [
+     0.12,
+     -0.06,
+     -0.99
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     -0.36,
+     1.75,
+     3.5
+    ],
+    "look": [
+     0.12,
+     -0.07,
+     -0.99
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     -0.35,
+     1.76,
+     3.41
+    ],
+    "look": [
+     0.12,
+     -0.07,
+     -0.99
+    ],
+    "fov": 38
+   }
+  ]
+ },
+ "i4": {
+  "set": "bridge",
+  "start": 566.575,
+  "length": 3.16,
+  "line": "DIL TOOTA? RUKO! ASLI KAHANI AB HAI.",
+  "camera": [
+   {
+    "position": [
+     0.26,
+     1.76,
+     4.2
+    ],
+    "look": [
+     -0.08,
+     -0.08,
+     -0.99
+    ],
+    "fov": 39
+   },
+   {
+    "position": [
+     0.26,
+     1.74,
+     3.95
+    ],
+    "look": [
+     -0.08,
+     -0.08,
+     -0.99
+    ],
+    "fov": 39
+   },
+   {
+    "position": [
+     0.25,
+     1.74,
+     3.95
+    ],
+    "look": [
+     -0.08,
+     -0.08,
+     -0.99
+    ],
+    "fov": 39
+   }
+  ]
+ },
+ "c2": {
+  "set": "gali",
+  "start": 97.175,
+  "length": 7.91,
+  "line": "HORMUZ SAMANDAR KI EK PATLI SI GALI HAI. JUNG SE PEHLE, DUNIYA KI HAR 5 MEIN SE 1 LNG YAHIN SE NIKALTI THI.",
+  "camera": [
+   {
+    "position": [
+     0.84,
+     2.26,
+     6.85
+    ],
+    "look": [
+     -0.12,
+     -0.1,
+     -0.99
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.52,
+     2.24,
+     6.5
+    ],
+    "look": [
+     -0.08,
+     -0.11,
+     -0.99
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.14,
+     2.25,
+     6.15
+    ],
+    "look": [
+     -0.02,
+     -0.11,
+     -0.99
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "c3": {
+  "set": "gali",
+  "start": 105.435,
+  "length": 5.321,
+  "line": "PHIR FEBRUARY KE AAKHIR MEIN IRAN KI JUNG SHURU HUI. AUR YEH GALI LAGBHAG BAND.",
+  "camera": [
+   {
+    "position": [
+     0.39,
+     2.34,
+     7.54
+    ],
+    "look": [
+     -0.05,
+     -0.11,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.4,
+     2.36,
+     7.07
+    ],
+    "look": [
+     -0.06,
+     -0.12,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.41,
+     2.35,
+     6.59
+    ],
+    "look": [
+     -0.06,
+     -0.13,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "j4": {
+  "set": "phones",
+  "start": 653.39,
+  "length": 2.345,
+  "line": "RUKO... EK AUR PHONE? CHINA?!",
+  "camera": [
+   {
+    "position": [
+     -2.28,
+     53.13,
+     -59.13
+    ],
+    "look": [
+     0.2,
+     -0.05,
+     -0.98
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -1.76,
+     53.34,
+     -59.32
+    ],
+    "look": [
+     0.2,
+     -0.05,
+     -0.98
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.69,
+     53.8,
+     -59.91
+    ],
+    "look": [
+     0.21,
+     -0.06,
+     -0.97
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "c4": {
+  "set": "map",
+  "start": 111.156,
+  "length": 5.465,
+  "line": "AAJ BHI YAHAN SE JAHAAZON KI AAVAAJAHI, JUNG SE PEHLE KE MUQABLE KAREEB 80% KAM HAI.",
+  "camera": [
+   {
+    "position": [
+     0.76,
+     1.49,
+     1.85
+    ],
+    "look": [
+     0,
+     -0.53,
+     -0.85
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     0.75,
+     1.51,
+     1.7
+    ],
+    "look": [
+     0.01,
+     -0.56,
+     -0.83
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     0.76,
+     1.5,
+     1.55
+    ],
+    "look": [
+     0,
+     -0.59,
+     -0.81
+    ],
+    "fov": 38
+   }
+  ]
+ },
+ "c5a": {
+  "set": "chart",
+  "start": 123.894,
+  "length": 8.672,
+  "line": "SAAL KI SHURUAAT MEIN EXPERTS KO LAGA THA, ASIA KA RATE $10 SE NEECHE RAHEGA. OCTOBER MEIN WOH KAHAN THA? $32.50 PAR.",
+  "camera": [
+   {
+    "position": [
+     -0.31,
+     1.7,
+     7.4
+    ],
+    "look": [
+     0.01,
+     -0.03,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.29,
+     1.69,
+     7.4
+    ],
+    "look": [
+     0.01,
+     -0.03,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.31,
+     2.81,
+     7.4
+    ],
+    "look": [
+     0.01,
+     -0.04,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "c5": {
+  "set": "map",
+  "start": 116.971,
+  "length": 6.473,
+  "line": "MISSILE HAMLON MEIN QATAR KI DO BADI PRODUCTION LINE TOOT GAYIN. THEEK HONE MEIN KITNA TIME? 3 SAAL.",
+  "camera": [
+   {
+    "position": [
+     1.08,
+     1.24,
+     1.72
+    ],
+    "look": [
+     -0.05,
+     -0.5,
+     -0.86
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     1.08,
+     1.26,
+     1.58
+    ],
+    "look": [
+     -0.05,
+     -0.54,
+     -0.84
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     1.07,
+     1.24,
+     1.44
+    ],
+    "look": [
+     -0.05,
+     -0.57,
+     -0.82
+    ],
+    "fov": 38
+   }
+  ]
+ },
+ "d10": {
+  "set": "chart",
+  "start": 228.129,
+  "length": 3.943,
+  "line": "AUR USI MAHINE INDIA KI LNG, KAREEB EK TIHAI GIR GAYI.",
+  "camera": [
+   {
+    "position": [
+     -0.1,
+     1.81,
+     6.69
+    ],
+    "look": [
+     0.01,
+     -0.04,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.11,
+     1.8,
+     6.58
+    ],
+    "look": [
+     0.02,
+     -0.04,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.11,
+     1.79,
+     6.48
+    ],
+    "look": [
+     0.02,
+     -0.04,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "f4a": {
+  "set": "chart",
+  "start": 336.054,
+  "length": 9.826,
+  "line": "AMERICA MEIN PIPELINE WAALI GAS KAREEB $3.50 KI HAI. THANDA KARO, JAHAAZ MEIN DAALO, SAMANDAR PAAR KARAO... AUR $20 SE UPAR BIKTI HAI.",
+  "camera": [
+   {
+    "position": [
+     0.1,
+     1.76,
+     6.56
+    ],
+    "look": [
+     -0.01,
+     -0.05,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.1,
+     1.74,
+     6.31
+    ],
+    "look": [
+     -0.02,
+     -0.05,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.1,
+     1.74,
+     6.04
+    ],
+    "look": [
+     -0.02,
+     -0.05,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "d9": {
+  "set": "map",
+  "start": 221.172,
+  "length": 6.558,
+  "line": "NOVEMBER MEIN AMERICA NE RECORD LNG BECHI. AUR USMEIN SE 77% EUROPE LE GAYA!",
+  "camera": [
+   {
+    "position": [
+     -9.38,
+     5.6,
+     4.31
+    ],
+    "look": [
+     0,
+     -0.71,
+     -0.7
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     -9.54,
+     5.6,
+     4.31
+    ],
+    "look": [
+     0.03,
+     -0.71,
+     -0.7
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     -9.71,
+     5.6,
+     4.31
+    ],
+    "look": [
+     0.05,
+     -0.71,
+     -0.7
+    ],
+    "fov": 43
+   }
+  ]
+ },
+ "h5a": {
+  "set": "chart",
+  "start": 508.87,
+  "length": 10.741,
+  "line": "PHIR BHI RATE GIR RAHA THA. 1 DECEMBER KO ASIA MEIN $27 PHIR SARDI HALKI PADI, QATAR KI ZYADATAR LINES WAPAS CHAL PADIN... AUR RATE NEECHE AATA GAYA.",
+  "camera": [
+   {
+    "position": [
+     0.59,
+     2.91,
+     6.9
+    ],
+    "look": [
+     -0.07,
+     -0.05,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.61,
+     2.91,
+     6.9
+    ],
+    "look": [
+     -0.07,
+     -0.05,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.59,
+     2.42,
+     6.9
+    ],
+    "look": [
+     -0.07,
+     -0.06,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "e8": {
+  "set": "map",
+  "start": 306.422,
+  "length": 10.809,
+  "line": "AUR USKE BAAD RUSSIA KI GAS? WOH ASIA JAAYEGI. LEKIN SARDI MEIN ARCTIC KA CHHOTA RAASTA, BARF SE BAND HAI. CHINA KA EK CHAKKAR... 83 DIN TAK!",
+  "camera": [
+   {
+    "position": [
+     0.52,
+     10.59,
+     7.14
+    ],
+    "look": [
+     0.01,
+     -0.81,
+     -0.59
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     0.49,
+     10.59,
+     7.14
+    ],
+    "look": [
+     0.02,
+     -0.81,
+     -0.59
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     0.52,
+     10.59,
+     7.14
+    ],
+    "look": [
+     0.01,
+     -0.81,
+     -0.59
+    ],
+    "fov": 46
+   }
+  ]
+ },
+ "c6": {
+  "set": "void",
+  "start": 132.966,
+  "length": 6.67,
+  "line": "AB SOCHIYE. ASIA KE HAR DESH NE PHONE UTHAYA, AUR SABNE EK HI NUMBER LAGAYA. HAMARE JAHAAZ KA!",
+  "camera": [
+   {
+    "position": [
+     0.01,
+     1.75,
+     5.55
+    ],
+    "look": [
+     0,
+     -0.04,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.35,
+     1.75,
+     5.2
+    ],
+    "look": [
+     0.07,
+     -0.04,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.3,
+     1.75,
+     4.84
+    ],
+    "look": [
+     0.06,
+     -0.04,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "g5": {
+  "set": "map",
+  "start": 435.07,
+  "length": 7.602,
+  "line": "PHIR BHI INDIA RUKA NAHI. QATAR KI JAGAH AMERICA AUR OMAN, IS SAAL INDIA KE SABSE BADE LNG SUPPLIER BAN GAYE.",
+  "camera": [
+   {
+    "position": [
+     -0.71,
+     8.29,
+     8.35
+    ],
+    "look": [
+     0.02,
+     -0.76,
+     -0.65
+    ],
+    "fov": 44
+   },
+   {
+    "position": [
+     1.58,
+     5.22,
+     6.81
+    ],
+    "look": [
+     0.11,
+     -0.63,
+     -0.77
+    ],
+    "fov": 44
+   },
+   {
+    "position": [
+     1.62,
+     5.19,
+     6.8
+    ],
+    "look": [
+     0.11,
+     -0.63,
+     -0.77
+    ],
+    "fov": 44
+   }
+  ]
+ },
+ "h5": {
+  "set": "map",
+  "start": 499.618,
+  "length": 8.852,
+  "line": "AUR YEH BOLI HAR DIN BADALTI HAI. 22 DECEMBER KO HORMUZ KE PAAS DO LNG TANKER PAR HAMLA HUA... AUR EUROPE KA RATE UCHHAL GAYA.",
+  "camera": [
+   {
+    "position": [
+     0.75,
+     1.59,
+     1.86
+    ],
+    "look": [
+     0,
+     -0.55,
+     -0.83
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     0.77,
+     1.61,
+     1.67
+    ],
+    "look": [
+     0,
+     -0.59,
+     -0.81
+    ],
+    "fov": 38
+   },
+   {
+    "position": [
+     0.75,
+     1.61,
+     1.47
+    ],
+    "look": [
+     0,
+     -0.63,
+     -0.78
+    ],
+    "fov": 38
+   }
+  ]
+ },
+ "i2": {
+  "set": "map",
+  "start": 549.998,
+  "length": 8.431,
+  "line": "RATE BARABAR HO, TOH JAHAAZ PAAS WAALE KE PAAS JAATA HAI. AMERICA SE EUROPE PAAS HAI. AUR INDIA? 23 SE 30 DIN DOOR.",
+  "camera": [
+   {
+    "position": [
+     -4.75,
+     12.2,
+     9.63
+    ],
+    "look": [
+     0.01,
+     -0.81,
+     -0.58
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     -4.55,
+     12.21,
+     9.63
+    ],
+    "look": [
+     0,
+     -0.81,
+     -0.58
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     -4.3,
+     12.19,
+     9.63
+    ],
+    "look": [
+     -0.02,
+     -0.81,
+     -0.58
+    ],
+    "fov": 46
+   }
+  ]
+ },
+ "i8": {
+  "set": "map",
+  "start": 593.308,
+  "length": 8.814,
+  "line": "ISI SAAL KE AAKHIR MEIN, GUJARAT ENERGY NE ABU DHABI AUR QATAR, DONON SE 10-10 SAAL KI DEAL KI. GAS AAYEGI 2028 SE.",
+  "camera": [
+   {
+    "position": [
+     3.49,
+     4.51,
+     4.57
+    ],
+    "look": [
+     0.02,
+     -0.7,
+     -0.71
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     3.28,
+     4.49,
+     4.57
+    ],
+    "look": [
+     0.05,
+     -0.7,
+     -0.71
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     3.09,
+     4.5,
+     4.57
+    ],
+    "look": [
+     0.08,
+     -0.7,
+     -0.71
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "c9": {
+  "set": "street",
+  "start": 156.108,
+  "length": 7.952,
+  "line": "KAISE? JAISE CAB DRIVER KO BEECH RAASTE NAYA DROP LOCATION MIL JAAYE. TRADER NE PHONE KIYA, CAPTAIN NE STEERING GHUMA DIYA.",
+  "camera": [
+   {
+    "position": [
+     2.97,
+     1.41,
+     3.9
+    ],
+    "look": [
+     -0.57,
+     -0.04,
+     -0.82
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     2.67,
+     1.43,
+     3.9
+    ],
+    "look": [
+     -0.52,
+     -0.05,
+     -0.85
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     2.41,
+     1.41,
+     3.9
+    ],
+    "look": [
+     -0.48,
+     -0.05,
+     -0.88
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "g3": {
+  "set": "street",
+  "start": 417.675,
+  "length": 7.077,
+  "line": "ASAR? MUMBAI MEIN CNG IS SAAL 8 BAAR MEHENGI HUI. ₹80.50 SE, SEEDHA ₹91.50",
+  "camera": [
+   {
+    "position": [
+     1.37,
+     1.76,
+     5.16
+    ],
+    "look": [
+     0.03,
+     -0.05,
+     -1
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     1.22,
+     1.74,
+     4.85
+    ],
+    "look": [
+     0.06,
+     -0.04,
+     -1
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     1.08,
+     1.75,
+     4.53
+    ],
+    "look": [
+     0.09,
+     -0.05,
+     -0.99
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "j1": {
+  "set": "street",
+  "start": 632.396,
+  "length": 8.099,
+  "line": "TOH AGLI BAAR CNG KA RATE BADHE, TOH PUMP WAALE SE MAT LADNA. SOCHNA... SAMANDAR MEIN KAHIN, EK JAHAAZ MUD GAYA HAI.",
+  "camera": [
+   {
+    "position": [
+     1.02,
+     1.75,
+     4.88
+    ],
+    "look": [
+     0.06,
+     -0.04,
+     -1
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     1.2,
+     1.74,
+     4.7
+    ],
+    "look": [
+     0.03,
+     -0.04,
+     -1
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     1.4,
+     1.76,
+     4.52
+    ],
+    "look": [
+     -0.01,
+     -0.04,
+     -1
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "d2": {
+  "set": "haveli",
+  "start": 173.247,
+  "length": 5.405,
+  "line": "EUROPE EK BAHUT BADI HAVELI HAI. 27 KAMRE, AUR BEECH MEIN GAS KI TANKI.",
+  "camera": [
+   {
+    "position": [
+     1.17,
+     2.4,
+     8.56
+    ],
+    "look": [
+     -0.13,
+     -0.01,
+     -0.99
+    ],
+    "fov": 44
+   },
+   {
+    "position": [
+     0.87,
+     2.4,
+     8.28
+    ],
+    "look": [
+     -0.1,
+     -0.01,
+     -0.99
+    ],
+    "fov": 44
+   },
+   {
+    "position": [
+     0.58,
+     2.41,
+     7.98
+    ],
+    "look": [
+     -0.08,
+     -0.01,
+     -1
+    ],
+    "fov": 44
+   }
+  ]
+ },
+ "d3": {
+  "set": "haveli",
+  "start": 179.002,
+  "length": 7.304,
+  "line": "GARMIYON MEIN TANKI BHARO, SARDIYON MEIN JALAO. LEKIN IS SAAL GAS ITNI MEHENGI THI, KI TANKI POORI BHARI HI NAHI.",
+  "camera": [
+   {
+    "position": [
+     0.5,
+     1.84,
+     5.96
+    ],
+    "look": [
+     0.01,
+     -0.01,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.51,
+     1.86,
+     5.71
+    ],
+    "look": [
+     0.01,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.49,
+     1.84,
+     5.44
+    ],
+    "look": [
+     0.01,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "d4": {
+  "set": "haveli",
+  "start": 186.656,
+  "length": 6.162,
+  "line": "24 DECEMBER KO TANKI THI SIRF 55% 5 SAAL KA AVERAGE? 73%",
+  "camera": [
+   {
+    "position": [
+     -0.19,
+     1.74,
+     4.38
+    ],
+    "look": [
+     0.12,
+     -0.02,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.04,
+     1.76,
+     4.22
+    ],
+    "look": [
+     0.09,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.1,
+     1.74,
+     4.05
+    ],
+    "look": [
+     0.07,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "d5": {
+  "set": "haveli",
+  "start": 193.218,
+  "length": 5.253,
+  "line": "AUR GERMANY? 45% SE BHI NEECHE. IS MAUSAM KA SABSE KAM LEVEL.",
+  "camera": [
+   {
+    "position": [
+     2.17,
+     1.6,
+     4
+    ],
+    "look": [
+     -0.07,
+     -0.05,
+     -1
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     1.98,
+     1.6,
+     4
+    ],
+    "look": [
+     -0.03,
+     -0.05,
+     -1
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     1.81,
+     1.59,
+     4
+    ],
+    "look": [
+     0.01,
+     -0.05,
+     -1
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "e2": {
+  "set": "chess",
+  "start": 239.972,
+  "length": 9.169,
+  "line": "RUSSIA, EUROPE KA NUMBER 2 LNG SUPPLIER HAI. AUR EUROPE NE KHUD KANOON BANAYA HAI... KI 1 JANUARY SE, RUSSIA KI LNG BAND.",
+  "camera": [
+   {
+    "position": [
+     0.41,
+     1.96,
+     6.64
+    ],
+    "look": [
+     -0.03,
+     -0.1,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.19,
+     1.95,
+     6.24
+    ],
+    "look": [
+     0,
+     -0.11,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.08,
+     1.94,
+     5.83
+    ],
+    "look": [
+     0.05,
+     -0.11,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "d7": {
+  "set": "sea",
+  "start": 207.602,
+  "length": 5.375,
+  "line": "ISLIYE EUROPE HAATH-PAIR MAAR RAHA HAI! AUR JO DOOB RAHA HO, WOH RATE NAHI POOCHTA.",
+  "camera": [
+   {
+    "position": [
+     -32.9,
+     -1.04,
+     -325
+    ],
+    "look": [
+     -0.05,
+     -0.1,
+     0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     -32.9,
+     -0.1,
+     -325
+    ],
+    "look": [
+     -0.05,
+     -0.02,
+     1
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     -32.9,
+     0.4,
+     -325
+    ],
+    "look": [
+     -0.05,
+     -0.02,
+     1
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "e2a": {
+  "set": "chess",
+  "start": 249.491,
+  "length": 8.438,
+  "line": "2021 MEIN, EUROPE KI IMPORTED GAS KA 45% RUSSIA SE AATA THA. 2025 MEIN? KAREEB 12%",
+  "camera": [
+   {
+    "position": [
+     0.44,
+     1.89,
+     6.16
+    ],
+    "look": [
+     0,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.46,
+     1.89,
+     5.86
+    ],
+    "look": [
+     0,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.44,
+     1.91,
+     5.56
+    ],
+    "look": [
+     0,
+     -0.09,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "e4": {
+  "set": "chess",
+  "start": 262.57,
+  "length": 5.155,
+  "line": "KYUNKI EUROPE KEHTA HAI, HAMARE GAS KE PAISON SE RUSSIA KI JUNG NAHI CHALNI CHAHIYE.",
+  "camera": [
+   {
+    "position": [
+     -0.17,
+     1.86,
+     6.2
+    ],
+    "look": [
+     0.06,
+     -0.09,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.07,
+     1.84,
+     6.2
+    ],
+    "look": [
+     0.04,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.03,
+     1.85,
+     6.2
+    ],
+    "look": [
+     0.03,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "f7": {
+  "set": "chess",
+  "start": 360.282,
+  "length": 11.614,
+  "line": "21 DECEMBER KO AMERICA KE ENVOY JARED KUSHNER NE KAHA: PEHLE EUROPE AUR RUSSIA, SECURITY KA EK FRAMEWORK BANAYEN. USKE BAAD AMERICA SOCHEGA, UKRAINE KO GUARANTEE DENI HAI YA NAHI.",
+  "camera": [
+   {
+    "position": [
+     0.15,
+     2.11,
+     6.37
+    ],
+    "look": [
+     -0.04,
+     -0.13,
+     -0.99
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.38,
+     2.11,
+     6.11
+    ],
+    "look": [
+     -0.07,
+     -0.14,
+     -0.99
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.66,
+     2.11,
+     5.85
+    ],
+    "look": [
+     -0.12,
+     -0.14,
+     -0.98
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "f9": {
+  "set": "chess",
+  "start": 375.507,
+  "length": 7.932,
+  "line": "EUROPE KE KAI AFSAR ISSE NAARAAZ HAIN. UNKA KEHNA HAI, JUNG KE BEECH RUSSIA KE SAATH AISA FRAMEWORK BANANA JALDBAAZI HAI.",
+  "camera": [
+   {
+    "position": [
+     -0.11,
+     1.85,
+     5.78
+    ],
+    "look": [
+     -0.02,
+     -0.1,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.09,
+     1.84,
+     5.6
+    ],
+    "look": [
+     -0.03,
+     -0.1,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.11,
+     1.86,
+     5.42
+    ],
+    "look": [
+     -0.02,
+     -0.1,
+     -0.99
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "d6": {
+  "set": "haveli",
+  "start": 198.921,
+  "length": 8.282,
+  "line": "KYA EUROPE MEIN CHULHE BUJH JAAYENGE? SHAYAD NAHI. EXPERTS KEHTE HAIN, GAS KHATAM NAHI HOGI. LEKIN MEHENGI HO SAKTI HAI.",
+  "camera": [
+   {
+    "position": [
+     0.31,
+     1.76,
+     4.86
+    ],
+    "look": [
+     -0.14,
+     -0.04,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.29,
+     1.74,
+     4.57
+    ],
+    "look": [
+     -0.15,
+     -0.04,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.3,
+     1.76,
+     4.27
+    ],
+    "look": [
+     -0.16,
+     -0.05,
+     -0.99
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "e3": {
+  "set": "haveli",
+  "start": 258.328,
+  "length": 3.842,
+  "line": "SARDI KE BEECH MEIN. AADHI KHAALI TANKI KE SAATH. KYUN?",
+  "camera": [
+   {
+    "position": [
+     -1.61,
+     1.71,
+     2.57
+    ],
+    "look": [
+     -0.22,
+     -0.07,
+     -0.97
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -1.6,
+     1.69,
+     2.37
+    ],
+    "look": [
+     -0.23,
+     -0.07,
+     -0.97
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -1.59,
+     1.7,
+     2.16
+    ],
+    "look": [
+     -0.25,
+     -0.08,
+     -0.97
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "e4a": {
+  "set": "haveli",
+  "start": 268.126,
+  "length": 6.794,
+  "line": "WAISE HAVELI KE DO KAMRE ISSE NAARAAZ HAIN. HUNGARY AUR SLOVAKIA. HUNGARY TOH SEEDHA COURT PAHUNCH GAYA.",
+  "camera": [
+   {
+    "position": [
+     0.29,
+     1.71,
+     4.56
+    ],
+    "look": [
+     -0.04,
+     -0.04,
+     -1
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     0.31,
+     1.69,
+     4.26
+    ],
+    "look": [
+     -0.05,
+     -0.04,
+     -1
+    ],
+    "fov": 46
+   },
+   {
+    "position": [
+     0.29,
+     1.71,
+     3.95
+    ],
+    "look": [
+     -0.05,
+     -0.04,
+     -1
+    ],
+    "fov": 46
+   }
+  ]
+ },
+ "e5": {
+  "set": "bazaar",
+  "start": 275.32,
+  "length": 8.731,
+  "line": "AB MAZEDAAR HISSA! BAN SE THEEK PEHLE, NOVEMBER MEIN, EUROPE NE RUSSIA SE KITNI LNG KHAREEDI? OCTOBER SE 84% ZYADA!",
+  "camera": [
+   {
+    "position": [
+     0.64,
+     1.85,
+     5.36
+    ],
+    "look": [
+     -0.1,
+     -0.02,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.27,
+     1.86,
+     5.05
+    ],
+    "look": [
+     -0.05,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.14,
+     1.84,
+     4.74
+    ],
+    "look": [
+     0.02,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "e7a": {
+  "set": "haveli",
+  "start": 295.865,
+  "length": 10.107,
+  "line": "RUSSIA KI COMPANY NOVATEK NE KAHA HAI, HUM 31 DECEMBER KI RAAT, 11:30 BAJE TAK GAS BHEJENGE. SOCHO! NEW YEAR KI COUNTDOWN SHURU... AUR GAS BAND.",
+  "camera": [
+   {
+    "position": [
+     -0.35,
+     1.95,
+     4.77
+    ],
+    "look": [
+     0.1,
+     -0.01,
+     -0.99
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     -0.35,
+     1.94,
+     4.55
+    ],
+    "look": [
+     0.11,
+     -0.01,
+     -0.99
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     -0.35,
+     1.94,
+     4.32
+    ],
+    "look": [
+     0.11,
+     -0.01,
+     -0.99
+    ],
+    "fov": 43
+   }
+  ]
+ },
+ "e6": {
+  "set": "bazaar",
+  "start": 284.401,
+  "length": 4.371,
+  "line": "YAANI, KAL SE MITHAI BAND! ISLIYE AAJ... 2 KILO EXTRA!",
+  "camera": [
+   {
+    "position": [
+     0.34,
+     1.85,
+     4.27
+    ],
+    "look": [
+     -0.09,
+     -0.12,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.34,
+     1.86,
+     4.08
+    ],
+    "look": [
+     -0.1,
+     -0.13,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.36,
+     1.84,
+     3.88
+    ],
+    "look": [
+     -0.11,
+     -0.14,
+     -0.98
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "e7": {
+  "set": "bazaar",
+  "start": 289.222,
+  "length": 6.294,
+  "line": "WAISE YEH GAIRKANOONI NAHI HAI. EUROPEAN COMMISSION NE KHUD KAHA, 1 JANUARY TAK SAB LEGAL HAI.",
+  "camera": [
+   {
+    "position": [
+     -0.44,
+     1.79,
+     4.58
+    ],
+    "look": [
+     0.12,
+     -0.06,
+     -0.99
+    ],
+    "fov": 39
+   },
+   {
+    "position": [
+     -0.46,
+     1.81,
+     4.41
+    ],
+    "look": [
+     0.13,
+     -0.07,
+     -0.99
+    ],
+    "fov": 39
+   },
+   {
+    "position": [
+     -0.46,
+     1.79,
+     4.24
+    ],
+    "look": [
+     0.14,
+     -0.06,
+     -0.99
+    ],
+    "fov": 39
+   }
+  ]
+ },
+ "g4": {
+  "set": "field",
+  "start": 425.102,
+  "length": 9.567,
+  "line": "KHAAD WAALON KA HAAL DEKHO. JAB RATE $30 KE PAAR GAYA, UNHONE HAATH KHEENCH LIYA. 4 JAHAAZ KI JAGAH, SIRF DEDH JAHAAZ JITNI GAS MAANGI.",
+  "camera": [
+   {
+    "position": [
+     0.36,
+     1.79,
+     5.57
+    ],
+    "look": [
+     0.02,
+     -0.03,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.34,
+     1.81,
+     5.31
+    ],
+    "look": [
+     0.02,
+     -0.04,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.36,
+     1.81,
+     5.05
+    ],
+    "look": [
+     0.02,
+     -0.04,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "h3": {
+  "set": "bazaar",
+  "start": 481.373,
+  "length": 8.408,
+  "line": "JAHAAZ JHANDA NAHI DEKHTA. BOLI SUNTA HAI! NOVEMBER MEIN EUROPE BOLA, $28 ASIA BOLA, $29.50",
+  "camera": [
+   {
+    "position": [
+     -0.28,
+     2,
+     7.54
+    ],
+    "look": [
+     0.03,
+     0.01,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.15,
+     2.01,
+     7.1
+    ],
+    "look": [
+     0.02,
+     0.01,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.25,
+     1.99,
+     6.64
+    ],
+    "look": [
+     -0.03,
+     0.01,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "f2": {
+  "set": "haveli",
+  "start": 320.326,
+  "length": 5.295,
+  "line": "IS HAVELI KA EK BODYGUARD HAI. DASHKON SE WAHI PEHRA DE RAHA HAI. AMERICA.",
+  "camera": [
+   {
+    "position": [
+     0.19,
+     1.77,
+     5.57
+    ],
+    "look": [
+     0.03,
+     -0.01,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.2,
+     1.82,
+     5.34
+    ],
+    "look": [
+     0.03,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.21,
+     1.91,
+     5.1
+    ],
+    "look": [
+     0.03,
+     -0.04,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "h4": {
+  "set": "bazaar",
+  "start": 490.131,
+  "length": 9.087,
+  "line": "ASIA ZYADA DE RAHA THA. PHIR BHI JAHAAZ EUROPE GAYE. KYUN? KYUNKI ASIA DOOR HAI. KIRAAYA GHATAO... AUR EUROPE JEET GAYA.",
+  "camera": [
+   {
+    "position": [
+     -0.28,
+     1.95,
+     7.16
+    ],
+    "look": [
+     0.04,
+     0,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.07,
+     1.94,
+     6.84
+    ],
+    "look": [
+     0.01,
+     0,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.13,
+     1.95,
+     6.51
+    ],
+    "look": [
+     -0.02,
+     0,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "h6": {
+  "set": "bazaar",
+  "start": 520.061,
+  "length": 9.352,
+  "line": "AB SUNO WOH NUMBER, JISNE MUJHE CHUP KARA DIYA. 24 DECEMBER KI MARKET REPORT. ASIA KA RATE... $20.80",
+  "camera": [
+   {
+    "position": [
+     0,
+     2.01,
+     6.8
+    ],
+    "look": [
+     0,
+     0,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0,
+     2,
+     6.8
+    ],
+    "look": [
+     0,
+     0,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     1.09,
+     1.99,
+     5.4
+    ],
+    "look": [
+     0.02,
+     0.06,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "f3": {
+  "set": "haveli",
+  "start": 325.971,
+  "length": 6.225,
+  "line": "AB ZARA HAVELI KA GAS BILL DEKHO. EUROPE KI KAREEB DO TIHAI LNG KAUN BECHTA HAI? AMERICA!",
+  "camera": [
+   {
+    "position": [
+     0.26,
+     1.79,
+     5.16
+    ],
+    "look": [
+     0.01,
+     -0.03,
+     -1
+    ],
+    "fov": 39
+   },
+   {
+    "position": [
+     0.24,
+     1.77,
+     4.83
+    ],
+    "look": [
+     0.01,
+     -0.03,
+     -1
+    ],
+    "fov": 39
+   },
+   {
+    "position": [
+     0.25,
+     1.79,
+     4.49
+    ],
+    "look": [
+     0.01,
+     -0.04,
+     -1
+    ],
+    "fov": 39
+   }
+  ]
+ },
+ "h7": {
+  "set": "bazaar",
+  "start": 529.913,
+  "length": 3.091,
+  "line": "EUROPE KA RATE... $20.80",
+  "camera": [
+   {
+    "position": [
+     0.79,
+     2,
+     5.5
+    ],
+    "look": [
+     0.01,
+     0.05,
+     -1
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     -0.89,
+     2.01,
+     5.5
+    ],
+    "look": [
+     -0.03,
+     0.04,
+     -1
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     -0.89,
+     2,
+     5.5
+    ],
+    "look": [
+     -0.03,
+     0.05,
+     -1
+    ],
+    "fov": 43
+   }
+  ]
+ },
+ "h8": {
+  "set": "bazaar",
+  "start": 533.905,
+  "length": 2.767,
+  "line": "BILKUL BARABAR! 1 CENT KA FARK NAHI!",
+  "camera": [
+   {
+    "position": [
+     0,
+     1.94,
+     7
+    ],
+    "look": [
+     0,
+     0.02,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.01,
+     1.94,
+     6.76
+    ],
+    "look": [
+     0,
+     0.02,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     -0.01,
+     1.96,
+     6.47
+    ],
+    "look": [
+     0,
+     0.02,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "f4": {
+  "set": "haveli",
+  "start": 332.546,
+  "length": 2.808,
+  "line": "YAANI JO BODYGUARD HAI... WAHI DUKAANDAAR HAI!",
+  "camera": [
+   {
+    "position": [
+     0.15,
+     1.76,
+     5.88
+    ],
+    "look": [
+     0.07,
+     -0.01,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.16,
+     1.74,
+     5.7
+    ],
+    "look": [
+     0.07,
+     0,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.16,
+     1.74,
+     5.53
+    ],
+    "look": [
+     0.07,
+     0,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "f5": {
+  "set": "haveli",
+  "start": 346.281,
+  "length": 7.283,
+  "line": "AUR HAVELI KE BAHAR MAHAUL THEEK NAHI HAI. 26 DECEMBER KI SHAAM, EK RUSSIAN DRONE POLAND KE KHET MEIN GIRA.",
+  "camera": [
+   {
+    "position": [
+     1.19,
+     1.89,
+     3.38
+    ],
+    "look": [
+     -0.8,
+     0.02,
+     -0.6
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     1.2,
+     1.91,
+     3.22
+    ],
+    "look": [
+     -0.81,
+     0.02,
+     -0.58
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     1.21,
+     1.9,
+     3.05
+    ],
+    "look": [
+     -0.83,
+     0.02,
+     -0.56
+    ],
+    "fov": 43
+   }
+  ]
+ },
+ "f6": {
+  "set": "field",
+  "start": 353.913,
+  "length": 5.969,
+  "line": "POLAND KI ARMY KEHTI HAI, SHAYAD JAMMING KI WAJAH SE RAASTA BHATAK GAYA. KOI GHAYAL NAHI HUA.",
+  "camera": [
+   {
+    "position": [
+     0.59,
+     1.71,
+     4.68
+    ],
+    "look": [
+     -0.13,
+     -0.11,
+     -0.99
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.5,
+     1.69,
+     4.55
+    ],
+    "look": [
+     -0.11,
+     -0.11,
+     -0.99
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.43,
+     1.71,
+     4.42
+    ],
+    "look": [
+     -0.1,
+     -0.12,
+     -0.99
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "f10": {
+  "set": "boats",
+  "start": 383.838,
+  "length": 7.198,
+  "line": "TOH EUROPE KA EK PAIR AMERICA KI NAAV MEIN. AUR DOOSRA, 31 DECEMBER KI RAAT TAK, RUSSIA KI NAAV MEIN.",
+  "camera": [
+   {
+    "position": [
+     -20.3,
+     1.35,
+     -413.5
+    ],
+    "look": [
+     0.04,
+     -0.29,
+     -0.96
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     -20.3,
+     2.96,
+     -413.5
+    ],
+    "look": [
+     0.04,
+     -0.29,
+     -0.96
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     -20.3,
+     1.78,
+     -413.5
+    ],
+    "look": [
+     0.04,
+     -0.29,
+     -0.96
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "f11": {
+  "set": "boats",
+  "start": 391.386,
+  "length": 3.079,
+  "line": "AUR DO NAAV MEIN PAIR RAKHOGE, TOH DOOBNA TAY HAI!",
+  "camera": [
+   {
+    "position": [
+     -20.3,
+     1.77,
+     -413.5
+    ],
+    "look": [
+     0.04,
+     -0.29,
+     -0.96
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     -20.3,
+     2.68,
+     -413.5
+    ],
+    "look": [
+     0.04,
+     -0.29,
+     -0.96
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     -20.3,
+     3.63,
+     -413.5
+    ],
+    "look": [
+     0.04,
+     -0.29,
+     -0.96
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "g1": {
+  "set": "kitchen",
+  "start": 395.266,
+  "length": 2.491,
+  "line": "AB DOOSRA PHONE UTHAATE HAIN. INDIA!",
+  "camera": [
+   {
+    "position": [
+     0.6,
+     1.81,
+     4.29
+    ],
+    "look": [
+     0.09,
+     -0.06,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.55,
+     1.79,
+     4.18
+    ],
+    "look": [
+     0.1,
+     -0.05,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.49,
+     1.79,
+     4.06
+    ],
+    "look": [
+     0.12,
+     -0.05,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "g1a": {
+  "set": "kitchen",
+  "start": 398.157,
+  "length": 7.601,
+  "line": "INDIA MEIN SABSE ZYADA GAS DO JAGAH JAATI HAI. EK, CNG AUR KITCHEN WAALI CITY GAS. AUR DO, KHAAD.",
+  "camera": [
+   {
+    "position": [
+     0.11,
+     1.75,
+     5.18
+    ],
+    "look": [
+     0,
+     -0.1,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.09,
+     1.75,
+     5.01
+    ],
+    "look": [
+     0,
+     -0.1,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.11,
+     1.76,
+     4.84
+    ],
+    "look": [
+     0,
+     -0.11,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "g2": {
+  "set": "kitchen",
+  "start": 406.158,
+  "length": 11.167,
+  "line": "INDIA KI SABSE BADI LNG COMPANY HAI PETRONET. QATAR SE HAR SAAL 75 LAKH TONNE KA CONTRACT. LEKIN 2027 KE LIYE QATAR NE KAHA... EK TIHAI KAM MILEGI.",
+  "camera": [
+   {
+    "position": [
+     0.11,
+     1.76,
+     4.96
+    ],
+    "look": [
+     0,
+     -0.1,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.09,
+     1.76,
+     4.66
+    ],
+    "look": [
+     0,
+     -0.11,
+     -0.99
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.11,
+     1.76,
+     4.36
+    ],
+    "look": [
+     0,
+     -0.11,
+     -0.99
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "f8": {
+  "set": "chain",
+  "start": 372.247,
+  "length": 2.81,
+  "line": "TOH UKRAINE KI GUARANTEE? ABHI LATKI HUI HAI!",
+  "camera": [
+   {
+    "position": [
+     -22.95,
+     17.43,
+     -139.42
+    ],
+    "look": [
+     0.36,
+     -0.01,
+     0.93
+    ],
+    "fov": 45
+   },
+   {
+    "position": [
+     -23.07,
+     18.01,
+     -139.25
+    ],
+    "look": [
+     0.38,
+     -0.01,
+     0.92
+    ],
+    "fov": 45
+   },
+   {
+    "position": [
+     -23.17,
+     19.29,
+     -138.99
+    ],
+    "look": [
+     0.41,
+     -0.01,
+     0.91
+    ],
+    "fov": 45
+   }
+  ]
+ },
+ "g6": {
+  "set": "vault",
+  "start": 443.071,
+  "length": 9.182,
+  "line": "LEKIN AB... EK MINUTE RUKO. EUROPE DAR RAHA HAI, KI USKI TANKI SIRF 55% BHARI HAI. TOH INDIA KI TANKI KITNI BHARI HAI?",
+  "camera": [
+   {
+    "position": [
+     0.16,
+     1.79,
+     6.02
+    ],
+    "look": [
+     -0.06,
+     -0.01,
+     -1
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.14,
+     1.8,
+     5.46
+    ],
+    "look": [
+     -0.12,
+     -0.01,
+     -0.99
+    ],
+    "fov": 40
+   },
+   {
+    "position": [
+     0.16,
+     1.81,
+     4.88
+    ],
+    "look": [
+     -0.08,
+     -0.02,
+     -1
+    ],
+    "fov": 40
+   }
+  ]
+ },
+ "g7": {
+  "set": "vault",
+  "start": 452.853,
+  "length": 3.437,
+  "line": "INDIA KE PAAS WOH TANKI... HAI HI NAHI.",
+  "camera": [
+   {
+    "position": [
+     2.57,
+     2.24,
+     5.57
+    ],
+    "look": [
+     -0.46,
+     -0.13,
+     -0.88
+    ],
+    "fov": 44
+   },
+   {
+    "position": [
+     1.3,
+     3.8,
+     4.31
+    ],
+    "look": [
+     -0.25,
+     -0.57,
+     -0.78
+    ],
+    "fov": 44
+   },
+   {
+    "position": [
+     0.99,
+     4.2,
+     4
+    ],
+    "look": [
+     -0.18,
+     -0.67,
+     -0.72
+    ],
+    "fov": 44
+   }
+  ]
+ },
+ "g8": {
+  "set": "vault",
+  "start": 457.39,
+  "length": 8.259,
+  "line": "ZAMEEN KE NEECHE GAS JAMA KARNE KI EK BHI FACILITY NAHI. BAS PORT PAR KUCH TANK HAIN, JO JAHAAZ KHAALI KARNE KE KAAM AATE HAIN.",
+  "camera": [
+   {
+    "position": [
+     0.73,
+     2.36,
+     5.98
+    ],
+    "look": [
+     -0.15,
+     -0.2,
+     -0.97
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.55,
+     2.35,
+     5.79
+    ],
+    "look": [
+     -0.13,
+     -0.2,
+     -0.97
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.35,
+     2.34,
+     5.61
+    ],
+    "look": [
+     -0.1,
+     -0.2,
+     -0.97
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "g9": {
+  "set": "vault",
+  "start": 466.049,
+  "length": 7.099,
+  "line": "EUROPE KI TANKI AADHI HAI, TOH WOH DAR RAHA HAI. HAMARI HAI HI NAHI... AUR HUMEIN PATA BHI NAHI THA!",
+  "camera": [
+   {
+    "position": [
+     0,
+     1.94,
+     6.95
+    ],
+    "look": [
+     -0.02,
+     -0.04,
+     -1
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     0.01,
+     1.96,
+     6.57
+    ],
+    "look": [
+     -0.02,
+     -0.05,
+     -1
+    ],
+    "fov": 43
+   },
+   {
+    "position": [
+     -0.01,
+     1.94,
+     6.19
+    ],
+    "look": [
+     -0.02,
+     -0.05,
+     -1
+    ],
+    "fov": 43
+   }
+  ]
+ },
+ "i5": {
+  "set": "contract",
+  "start": 570.135,
+  "length": 7.879,
+  "line": "YEH LADAAI PHONE PAR NAHI JEETI JAATI. DUNIYA KI ZYADATAR LNG, SAALON PEHLE HI BIK CHUKI HOTI HAI. CONTRACT PAR.",
+  "camera": [
+   {
+    "position": [
+     0.14,
+     1.8,
+     5.18
+    ],
+    "look": [
+     0,
+     -0.05,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.15,
+     1.79,
+     5
+    ],
+    "look": [
+     0,
+     -0.05,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.16,
+     1.81,
+     4.83
+    ],
+    "look": [
+     0,
+     -0.06,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "i9": {
+  "set": "vault",
+  "start": 602.522,
+  "length": 5.62,
+  "line": "AUR APNI TANKI? USKA PLAN BAN RAHA HAI. PLAN. TANKI ABHI BANI NAHI HAI.",
+  "camera": [
+   {
+    "position": [
+     0.41,
+     1.94,
+     5.98
+    ],
+    "look": [
+     0.02,
+     -0.06,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.4,
+     1.96,
+     5.83
+    ],
+    "look": [
+     0.02,
+     -0.07,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.39,
+     1.94,
+     5.68
+    ],
+    "look": [
+     0.03,
+     -0.07,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "i9a": {
+  "set": "vault",
+  "start": 608.543,
+  "length": 8.066,
+  "line": "TANKI KA FAAYDA SEEDHA HAI. JAISE BAARISH KA PAANI. JAB GAS SASTI HO, TAB BHARO. JAB MEHENGI HO, TAB NIKAALO.",
+  "camera": [
+   {
+    "position": [
+     0.39,
+     1.94,
+     5.98
+    ],
+    "look": [
+     0.03,
+     -0.05,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.41,
+     1.96,
+     5.8
+    ],
+    "look": [
+     0.02,
+     -0.06,
+     -1
+    ],
+    "fov": 42
+   },
+   {
+    "position": [
+     0.39,
+     1.95,
+     5.62
+    ],
+    "look": [
+     0.03,
+     -0.06,
+     -1
+    ],
+    "fov": 42
+   }
+  ]
+ },
+ "i6": {
+  "set": "contract",
+  "start": 578.414,
+  "length": 5.71,
+  "line": "JISKE PAAS CONTRACT, USKA JAHAAZ. JISKE PAAS SIRF PHONE... USKI KISMAT.",
+  "camera": [
+   {
+    "position": [
+     0,
+     1.78,
+     4.88
+    ],
+    "look": [
+     0,
+     -0.05,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     -0.01,
+     1.77,
+     4.7
+    ],
+    "look": [
+     0,
+     -0.05,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0,
+     1.79,
+     4.52
+    ],
+    "look": [
+     0,
+     -0.06,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "i7": {
+  "set": "contract",
+  "start": 584.824,
+  "length": 8.084,
+  "line": "AUR YAHAN INDIA SO NAHI RAHA! 2025 MEIN, DUNIYA MEIN SABSE ZYADA NAYI LAMBI LNG DEAL KISNE KI? INDIA NE!",
+  "camera": [
+   {
+    "position": [
+     0.21,
+     1.84,
+     4.97
+    ],
+    "look": [
+     -0.03,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.19,
+     1.86,
+     4.76
+    ],
+    "look": [
+     -0.03,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.2,
+     1.84,
+     4.54
+    ],
+    "look": [
+     -0.03,
+     -0.02,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "i10": {
+  "set": "contract",
+  "start": 617.009,
+  "length": 7.876,
+  "line": "AUR HAAN, SIRF CONTRACT BHI KAAFI NAHI. QATAR YAAD HAI? CONTRACT THA. MISSILE GIRI. EK TIHAI GAS GAAYAB.",
+  "camera": [
+   {
+    "position": [
+     0.32,
+     1.91,
+     5.58
+    ],
+    "look": [
+     -0.06,
+     -0.07,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.24,
+     1.89,
+     5.44
+    ],
+    "look": [
+     -0.05,
+     -0.06,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.12,
+     1.9,
+     5.3
+    ],
+    "look": [
+     -0.02,
+     -0.07,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ },
+ "i11": {
+  "set": "contract",
+  "start": 625.336,
+  "length": 6.46,
+  "line": "ISLIYE INDIA KO 3 CHEEZEIN CHAHIYE. LAMBE CONTRACT. ALAG-ALAG DESH. AUR APNI TANKI.",
+  "camera": [
+   {
+    "position": [
+     0.19,
+     1.84,
+     6.28
+    ],
+    "look": [
+     -0.03,
+     -0.08,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.2,
+     1.86,
+     6.11
+    ],
+    "look": [
+     -0.03,
+     -0.09,
+     -1
+    ],
+    "fov": 41
+   },
+   {
+    "position": [
+     0.21,
+     1.84,
+     5.93
+    ],
+    "look": [
+     -0.04,
+     -0.09,
+     -1
+    ],
+    "fov": 41
+   }
+  ]
+ }
+}

@@ -1,0 +1,882 @@
+{
+ "units": "scene units, y up, -z away from a camera at yaw 0; path rows are [time, x, y, z, yaw, pitch, fov]",
+ "aspect": 0.5625,
+ "samples": 90,
+ "shots": [
+  {
+   "start": 0.02,
+   "end": 11.02,
+   "from": {
+    "position": [
+     0,
+     3.5,
+     6.89
+    ],
+    "look": [
+     0,
+     -0.02,
+     -1
+    ],
+    "pitch": -1.3,
+    "yaw": 0,
+    "fov": 60
+   },
+   "to": {
+    "position": [
+     -0.05,
+     1.44,
+     1.21
+    ],
+    "look": [
+     0.02,
+     -0.06,
+     -1
+    ],
+    "pitch": -3.3,
+    "yaw": 1.1,
+    "fov": 60
+   },
+   "move": "dolly in 5.7, crane down 2.1",
+   "path": [
+    [
+     0,
+     0,
+     3.5,
+     6.89,
+     0,
+     -1.3,
+     60
+    ],
+    [
+     2,
+     -0.02,
+     3.69,
+     6.21,
+     0.2,
+     -1.8,
+     60
+    ],
+    [
+     4.4,
+     0.13,
+     4.77,
+     11.87,
+     -0.6,
+     0.4,
+     60
+    ],
+    [
+     6.4,
+     -0.02,
+     2.4,
+     8.37,
+     0.2,
+     -0.3,
+     60
+    ],
+    [
+     8.7,
+     0.02,
+     1.65,
+     3.59,
+     -0.3,
+     -1.2,
+     60
+    ],
+    [
+     10.7,
+     -0.05,
+     1.44,
+     1.21,
+     1.1,
+     -3.3,
+     60
+    ]
+   ],
+   "lights": [
+    {
+     "type": "Point",
+     "at": [
+      0.42,
+      16.2,
+      0.3
+     ],
+     "color": "#ffffff",
+     "power": 900
+    },
+    {
+     "type": "Point",
+     "at": [
+      -4,
+      0.51,
+      3.6
+     ],
+     "color": "#ffd890",
+     "power": 9
+    },
+    {
+     "type": "Spot",
+     "at": [
+      0,
+      6.9,
+      1.6
+     ],
+     "color": "#ffd08a",
+     "power": 60
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      6.2,
+      0.8
+     ],
+     "color": "#ffc878",
+     "power": 13
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      5.2,
+      2.6
+     ],
+     "color": "#5a8aff",
+     "power": 6
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      2.7,
+      0.2
+     ],
+     "color": "#4affd0",
+     "power": 9
+    },
+    {
+     "type": "Spot",
+     "at": [
+      -2.5,
+      6,
+      9
+     ],
+     "color": "#ffe2c0",
+     "power": 14
+    },
+    {
+     "type": "Spot",
+     "at": [
+      6,
+      13,
+      10
+     ],
+     "color": "#86b8ff",
+     "power": 10
+    }
+   ]
+  },
+  {
+   "start": 11.02,
+   "end": 11.35,
+   "from": {
+    "position": [
+     -0.52,
+     1.5,
+     3.12
+    ],
+    "look": [
+     0.16,
+     0.09,
+     -0.98
+    ],
+    "pitch": 5,
+    "yaw": 9.3,
+    "fov": 63.1
+   },
+   "to": {
+    "position": [
+     -0.52,
+     1.5,
+     3.12
+    ],
+    "look": [
+     0.16,
+     0.09,
+     -0.98
+    ],
+    "pitch": 5,
+    "yaw": 9.3,
+    "fov": 63.1
+   },
+   "move": "locked off",
+   "lights": [
+    {
+     "type": "Point",
+     "at": [
+      0.42,
+      16.2,
+      0.3
+     ],
+     "color": "#ffffff",
+     "power": 900
+    },
+    {
+     "type": "Point",
+     "at": [
+      7.39,
+      0.54,
+      3.6
+     ],
+     "color": "#ffd890",
+     "power": 9
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      1.5,
+      -1.2
+     ],
+     "color": "#ffa060",
+     "power": 4.34
+    },
+    {
+     "type": "Spot",
+     "at": [
+      6,
+      13,
+      10
+     ],
+     "color": "#86b8ff",
+     "power": 10
+    },
+    {
+     "type": "Point",
+     "at": [
+      40,
+      3,
+      -10.6
+     ],
+     "color": "#ff2a70",
+     "power": 7
+    },
+    {
+     "type": "Point",
+     "at": [
+      40,
+      3,
+      1
+     ],
+     "color": "#4a7aff",
+     "power": 8
+    },
+    {
+     "type": "Point",
+     "at": [
+      3,
+      -8.5,
+      -2.5
+     ],
+     "color": "#3a7aff",
+     "power": 20
+    },
+    {
+     "type": "Point",
+     "at": [
+      -3,
+      -11,
+      -2.5
+     ],
+     "color": "#ff7a30",
+     "power": 14
+    }
+   ]
+  },
+  {
+   "start": 11.35,
+   "end": 16.69,
+   "from": {
+    "position": [
+     -0.89,
+     1.57,
+     4.67
+    ],
+    "look": [
+     0.24,
+     0.19,
+     -0.95
+    ],
+    "pitch": 11.2,
+    "yaw": 14.3,
+    "fov": 60
+   },
+   "to": {
+    "position": [
+     0.03,
+     4.83,
+     2.11
+    ],
+    "look": [
+     -0.01,
+     -0.87,
+     -0.49
+    ],
+    "pitch": -60.4,
+    "yaw": -1.1,
+    "fov": 61.2
+   },
+   "move": "dolly in 3.3, truck right 0.3, crane up 3.3, pan left 15.4 deg, tilt down 71.5 deg",
+   "lights": [
+    {
+     "type": "Point",
+     "at": [
+      0.42,
+      16.2,
+      0.3
+     ],
+     "color": "#ffffff",
+     "power": 900
+    },
+    {
+     "type": "Point",
+     "at": [
+      7.39,
+      0.53,
+      3.6
+     ],
+     "color": "#ffd890",
+     "power": 9
+    },
+    {
+     "type": "Spot",
+     "at": [
+      6,
+      13,
+      10
+     ],
+     "color": "#86b8ff",
+     "power": 10
+    },
+    {
+     "type": "Point",
+     "at": [
+      0.66,
+      2.75,
+      1.3
+     ],
+     "color": "#ff7a20",
+     "power": 33.83
+    },
+    {
+     "type": "Point",
+     "at": [
+      40,
+      3,
+      -10.6
+     ],
+     "color": "#ff2a70",
+     "power": 7
+    },
+    {
+     "type": "Point",
+     "at": [
+      40,
+      3,
+      1
+     ],
+     "color": "#4a7aff",
+     "power": 8
+    },
+    {
+     "type": "Point",
+     "at": [
+      3,
+      -8.5,
+      -2.5
+     ],
+     "color": "#3a7aff",
+     "power": 20
+    },
+    {
+     "type": "Point",
+     "at": [
+      -3,
+      -11,
+      -2.5
+     ],
+     "color": "#ff7a30",
+     "power": 14
+    }
+   ]
+  },
+  {
+   "start": 16.69,
+   "end": 21.35,
+   "from": {
+    "position": [
+     40.01,
+     0.58,
+     2.28
+    ],
+    "look": [
+     0,
+     -0.05,
+     -1
+    ],
+    "pitch": -2.7,
+    "yaw": -0.1,
+    "fov": 60
+   },
+   "to": {
+    "position": [
+     39.97,
+     1.68,
+     -11.65
+    ],
+    "look": [
+     0.01,
+     -0.23,
+     -0.97
+    ],
+    "pitch": -13.1,
+    "yaw": 0.7,
+    "fov": 61.6
+   },
+   "move": "dolly in 13.9, tilt down 10.5 deg",
+   "lights": [
+    {
+     "type": "Point",
+     "at": [
+      0.42,
+      16.2,
+      0.3
+     ],
+     "color": "#ffffff",
+     "power": 900
+    },
+    {
+     "type": "Point",
+     "at": [
+      7.4,
+      0.51,
+      3.6
+     ],
+     "color": "#ffd890",
+     "power": 9
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      6.2,
+      0.8
+     ],
+     "color": "#ffc878",
+     "power": 1.5
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      5.2,
+      2.6
+     ],
+     "color": "#5a8aff",
+     "power": 5
+    },
+    {
+     "type": "Spot",
+     "at": [
+      6,
+      13,
+      10
+     ],
+     "color": "#86b8ff",
+     "power": 10
+    },
+    {
+     "type": "Spot",
+     "at": [
+      7,
+      7,
+      6
+     ],
+     "color": "#ff8a3a",
+     "power": 190
+    },
+    {
+     "type": "Spot",
+     "at": [
+      40,
+      4,
+      2.08
+     ],
+     "color": "#ffd9a0",
+     "power": 60
+    },
+    {
+     "type": "Point",
+     "at": [
+      40,
+      3,
+      -10.6
+     ],
+     "color": "#ff2a70",
+     "power": 7
+    }
+   ]
+  },
+  {
+   "start": 21.35,
+   "end": 25.02,
+   "from": {
+    "position": [
+     79.98,
+     1.02,
+     3.7
+    ],
+    "look": [
+     0,
+     -0.03,
+     -1
+    ],
+    "pitch": -1.8,
+    "yaw": 0.1,
+    "fov": 60
+   },
+   "to": {
+    "position": [
+     80.03,
+     2.73,
+     -3.09
+    ],
+    "look": [
+     0,
+     -0.25,
+     -0.97
+    ],
+    "pitch": -14.4,
+    "yaw": -0.2,
+    "fov": 71
+   },
+   "move": "dolly in 6.7, tilt down 12.7 deg, lens 60 to 71 deg",
+   "lights": [
+    {
+     "type": "Point",
+     "at": [
+      0.42,
+      16.2,
+      0.3
+     ],
+     "color": "#ffffff",
+     "power": 900
+    },
+    {
+     "type": "Point",
+     "at": [
+      7.4,
+      0.51,
+      3.6
+     ],
+     "color": "#ffd890",
+     "power": 9
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      6.2,
+      0.8
+     ],
+     "color": "#ffc878",
+     "power": 1.5
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      5.2,
+      2.6
+     ],
+     "color": "#5a8aff",
+     "power": 5
+    },
+    {
+     "type": "Spot",
+     "at": [
+      6,
+      13,
+      10
+     ],
+     "color": "#86b8ff",
+     "power": 10
+    },
+    {
+     "type": "Spot",
+     "at": [
+      7,
+      7,
+      6
+     ],
+     "color": "#ff8a3a",
+     "power": 190
+    },
+    {
+     "type": "Point",
+     "at": [
+      41.4,
+      1.6,
+      -15
+     ],
+     "color": "#ffb060",
+     "power": 14
+    },
+    {
+     "type": "Spot",
+     "at": [
+      40,
+      4,
+      -13.2
+     ],
+     "color": "#ffe0a0",
+     "power": 120
+    }
+   ]
+  },
+  {
+   "start": 25.02,
+   "end": 29.35,
+   "from": {
+    "position": [
+     1.08,
+     -10.51,
+     1.55
+    ],
+    "look": [
+     0.03,
+     -0.06,
+     -1
+    ],
+    "pitch": -3.7,
+    "yaw": 1.4,
+    "fov": 60
+   },
+   "to": {
+    "position": [
+     -0.02,
+     -10,
+     6.25
+    ],
+    "look": [
+     0,
+     -0.01,
+     -1
+    ],
+    "pitch": -0.8,
+    "yaw": 0.2,
+    "fov": 60
+   },
+   "move": "dolly out 4.7, truck left 1.0, crane up 0.5",
+   "lights": [
+    {
+     "type": "Point",
+     "at": [
+      0.42,
+      16.2,
+      0.3
+     ],
+     "color": "#ffffff",
+     "power": 900
+    },
+    {
+     "type": "Point",
+     "at": [
+      7.4,
+      0.51,
+      3.6
+     ],
+     "color": "#ffd890",
+     "power": 9
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      6.2,
+      0.8
+     ],
+     "color": "#ffc878",
+     "power": 1.5
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      5.2,
+      2.6
+     ],
+     "color": "#5a8aff",
+     "power": 5
+    },
+    {
+     "type": "Spot",
+     "at": [
+      6,
+      13,
+      10
+     ],
+     "color": "#86b8ff",
+     "power": 10
+    },
+    {
+     "type": "Spot",
+     "at": [
+      7,
+      7,
+      6
+     ],
+     "color": "#ff8a3a",
+     "power": 190
+    },
+    {
+     "type": "Point",
+     "at": [
+      41.4,
+      1.6,
+      -15
+     ],
+     "color": "#ffb060",
+     "power": 14
+    },
+    {
+     "type": "Spot",
+     "at": [
+      40,
+      4,
+      -13.2
+     ],
+     "color": "#ffe0a0",
+     "power": 120
+    }
+   ]
+  },
+  {
+   "start": 29.35,
+   "end": 29.69,
+   "from": {
+    "position": [
+     -0.02,
+     -6.2,
+     6.98
+    ],
+    "look": [
+     0,
+     0.03,
+     -1
+    ],
+    "pitch": 1.6,
+    "yaw": 0.1,
+    "fov": 60
+   },
+   "to": {
+    "position": [
+     -0.01,
+     -1.13,
+     6.96
+    ],
+    "look": [
+     0,
+     0.02,
+     -1
+    ],
+    "pitch": 0.9,
+    "yaw": 0.1,
+    "fov": 60
+   },
+   "move": "crane up 5.1",
+   "lights": [
+    {
+     "type": "Point",
+     "at": [
+      0.42,
+      16.2,
+      0.3
+     ],
+     "color": "#ffffff",
+     "power": 900
+    },
+    {
+     "type": "Point",
+     "at": [
+      -4.01,
+      0.53,
+      3.6
+     ],
+     "color": "#ffd890",
+     "power": 9
+    },
+    {
+     "type": "Spot",
+     "at": [
+      0,
+      6.9,
+      1.6
+     ],
+     "color": "#ffd08a",
+     "power": 60
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      6.2,
+      0.8
+     ],
+     "color": "#ffc878",
+     "power": 13
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      5.2,
+      2.6
+     ],
+     "color": "#5a8aff",
+     "power": 6
+    },
+    {
+     "type": "Point",
+     "at": [
+      0,
+      2.7,
+      0.2
+     ],
+     "color": "#4affd0",
+     "power": 9
+    },
+    {
+     "type": "Spot",
+     "at": [
+      -2.5,
+      6,
+      9
+     ],
+     "color": "#ffe2c0",
+     "power": 14
+    },
+    {
+     "type": "Spot",
+     "at": [
+      6,
+      13,
+      10
+     ],
+     "color": "#86b8ff",
+     "power": 10
+    }
+   ]
+  }
+ ]
+}

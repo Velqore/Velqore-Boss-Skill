@@ -1,0 +1,1037 @@
+{
+ "title": "Ek Chaabi",
+ "based_on": "samples/01-drawn-cards-in-real-rooms",
+ "took": [
+  "flat characters in a real, lit 3D room",
+  "the light acts while the camera rests",
+  "one shiny object carries the story",
+  "a time jump written as light, not as text",
+  "silence before the joke"
+ ],
+ "left": [
+  "their characters, faces, family story, jokes, corridor, blue glass, music and logo"
+ ],
+ "ours": [
+  "jointed kraft-paper puppets with torn edges and brass pins",
+  "block-printed cloth",
+  "puppets on twos, light on ones",
+  "a perfect loop"
+ ],
+ "frame": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "look": {
+  "material": "jointed kraft-paper puppets with torn cream edges, brass split pins and hand-block-printed cloth, standing in a real miniature Indian room with stained plaster, green oil-painted lower wall, dark teak and printed cement tiles",
+  "palette": [
+   "plaster #cdb48a",
+   "oil green #3f6b57",
+   "teak #5a3419",
+   "brass #b9852f",
+   "sari maroon #7d1f3b"
+  ],
+  "finish": "shallow focus, visible sunbeams with dust, light film grain, warm blacks",
+  "avoid": "black outlines, plastic skin, flat front light, letters in the picture, extra fingers"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "t": [
+    0,
+    2.48
+   ],
+   "job": "hook: what is in the drawer?",
+   "place": "drawer",
+   "camera": {
+    "shot": "Straight down into an opening drawer",
+    "height": 1.18,
+    "angle": "steep, 60 degrees down",
+    "pitch": -60,
+    "fov": 34,
+    "move": "dolly in 0.2, crane down 0.2, pan right 10.2 deg, tilt down 3.7 deg, lens 34 to 24 deg",
+    "hand": 0.4,
+    "focus": "keyy",
+    "recorded": {
+     "from": {
+      "position": [
+       0.92,
+       1.18,
+       1.2
+      ],
+      "look": [
+       -0.01,
+       -0.91,
+       -0.42
+      ],
+      "pitch": -65,
+      "yaw": -1.6,
+      "fov": 34
+     },
+     "to": {
+      "position": [
+       0.9,
+       1,
+       1.1
+      ],
+      "look": [
+       0.05,
+       -0.93,
+       -0.36
+      ],
+      "pitch": -68.7,
+      "yaw": 8.6,
+      "fov": 24.3
+     }
+    }
+   },
+   "layers": [
+    {
+     "id": "front",
+     "what": "drawer front sliding towards the lens, soft",
+     "z": 0.42,
+     "box": [
+      0,
+      0.66,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "keyy",
+     "what": "old brass key on newspaper",
+     "z": 0.36,
+     "box": [
+      0.08,
+      0.32,
+      0.88,
+      0.7
+     ]
+    },
+    {
+     "id": "junk",
+     "what": "buttons, dead batteries, screws, coins on a yellowed newspaper",
+     "z": 0.38,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille",
+    "pattern": "bars and a flower in shadow",
+    "colour": "#ffdca0",
+    "ratio": "9:1",
+    "change": "a bar of sun walks over the junk to the key"
+   },
+   "air": "dust in the beam",
+   "action": [
+    [
+     0,
+     "dark wood; the drawer slides open"
+    ],
+    [
+     0.55,
+     "light reaches the junk"
+    ],
+    [
+     0.95,
+     "push in on the key as it is named"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Har ghar mein",
+     "box": [
+      0.22,
+      0.745,
+      0.78,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "wood slide",
+    "small clinks",
+    "one bell on the word key"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s02",
+   "t": [
+    2.48,
+    5.25
+   ],
+   "job": "the riddle, and who guards it",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "Key held up in the foreground, doorway behind",
+    "height": 1.0,
+    "angle": "level",
+    "fov": 38,
+    "move": "creep 8 cm; the lens racks from key to face",
+    "hand": 0.4,
+    "focus": "dadi",
+    "recorded": {
+     "from": {
+      "position": [
+       -0.41,
+       1,
+       1.36
+      ],
+      "look": [
+       0.21,
+       0,
+       -0.98
+      ],
+      "pitch": -0.2,
+      "yaw": 12.3,
+      "fov": 38
+     },
+     "to": {
+      "position": [
+       -0.35,
+       0.99,
+       1.29
+      ],
+      "look": [
+       0.25,
+       0,
+       -0.97
+      ],
+      "pitch": 0.2,
+      "yaw": 14.6,
+      "fov": 38
+     }
+    }
+   },
+   "layers": [
+    {
+     "id": "hand",
+     "what": "paper hand with a brass pin holds up the key",
+     "z": 0.95,
+     "box": [
+      0.02,
+      0.44,
+      0.36,
+      1.0
+     ],
+     "sharp": false
+    },
+    {
+     "id": "dadi",
+     "what": "grandmother stands in the bright doorway, arms down, suspicious",
+     "z": 3.0,
+     "box": [
+      0.42,
+      0.5,
+      0.98,
+      0.98
+     ],
+     "face": [
+      0.55,
+      0.53,
+      0.86,
+      0.7
+     ]
+    },
+    {
+     "id": "door",
+     "what": "glowing corridor",
+     "z": 4.6,
+     "box": [
+      0.44,
+      0.04,
+      1,
+      0.86
+     ],
+     "sharp": false
+    },
+    {
+     "id": "wall",
+     "what": "plaster and green paint with window-bar shadows",
+     "z": 3.0,
+     "box": [
+      0,
+      0,
+      0.42,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille",
+    "pattern": "bars and a flower in shadow",
+    "colour": "#ffdca0",
+    "ratio": "9:1",
+    "change": "a soft lamp comes up on her when the lens finds her"
+   },
+   "air": "dust in the beam",
+   "action": [
+    [
+     0,
+     "the key turns in the light"
+    ],
+    [
+     1.05,
+     "focus leaves the key"
+    ],
+    [
+     1.65,
+     "it lands on her: she has seen everything"
+    ]
+   ],
+   "text": [
+    {
+     "say": "jiska taala",
+     "box": [
+      0.22,
+      0.745,
+      0.78,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "whoosh, very soft",
+    "clink"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s03",
+   "t": [
+    5.25,
+    7.07
+   ],
+   "job": "the innocent question",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "Medium shot of a boy",
+    "height": 0.8,
+    "angle": "level with the child",
+    "fov": 36,
+    "move": "dolly in 0.2",
+    "hand": 0.4,
+    "focus": "boy",
+    "recorded": {
+     "from": {
+      "position": [
+       0.02,
+       0.8,
+       1.62
+      ],
+      "look": [
+       -0.12,
+       0.03,
+       -0.99
+      ],
+      "pitch": 1.9,
+      "yaw": -6.9,
+      "fov": 36
+     },
+     "to": {
+      "position": [
+       0.02,
+       0.8,
+       1.46
+      ],
+      "look": [
+       -0.13,
+       0.04,
+       -0.99
+      ],
+      "pitch": 2.1,
+      "yaw": -7.4,
+      "fov": 36
+     }
+    }
+   },
+   "layers": [
+    {
+     "id": "hand",
+     "what": "paper hand swings the key upside down",
+     "z": 1.75,
+     "box": [
+      0.62,
+      0.56,
+      0.88,
+      0.8
+     ]
+    },
+    {
+     "id": "boy",
+     "what": "boy in vest and shorts, one brow up",
+     "z": 1.8,
+     "box": [
+      0,
+      0.42,
+      0.55,
+      1
+     ],
+     "face": [
+      0.04,
+      0.5,
+      0.46,
+      0.7
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "wall with calendar 2006, photo, bar shadows",
+     "z": 3.4,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille",
+    "pattern": "bars and a flower in shadow",
+    "colour": "#ffdca0",
+    "ratio": "9:1",
+    "change": "none"
+   },
+   "air": "dust in the beam",
+   "action": [
+    [
+     0,
+     "he holds the key out like rubbish"
+    ],
+    [
+     0.7,
+     "eyes go to her, mouth asks"
+    ]
+   ],
+   "text": [
+    {
+     "say": "ye phenk doon?",
+     "box": [
+      0.22,
+      0.745,
+      0.78,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "pop",
+    "clink"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s04",
+   "t": [
+    7.07,
+    9.43
+   ],
+   "job": "the punchline face",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "Grandmother fills the frame",
+    "height": 0.98,
+    "angle": "level",
+    "hand": 0.9,
+    "fov": 40,
+    "move": "pop in 28 cm in 0.3 s, then creep",
+    "focus": "dadi",
+    "recorded": {
+     "from": {
+      "position": [
+       -0.18,
+       0.98,
+       1
+      ],
+      "look": [
+       -0.01,
+       0.04,
+       -1
+      ],
+      "pitch": 2.3,
+      "yaw": -0.8,
+      "fov": 40
+     },
+     "to": {
+      "position": [
+       -0.18,
+       0.99,
+       0.93
+      ],
+      "look": [
+       -0.01,
+       0.02,
+       -1
+      ],
+      "pitch": 1.3,
+      "yaw": -0.8,
+      "fov": 40
+     }
+    }
+   },
+   "layers": [
+    {
+     "id": "dadi",
+     "what": "grandmother, arm flung out, one tooth",
+     "z": 1.5,
+     "box": [
+      0,
+      0.34,
+      1,
+      1
+     ],
+     "face": [
+      0.1,
+      0.44,
+      0.74,
+      0.74
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "photo and calendar",
+     "z": 2.9,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille",
+    "pattern": "bars and a flower in shadow",
+    "colour": "#ffdca0",
+    "ratio": "9:1",
+    "change": "the bars leave the wall and cross her face on the last word"
+   },
+   "air": "dust in the beam",
+   "action": [
+    [
+     0,
+     "camera and body snap forward together"
+    ],
+    [
+     0.6,
+     "she holds; only the light moves"
+    ],
+    [
+     1.5,
+     "the light reaches her eyes"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Khabardar!",
+     "box": [
+      0.22,
+      0.745,
+      0.78,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "soft thud",
+    "paper"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s05",
+   "t": [
+    9.43,
+    10.99
+   ],
+   "job": "time jump without a title",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "The key on a nail",
+    "height": 1.42,
+    "angle": "level",
+    "fov": 46,
+    "move": "dolly in 0.3",
+    "hand": 0.4,
+    "focus": "keyy",
+    "recorded": {
+     "from": {
+      "position": [
+       -0.42,
+       1.42,
+       -0.68
+      ],
+      "look": [
+       -0.03,
+       0,
+       -1
+      ],
+      "pitch": -0.1,
+      "yaw": -1.9,
+      "fov": 46
+     },
+     "to": {
+      "position": [
+       -0.37,
+       1.42,
+       -0.97
+      ],
+      "look": [
+       0,
+       0,
+       -1
+      ],
+      "pitch": 0.2,
+      "yaw": -0.1,
+      "fov": 46
+     }
+    }
+   },
+   "layers": [
+    {
+     "id": "keyy",
+     "what": "brass key hanging, swinging to rest",
+     "z": 0.95,
+     "box": [
+      0.42,
+      0.48,
+      0.6,
+      0.72
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "bare plaster, photo frame above",
+     "z": 1.1,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille",
+    "pattern": "bars and a flower in shadow",
+    "colour": "#ffdca0",
+    "ratio": "9:1",
+    "change": "nine sunrises in 1.5 s, each shorter than the last"
+   },
+   "air": "dust in the beam",
+   "action": [
+    [
+     0,
+     "bars sweep, dark, sweep"
+    ],
+    [
+     0.55,
+     "the calendar turns to 2026 out of sight"
+    ],
+    [
+     1.45,
+     "noon"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Bees saal",
+     "box": [
+      0.22,
+      0.745,
+      0.78,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "ticks that speed up",
+    "one bell"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s06",
+   "t": [
+    10.99,
+    12.56
+   ],
+   "job": "same question, twenty years later",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "Same framing as the boy, higher",
+    "height": 1.12,
+    "angle": "level",
+    "fov": 36,
+    "move": "locked off",
+    "hand": 0.4,
+    "focus": "man",
+    "recorded": {
+     "from": {
+      "position": [
+       0.06,
+       1.12,
+       1.86
+      ],
+      "look": [
+       -0.11,
+       0.03,
+       -0.99
+      ],
+      "pitch": 1.6,
+      "yaw": -6.5,
+      "fov": 36
+     },
+     "to": {
+      "position": [
+       0.06,
+       1.12,
+       1.74
+      ],
+      "look": [
+       -0.12,
+       0.02,
+       -0.99
+      ],
+      "pitch": 1.3,
+      "yaw": -7.2,
+      "fov": 36
+     }
+    }
+   },
+   "layers": [
+    {
+     "id": "hand",
+     "what": "the same gesture with a longer arm",
+     "z": 1.95,
+     "box": [
+      0.62,
+      0.34,
+      0.96,
+      0.72
+     ]
+    },
+    {
+     "id": "man",
+     "what": "the boy grown up, moustache, tired lids, polka-dot kurta",
+     "z": 2.0,
+     "box": [
+      0.02,
+      0.3,
+      0.52,
+      1
+     ],
+     "face": [
+      0.06,
+      0.36,
+      0.44,
+      0.58
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "calendar 2026, same shadows",
+     "z": 3.6,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille",
+    "pattern": "bars and a flower in shadow",
+    "colour": "#ffdca0",
+    "ratio": "9:1",
+    "change": "none"
+   },
+   "air": "dust in the beam",
+   "action": [
+    [
+     0,
+     "he lifts the key without hope"
+    ],
+    [
+     0.6,
+     "eyes to her"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Dadi... ab?",
+     "box": [
+      0.22,
+      0.745,
+      0.78,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "clink"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s07",
+   "t": [
+    12.56,
+    13.97
+   ],
+   "job": "topper: she has not moved",
+   "place": "old Indian room",
+   "camera": {
+    "shot": "Exactly her first framing, now still",
+    "height": 0.98,
+    "angle": "level",
+    "hand": 0.1,
+    "fov": 40,
+    "move": "almost nothing: 5 cm in 1.4 s",
+    "focus": "dadi",
+    "recorded": {
+     "from": {
+      "position": [
+       -0.18,
+       0.98,
+       1.01
+      ],
+      "look": [
+       -0.01,
+       0.03,
+       -1
+      ],
+      "pitch": 1.8,
+      "yaw": -0.8,
+      "fov": 40
+     },
+     "to": {
+      "position": [
+       -0.18,
+       0.98,
+       0.98
+      ],
+      "look": [
+       -0.01,
+       0.03,
+       -1
+      ],
+      "pitch": 1.9,
+      "yaw": -0.7,
+      "fov": 40
+     }
+    }
+   },
+   "layers": [
+    {
+     "id": "dadi",
+     "what": "grandmother, half-closed eyes, arms down",
+     "z": 1.5,
+     "box": [
+      0,
+      0.38,
+      1,
+      1
+     ],
+     "face": [
+      0.1,
+      0.46,
+      0.74,
+      0.735
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "photo",
+     "z": 2.9,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille",
+    "pattern": "bars and a flower in shadow",
+    "colour": "#ffdca0",
+    "ratio": "9:1",
+    "change": "bars rest on her face"
+   },
+   "air": "dust in the beam",
+   "action": [
+    [
+     0,
+     "music stops; dust falls"
+    ],
+    [
+     0.4,
+     "two words, no gesture"
+    ]
+   ],
+   "text": [
+    {
+     "say": "Kaam aayegi.",
+     "box": [
+      0.22,
+      0.745,
+      0.78,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "silence",
+    "low soft thud"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "s08",
+   "t": [
+    13.97,
+    16.17
+   ],
+   "job": "question to the viewer, loop",
+   "place": "drawer",
+   "camera": {
+    "shot": "Back into the drawer, move reversed",
+    "height": 1.0,
+    "angle": "steep, 60 degrees down",
+    "pitch": -60,
+    "fov": 24,
+    "move": "dolly out 0.2, crane up 0.2, pan left 9.6 deg, tilt up 3.3 deg, lens 24 to 33 deg",
+    "hand": 0.4,
+    "focus": "keyy",
+    "recorded": {
+     "from": {
+      "position": [
+       0.9,
+       1,
+       1.1
+      ],
+      "look": [
+       0.05,
+       -0.93,
+       -0.36
+      ],
+      "pitch": -68.5,
+      "yaw": 8.4,
+      "fov": 24
+     },
+     "to": {
+      "position": [
+       0.92,
+       1.17,
+       1.19
+      ],
+      "look": [
+       -0.01,
+       -0.91,
+       -0.42
+      ],
+      "pitch": -65.2,
+      "yaw": -1.2,
+      "fov": 33.1
+     }
+    }
+   },
+   "layers": [
+    {
+     "id": "front",
+     "what": "drawer front sliding towards the lens, soft",
+     "z": 0.42,
+     "box": [
+      0,
+      0.66,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "keyy",
+     "what": "old brass key on newspaper",
+     "z": 0.36,
+     "box": [
+      0.08,
+      0.32,
+      0.88,
+      0.7
+     ]
+    },
+    {
+     "id": "junk",
+     "what": "buttons, dead batteries, screws, coins on a yellowed newspaper",
+     "z": 0.38,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun through an iron window grille",
+    "pattern": "bars and a flower in shadow",
+    "colour": "#ffdca0",
+    "ratio": "9:1",
+    "change": "the bar of sun leaves as the drawer shuts"
+   },
+   "air": "dust in the beam",
+   "action": [
+    [
+     0,
+     "the key drops onto the newspaper"
+    ],
+    [
+     0.5,
+     "pull out"
+    ],
+    [
+     1.4,
+     "the drawer closes: last frame equals first frame"
+    ]
+   ],
+   "text": [
+    {
+     "say": "toh batana.",
+     "box": [
+      0.22,
+      0.745,
+      0.78,
+      0.795
+     ]
+    }
+   ],
+   "sound": [
+    "clink",
+    "wood slide"
+   ],
+   "out": "loop"
+  }
+ ]
+}

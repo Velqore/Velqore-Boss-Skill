@@ -1,0 +1,12 @@
+// Red Indian cooking-gas cylinder, 14.2 kg class: 63 cm high, 32 cm wide. No company marks. Origin at the middle of the floor ring.
+export const meta = { name: 'LPG cylinder', elevation: 14, azimuth: 30 };
+export function build(K, o = {}) {
+  const { THREE, group, lathe, torus, cyl, box, ctex, mat, phy, PI } = K, g = group(0, 0, 0, o.parent || K.scene), red = o.paint || mat({ s: 5, fine: 6, lo: .26, hi: .62, grime: .38, bump: .0008, streak: .12 }, o.color || 0xb3211c, .4, .15), br = mat('brass', 0xb08a3c, .35, 1), blk = mat('paint', 0x16181b, .5);
+  const P = new THREE.CatmullRomCurve3([[.0, .045], [.10, .048], [.145, .075], [.159, .13], [.160, .22], [.160, .34], [.157, .41], [.138, .465], [.095, .500], [.040, .512], [.0, .514]].map(p => new THREE.Vector3(p[0], p[1], 0)), false, 'catmullrom', .4).getPoints(70).map(v => [Math.max(0, v.x), v.y]); lathe(P, red, 0, 0, 0, g);
+  torus(.1600, .0028, red, 0, .278, 0, g, { r: [PI / 2, 0, 0], n: 10, m: 72 }); // weld line
+  const ring = (r0, r1, y0, y1) => { const q = new THREE.CylinderGeometry(r1, r0, y1 - y0, 56, 1, true); const m = K.add(q, red.clone ? Object.assign(red.clone(), { side: THREE.DoubleSide, onBeforeCompile: red.onBeforeCompile, customProgramCacheKey: red.customProgramCacheKey }) : red, 0, (y0 + y1) / 2, 0, g); return m; }; ring(.118, .122, 0, .062); torus(.118, .0040, red, 0, .004, 0, g, { r: [PI / 2, 0, 0], n: 8, m: 56 });
+  // guard collar on three legs, valve and regulator
+  for (let i = 0; i < 3; i++) { const a = i / 3 * 2 * PI + .5; box(.040, .080, .006, red, Math.cos(a) * .080, .530, Math.sin(a) * .080, g, { r: [0, -a + PI / 2, 0] }); } ring(.082, .084, .560, .612); for (const y of [.560, .612]) torus(.084, .0042, red, 0, y, 0, g, { r: [PI / 2, 0, 0], n: 8, m: 56 }); cyl(.018, .022, .050, br, 0, .535, 0, g); cyl(.030, .026, .034, blk, 0, .575, 0, g); cyl(.010, .010, .050, blk, .032, .578, 0, g, { r: [0, 0, PI / 2] });
+  if (o.label !== false) { const t = ctex(1024, 512, (c, w, h) => { c.textAlign = 'center'; c.fillStyle = 'rgba(255,244,224,.92)'; c.font = '210px AN, Impact, sans-serif'; c.fillText(o.label || 'LPG', w / 2, 250); c.font = '92px AN, Impact, sans-serif'; c.fillText('14.2 KG', w / 2, 380); }), q = new THREE.CylinderGeometry(.1612, .1612, .15, 40, 1, true, -.62, 1.24); K.add(q, new THREE.MeshStandardMaterial({ map: t, transparent: true, roughness: .6, polygonOffset: true, polygonOffsetFactor: -2 }), 0, .215, 0, g, { c: false }); }
+  g.scale.setScalar(o.scale || 1); return g;
+}
