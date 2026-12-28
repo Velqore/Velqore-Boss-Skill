@@ -1,0 +1,8 @@
+#!/usr/bin/env node
+/* Put a small web game or page and all its files into one HTML file that opens anywhere, even without internet.
+     node studio/onefile.js examples/rain-rally/index.html rain-rally.html
+   Every quoted path that exists next to the page ('assets/sheet.webp', "font.woff2", url(a.png)) becomes part of the file. It warns about anything that still needs the internet. */
+const fs = require('fs'), path = require('path'), [src, out] = process.argv.slice(2); if (!out) { console.error(fs.readFileSync(__filename, 'utf8').split('*/')[0]); process.exit(1); }
+const D = path.dirname(path.resolve(src)), ty = { '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.svg': 'image/svg+xml', '.gif': 'image/gif', '.json': 'application/json', '.glb': 'model/gltf-binary', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.mp4': 'video/mp4' }; let n = 0, kb = 0;
+const html = fs.readFileSync(src, 'utf8').replace(/(['"(])((?!https?:|data:|\/)[\w@%+=.\/-]+\.(?:webp|png|jpe?g|svg|gif|json|glb|woff2|mp3|wav|mp4))(['")])/g, (m, a, f, b) => { const p = path.resolve(D, f); if (!p.startsWith(D + path.sep) || !fs.existsSync(p)) return m; const d = fs.readFileSync(p); n++; kb += d.length / 1024; return `${a}data:${ty[path.extname(f)]};base64,${d.toString('base64')}${b}`; });
+fs.writeFileSync(out, html); const far = [...new Set(html.replace(/data:[^'")]+/g, '').match(/(?:src|href)=["']https?:[^"']+|from ['"]https?:[^'"]+|"https?:\/\/[^"]+\.(?:js|css|glb)[^"]*"/g) || [])]; console.log(`${out}: ${n} files inside, ${Math.round(fs.statSync(out).size / 1024)} KB`); if (far.length) console.log('still needs the internet:\n  ' + far.join('\n  '));

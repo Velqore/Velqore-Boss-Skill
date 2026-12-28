@@ -1,0 +1,723 @@
+{
+ "title": "Sample 15: Monkey King, scene from an old legend",
+ "credit": "Third-party clip, maker unknown, after the novel Journey to the West. Study of technique only.",
+ "note": "Key shots only; every measured shot is in measured.json. Boxes were read off the frames, z in metres is an estimate. Spoken text is only quoted where it explains the craft.",
+ "frame": {
+  "w": 1280,
+  "h": 720,
+  "fps": 24
+ },
+ "look": {
+  "material": "flat anime figures with hard shadow shapes, painted snow mountains",
+  "palette": [
+   "lavender blue",
+   "orange pink rim",
+   "gold and red on the king"
+  ],
+  "finish": "thin lines, wide painted sky, breath in the cold",
+  "avoid": "gradients on figures, black shadows"
+ },
+ "shots": [
+  {
+   "id": "king-trapped",
+   "t": [
+    0,
+    8
+   ],
+   "job": "hook: a face that lies on its side, for eight seconds",
+   "place": "crack under a rock",
+   "camera": {
+    "shot": "Extreme close-up, the world is turned by 90 degrees",
+    "height": 0.1,
+    "lens": 50,
+    "angle": "level",
+    "move": "almost still, 5 percent push in",
+    "hand": 0,
+    "focus": "face"
+   },
+   "layers": [
+    {
+     "id": "snow",
+     "what": "snow at the lens",
+     "z": 0.3,
+     "box": [
+      0,
+      0.72,
+      1,
+      1
+     ],
+     "sharp": false
+    },
+    {
+     "id": "face",
+     "what": "red mask, golden fur, one yellow eye, grin",
+     "z": 0.6,
+     "box": [
+      0.1,
+      0.05,
+      1,
+      0.85
+     ]
+    },
+    {
+     "id": "rock",
+     "what": "dark blue rock presses from above",
+     "z": 0.5,
+     "box": [
+      0,
+      0,
+      1,
+      0.22
+     ]
+    }
+   ],
+   "light": {
+    "from": "through the crack, front",
+    "key": "cold light on the lower half",
+    "ratio": "7:1",
+    "colour": "#c9d3e0"
+   },
+   "action": [
+    [
+     0,
+     "grin"
+    ],
+    [
+     1.7,
+     "he talks, only the mouth moves"
+    ],
+    [
+     3.3,
+     "breath blows the snow away"
+    ],
+    [
+     6,
+     "the smile goes"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "deep voice",
+    "wind behind the rock"
+   ],
+   "out": "cut to feet"
+  },
+  {
+   "id": "king-monk",
+   "t": [
+    9.79,
+    13.12
+   ],
+   "job": "the opposite face",
+   "place": "evening sky",
+   "camera": {
+    "shot": "View up from the ground, he bends down to us",
+    "height": 0.1,
+    "lens": 50,
+    "angle": "low angle",
+    "move": "locked, slow 9 percent pull out",
+    "hand": 0,
+    "focus": "monk"
+   },
+   "layers": [
+    {
+     "id": "monk",
+     "what": "shaved head, calm eyes, pale robe with a green shawl",
+     "z": 1.2,
+     "box": [
+      0.2,
+      0,
+      0.95,
+      1
+     ]
+    },
+    {
+     "id": "sky",
+     "what": "lavender with one pink edge",
+     "z": 500,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "right behind",
+    "key": "pink rim of 2 percent of the width",
+    "ratio": "4:1",
+    "colour": "#ff9d7a on #8d9bc4"
+   },
+   "action": [
+    [
+     0,
+     "bends down"
+    ],
+    [
+     1.5,
+     "one sentence"
+    ],
+    [
+     2.6,
+     "small smile"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "his voice is 8 dB lower"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "king-seal",
+   "t": [
+    17.29,
+    20
+   ],
+   "job": "the key",
+   "place": "side of the rock",
+   "camera": {
+    "shot": "Two profiles, the seal between them",
+    "height": 1,
+    "lens": 50,
+    "angle": "level",
+    "move": "pushes in 36 percent and turns 5 degrees",
+    "hand": 0,
+    "focus": "seal"
+   },
+   "layers": [
+    {
+     "id": "king",
+     "what": "big head left, out of the light",
+     "z": 0.8,
+     "box": [
+      0,
+      0.1,
+      0.4,
+      1
+     ]
+    },
+    {
+     "id": "seal",
+     "what": "yellow paper strip on the rock",
+     "z": 1.4,
+     "box": [
+      0.44,
+      0.25,
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "id": "monk",
+     "what": "small on the right, hand on the paper",
+     "z": 1.8,
+     "box": [
+      0.5,
+      0.08,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "evening",
+    "ratio": "4:1",
+    "colour": "#f5b39b"
+   },
+   "action": [
+    [
+     0,
+     "he reaches out"
+    ],
+    [
+     1.6,
+     "pulls"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "paper"
+   ],
+   "out": "cut to the hand"
+  },
+  {
+   "id": "king-punch",
+   "t": [
+    23.62,
+    25.5
+   ],
+   "job": "the hit",
+   "place": "inside the hole under the rock",
+   "camera": {
+    "shot": "Behind him, low, wide",
+    "height": 0.4,
+    "lens": 24,
+    "angle": "low angle",
+    "move": "still until the hit, then shakes for 10 frames",
+    "hand": 0.2,
+    "focus": "king"
+   },
+   "layers": [
+    {
+     "id": "king",
+     "what": "crouching back, fist as big as his body",
+     "z": 2,
+     "box": [
+      0.2,
+      0.3,
+      0.85,
+      1
+     ]
+    },
+    {
+     "id": "rock",
+     "what": "round blue rock fills the picture",
+     "z": 4,
+     "box": [
+      0.05,
+      0,
+      1,
+      0.95
+     ]
+    }
+   ],
+   "light": {
+    "from": "behind the rock",
+    "key": "blue shade, light breaks through the cracks",
+    "ratio": "6:1",
+    "colour": "#8fa4c8"
+   },
+   "action": [
+    [
+     0,
+     "winds up for .7 s"
+    ],
+    [
+     1.0,
+     "two smear frames"
+    ],
+    [
+     1.17,
+     "five frames black and white, each a new drawing, the cracks grow"
+    ],
+    [
+     1.38,
+     "colour is back, the rock is already in pieces"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "breath in",
+    "hit on the first white frame",
+    "stones"
+   ],
+   "out": "cut to a wide shot far away"
+  },
+  {
+   "id": "king-shadow",
+   "t": [
+    31.25,
+    33.04
+   ],
+   "job": "threat without showing it",
+   "place": "snow field",
+   "camera": {
+    "shot": "Wide, the man small",
+    "height": 0.5,
+    "lens": 28,
+    "angle": "low angle",
+    "move": "pulls back 44 percent while a shadow comes from above",
+    "hand": 0,
+    "focus": "monk"
+   },
+   "layers": [
+    {
+     "id": "monk",
+     "what": "small, looks up",
+     "z": 9,
+     "box": [
+      0.46,
+      0.4,
+      0.64,
+      0.95
+     ]
+    },
+    {
+     "id": "mountain",
+     "what": "falling mountain, only its dark underside",
+     "z": 60,
+     "box": [
+      0,
+      0,
+      1,
+      0.55
+     ]
+    },
+    {
+     "id": "trees",
+     "what": "pines",
+     "z": 25,
+     "box": [
+      0.6,
+      0.15,
+      1,
+      0.9
+     ]
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "light goes away",
+    "ratio": "4:1 to 1.5:1",
+    "colour": "#7f8fb8"
+   },
+   "action": [
+    [
+     0,
+     "he sits"
+    ],
+    [
+     0.6,
+     "stands up"
+    ],
+    [
+     1,
+     "the picture gets darker"
+    ],
+    [
+     1.6,
+     "he runs"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "low rumble grows"
+   ],
+   "out": "cut to the smiling king"
+  },
+  {
+   "id": "king-staff",
+   "t": [
+    38.33,
+    40
+   ],
+   "job": "a small thing becomes a big one",
+   "place": "in the wind",
+   "camera": {
+    "shot": "Close-up, then a hand",
+    "height": 2,
+    "lens": 85,
+    "angle": "level",
+    "move": "locked, speed lines run behind",
+    "hand": 0,
+    "focus": "hand"
+   },
+   "layers": [
+    {
+     "id": "ear",
+     "what": "ear with a golden needle in it",
+     "z": 0.5,
+     "box": [
+      0.4,
+      0.1,
+      0.65,
+      0.6
+     ]
+    },
+    {
+     "id": "hand",
+     "what": "hand and turning staff",
+     "z": 0.6,
+     "box": [
+      0.1,
+      0.1,
+      0.9,
+      0.95
+     ]
+    },
+    {
+     "id": "wind",
+     "what": "sky as diagonal strokes",
+     "z": 100,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "evening",
+    "ratio": "4:1",
+    "colour": "#ffce7a"
+   },
+   "action": [
+    [
+     0,
+     "two fingers take the needle"
+    ],
+    [
+     0.7,
+     "it turns in the hand"
+    ],
+    [
+     1.0,
+     "each turn it is longer"
+    ],
+    [
+     1.5,
+     "it is as thick as an arm"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "whirr goes down in pitch"
+   ],
+   "out": "the staff wipes the picture"
+  },
+  {
+   "id": "king-split",
+   "t": [
+    41.83,
+    45.04
+   ],
+   "job": "answer to the shadow",
+   "place": "under the mountain",
+   "camera": {
+    "shot": "The point of the staff from below, then very wide",
+    "height": 0.5,
+    "lens": 24,
+    "angle": "low angle",
+    "move": "locked; then pulls back 41 percent",
+    "hand": 0,
+    "focus": "point"
+   },
+   "layers": [
+    {
+     "id": "point",
+     "what": "black tip",
+     "z": 3,
+     "box": [
+      0.4,
+      0.55,
+      0.52,
+      1
+     ]
+    },
+    {
+     "id": "mountain",
+     "what": "blue rock without end",
+     "z": 40,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "heroes",
+     "what": "two small figures between two walls",
+     "z": 40,
+     "box": [
+      0.44,
+      0.5,
+      0.56,
+      0.95
+     ]
+    }
+   ],
+   "light": {
+    "from": "behind",
+    "key": "light comes through the gap",
+    "ratio": "8:1",
+    "colour": "#c3cfe8"
+   },
+   "action": [
+    [
+     0,
+     "nothing for .4 s"
+    ],
+    [
+     0.46,
+     "five frames black and white, a ring opens"
+    ],
+    [
+     0.67,
+     "the rock is open"
+    ],
+    [
+     1.5,
+     "wide: two halves stand left and right"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "silence before",
+    "one hit",
+    "snow"
+   ],
+   "out": "snow covers the lens and cuts"
+  },
+  {
+   "id": "king-road",
+   "t": [
+    52.5,
+    55
+   ],
+   "job": "rest",
+   "place": "road between mountains",
+   "camera": {
+    "shot": "Very wide from behind, both on the centre line",
+    "height": 1.5,
+    "lens": 35,
+    "angle": "level",
+    "move": "locked",
+    "hand": 0,
+    "focus": "pair"
+   },
+   "layers": [
+    {
+     "id": "pair",
+     "what": "two figures, one staff",
+     "z": 22,
+     "box": [
+      0.44,
+      0.4,
+      0.6,
+      0.66
+     ]
+    },
+    {
+     "id": "road",
+     "what": "snow with their steps",
+     "z": 10,
+     "box": [
+      0,
+      0.6,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "peaks",
+     "what": "mountains like curtains, orange light in the gap",
+     "z": 300,
+     "box": [
+      0,
+      0,
+      1,
+      0.6
+     ]
+    }
+   ],
+   "light": {
+    "from": "from the gap",
+    "key": "low sun",
+    "ratio": "3:1",
+    "colour": "#ff9f73 on #7a8cb8"
+   },
+   "action": [
+    [
+     0,
+     "they walk, nothing else"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "music thins out"
+   ],
+   "out": "cut to the empty hill"
+  },
+  {
+   "id": "king-trident",
+   "t": [
+    55,
+    57.29
+   ],
+   "job": "cliffhanger",
+   "place": "the next hill",
+   "camera": {
+    "shot": "Empty picture, very low",
+    "height": 0.2,
+    "lens": 28,
+    "angle": "low angle",
+    "move": "tilts up, then still",
+    "hand": 0,
+    "focus": "trident"
+   },
+   "layers": [
+    {
+     "id": "ridge",
+     "what": "edge of snow, only his head shows",
+     "z": 6,
+     "box": [
+      0,
+      0.85,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "trident",
+     "what": "steel trident as high as a tower",
+     "z": 12,
+     "box": [
+      0.3,
+      0.05,
+      0.82,
+      0.95
+     ]
+    },
+    {
+     "id": "peaks",
+     "what": "mountains",
+     "z": 200,
+     "box": [
+      0,
+      0.1,
+      1,
+      0.9
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "evening",
+    "ratio": "4:1",
+    "colour": "#e9b5a8 on #7d8db6"
+   },
+   "action": [
+    [
+     0,
+     "calm"
+    ],
+    [
+     0.46,
+     "something falls"
+    ],
+    [
+     0.5,
+     "two frames black and white"
+    ],
+    [
+     0.6,
+     "it stands, snow in the air, end"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "whistle",
+    "hit",
+    "cut before the echo ends"
+   ],
+   "out": "end in the open"
+  }
+ ]
+}

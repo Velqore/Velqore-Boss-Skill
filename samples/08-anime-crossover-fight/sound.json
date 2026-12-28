@@ -59,20 +59,5 @@
   41.01
  ],
  "near_silences": [],
- "cuts_on_a_hit": 0.33,
- "lines": [
-  {
-   "start": 31.62,
-   "end": 38.96,
-   "voice": {
-    "pitch": 430,
-    "low": 125,
-    "high": 532,
-    "range_semitones": 25.1,
-    "level_db": -10.8,
-    "body": 5175
-   },
-   "words_per_second": 0.3
-  }
- ]
+ "cuts_on_a_hit": 0.33
 }

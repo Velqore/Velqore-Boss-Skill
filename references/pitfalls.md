@@ -50,3 +50,17 @@
 - Three or four workers fit a machine with four cores.
 - Switch off what a shot does not show: lens blur (`LK.aperture = 0`), bloom, extra lights.
 - Run independent things side by side: sound while the picture renders, writing while both run.
+
+## Words that nobody could read (December 2026)
+- One wrong time in the cut list wiped the most important word of the film. The still looked fine, because the still before it had text. `leaveWith()` now prints `caption never readable: ...` for every word that is spoken less than .15 s before its phrase leaves. Read the output of the first still: no such line may be there.
+- A line that lies on the edge of a hill disappears behind it as soon as the camera rises. Lines that carry meaning get `depthTest: false` and a high `renderOrder`.
+- A model that shrinks onto a table keeps its ground, trees and yard. Put them in their own group and hide it.
+- Lights remember. `sunAt()` of the last scene stays on in the next scene if that one does not set it, so the same second looks different depending on which worker drew it. Start every frame with `sunAt([.3, 1, .2], [0, 0, 0], 3, 8, 0)` and all lamps at 0.
+- Check what the object in the title really was. The most repeated detail is not the best proven one.
+
+## Green checks, broken game (rain-rally, December 2026)
+- The first picture of a page can carry an older time than the script. A negative step asked for picture number -1 and the drawing stopped, but only on some starts. Clamp time on both sides, and test many fresh starts, not one.
+- "Hammering gave 0 returns in 60 seconds" looked like a pass. In truth the first ball, which waits for the player, had been used up by an early tap and waited for ever. Read the numbers, do not only read *ok*.
+- A bot found that blind hammering returned 32 balls a minute. Rules need an enemy: let one bot play well, one badly, one stupidly.
+- 21 checks were green while the hero's thunderbolt was outside the picture, three moons stood in the sky and a word lay on the moon. Look at the screenshots.
+- A mirrored background doubles everything in it. Draw moon, sun and people on their own.

@@ -1,0 +1,2731 @@
+{
+ "source": "clip.mp4",
+ "width": 1280,
+ "height": 720,
+ "fps": 24.0,
+ "duration": 57.407,
+ "audio": true,
+ "rhythm": {
+  "shots": 30,
+  "average_shot": 1.91,
+  "median_shot": 1.77,
+  "shortest": 0.25,
+  "longest": 8.0,
+  "cuts_per_minute": 30.3,
+  "first_cut_at": 8.0,
+  "moving_camera_share": 0.9,
+  "handheld_share": 0.57,
+  "rack_focus_shots": [
+   2,
+   3,
+   10,
+   12,
+   15,
+   18,
+   22,
+   26
+  ]
+ },
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 8.0,
+   "length": 8.0,
+   "camera": {
+    "move": "push in +5%",
+    "zoom": 0.045,
+    "dx": 0.012,
+    "dy": 0.005,
+    "roll": -0.3,
+    "shake": 0.0007,
+    "peak_speed": 0.03,
+    "parallax": 0.0009,
+    "trust": 0.92
+   },
+   "focus_path": [
+    [
+     0.56,
+     0.57
+    ],
+    [
+     0.61,
+     0.53
+    ],
+    [
+     0.65,
+     0.55
+    ]
+   ],
+   "in_focus_share": [
+    0.33,
+    0.25,
+    0.25
+   ],
+   "light": {
+    "brightness": 40,
+    "black": 12,
+    "white": 88,
+    "warm": 0.2,
+    "brightest_at": [
+     0.58,
+     0.94
+    ],
+    "left_minus_right": -12,
+    "top_minus_bottom": -47,
+    "edge_falloff": -20,
+    "dark_share": 0.06,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#29252b",
+     0.26
+    ],
+    [
+     "#3d3537",
+     0.22
+    ],
+    [
+     "#715c5b",
+     0.17
+    ],
+    [
+     "#8e7d78",
+     0.14
+    ],
+    [
+     "#cad2dc",
+     0.13
+    ],
+    [
+     "#a2a1a3",
+     0.08
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.43,
+   "motion": 0.43,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.12,
+    "mid": 0.11,
+    "far": 0.76,
+    "nearest_at": [
+     0.36,
+     0.08
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "start": 8.0,
+   "end": 9.79,
+   "length": 1.79,
+   "camera": {
+    "move": "camera pans right 0.18 of frame, handheld shake",
+    "zoom": 0.007,
+    "dx": -0.177,
+    "dy": 0.0,
+    "roll": -0.1,
+    "shake": 0.0037,
+    "peak_speed": 0.12,
+    "parallax": 0.0157,
+    "trust": 0.53
+   },
+   "focus_path": [
+    [
+     0.59,
+     0.54
+    ],
+    [
+     0.45,
+     0.51
+    ],
+    [
+     0.64,
+     0.49
+    ]
+   ],
+   "in_focus_share": [
+    0.32,
+    0.35,
+    0.25
+   ],
+   "light": {
+    "brightness": 56,
+    "black": 20,
+    "white": 82,
+    "warm": -1.6,
+    "brightest_at": [
+     0.54,
+     0.24
+    ],
+    "left_minus_right": -9,
+    "top_minus_bottom": -12,
+    "edge_falloff": -4,
+    "dark_share": 0.01,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#838284",
+     0.3
+    ],
+    [
+     "#d9bca6",
+     0.2
+    ],
+    [
+     "#b4c0da",
+     0.15
+    ],
+    [
+     "#3e576a",
+     0.15
+    ],
+    [
+     "#6e615f",
+     0.11
+    ],
+    [
+     "#323541",
+     0.09
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 7.55,
+   "rack_focus": true,
+   "depth": {
+    "near": 0.68,
+    "mid": 0.1,
+    "far": 0.22,
+    "nearest_at": [
+     0.62,
+     0.55
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "start": 9.79,
+   "end": 13.12,
+   "length": 3.33,
+   "camera": {
+    "move": "pull out -9%, camera tilts down 0.05 of frame, handheld shake",
+    "zoom": -0.086,
+    "dx": -0.007,
+    "dy": -0.046,
+    "roll": 0.7,
+    "shake": 0.0041,
+    "peak_speed": 0.32,
+    "parallax": 0.0047,
+    "trust": 0.75
+   },
+   "focus_path": [
+    [
+     0.52,
+     0.53
+    ],
+    [
+     0.51,
+     0.58
+    ],
+    [
+     0.51,
+     0.58
+    ]
+   ],
+   "in_focus_share": [
+    0.22,
+    0.28,
+    0.3
+   ],
+   "light": {
+    "brightness": 47,
+    "black": 15,
+    "white": 71,
+    "warm": -4.9,
+    "brightest_at": [
+     0.33,
+     0.61
+    ],
+    "left_minus_right": 18,
+    "top_minus_bottom": 14,
+    "edge_falloff": 1,
+    "dark_share": 0.02,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#776b67",
+     0.36
+    ],
+    [
+     "#778fb2",
+     0.22
+    ],
+    [
+     "#242c35",
+     0.17
+    ],
+    [
+     "#939ebc",
+     0.12
+    ],
+    [
+     "#585153",
+     0.09
+    ],
+    [
+     "#e6a889",
+     0.04
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.32,
+   "motion": 2.03,
+   "rack_focus": true,
+   "depth": {
+    "near": 0.34,
+    "mid": 0.32,
+    "far": 0.34,
+    "nearest_at": [
+     0.49,
+     0.45
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "start": 13.12,
+   "end": 14.79,
+   "length": 1.67,
+   "camera": {
+    "move": "push in +40%",
+    "zoom": 0.396,
+    "dx": -0.01,
+    "dy": -0.03,
+    "roll": 0.3,
+    "shake": 0.0006,
+    "peak_speed": 0.05,
+    "parallax": 0.0016,
+    "trust": 0.91
+   },
+   "focus_path": [
+    [
+     0.71,
+     0.47
+    ],
+    [
+     0.67,
+     0.44
+    ],
+    [
+     0.67,
+     0.44
+    ]
+   ],
+   "in_focus_share": [
+    0.25,
+    0.3,
+    0.32
+   ],
+   "light": {
+    "brightness": 42,
+    "black": 11,
+    "white": 79,
+    "warm": -3.4,
+    "brightest_at": [
+     0.62,
+     0.7
+    ],
+    "left_minus_right": -4,
+    "top_minus_bottom": 8,
+    "edge_falloff": 9,
+    "dark_share": 0.06,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#3d3739",
+     0.24
+    ],
+    [
+     "#887873",
+     0.17
+    ],
+    [
+     "#655b5f",
+     0.16
+    ],
+    [
+     "#7c8baa",
+     0.15
+    ],
+    [
+     "#afb4cd",
+     0.14
+    ],
+    [
+     "#262427",
+     0.14
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.18,
+   "motion": 5.49,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.14,
+    "mid": 0.29,
+    "far": 0.57,
+    "nearest_at": [
+     0.18,
+     0.82
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "start": 14.79,
+   "end": 17.29,
+   "length": 2.5,
+   "camera": {
+    "move": "camera pans right 0.08 of frame",
+    "zoom": 0.011,
+    "dx": -0.075,
+    "dy": -0.001,
+    "roll": 0.3,
+    "shake": 0.0004,
+    "peak_speed": 0.03,
+    "parallax": 0.0003,
+    "trust": 0.99
+   },
+   "focus_path": [
+    [
+     0.7,
+     0.51
+    ],
+    [
+     0.68,
+     0.5
+    ],
+    [
+     0.67,
+     0.49
+    ]
+   ],
+   "in_focus_share": [
+    0.28,
+    0.27,
+    0.33
+   ],
+   "light": {
+    "brightness": 39,
+    "black": 7,
+    "white": 82,
+    "warm": -1.5,
+    "brightest_at": [
+     0.55,
+     0.9
+    ],
+    "left_minus_right": -14,
+    "top_minus_bottom": -30,
+    "edge_falloff": -27,
+    "dark_share": 0.12,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#493d40",
+     0.23
+    ],
+    [
+     "#242229",
+     0.23
+    ],
+    [
+     "#b2bed7",
+     0.18
+    ],
+    [
+     "#3f596c",
+     0.17
+    ],
+    [
+     "#865d52",
+     0.15
+    ],
+    [
+     "#bd8351",
+     0.05
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 2.7,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.31,
+    "mid": 0.47,
+    "far": 0.22,
+    "nearest_at": [
+     0.36,
+     0.69
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "start": 17.29,
+   "end": 20.0,
+   "length": 2.71,
+   "camera": {
+    "move": "push in +36%, roll -5 deg",
+    "zoom": 0.363,
+    "dx": -0.028,
+    "dy": -0.027,
+    "roll": -5.2,
+    "shake": 0.001,
+    "peak_speed": 0.05,
+    "parallax": 0.0056,
+    "trust": 0.74
+   },
+   "focus_path": [
+    [
+     0.66,
+     0.56
+    ],
+    [
+     0.66,
+     0.48
+    ],
+    [
+     0.67,
+     0.46
+    ]
+   ],
+   "in_focus_share": [
+    0.13,
+    0.2,
+    0.22
+   ],
+   "light": {
+    "brightness": 38,
+    "black": 13,
+    "white": 70,
+    "warm": -3.6,
+    "brightest_at": [
+     0.6,
+     0.59
+    ],
+    "left_minus_right": -19,
+    "top_minus_bottom": 5,
+    "edge_falloff": 7,
+    "dark_share": 0.04,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#7d8aa3",
+     0.28
+    ],
+    [
+     "#28272e",
+     0.22
+    ],
+    [
+     "#695c5a",
+     0.19
+    ],
+    [
+     "#2e3b47",
+     0.14
+    ],
+    [
+     "#55382a",
+     0.12
+    ],
+    [
+     "#bca6a5",
+     0.06
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.05,
+   "motion": 2.86,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.41,
+    "mid": 0.32,
+    "far": 0.27,
+    "nearest_at": [
+     0.2,
+     0.49
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "start": 20.0,
+   "end": 20.67,
+   "length": 0.67,
+   "camera": {
+    "move": "locked off",
+    "zoom": 0.0,
+    "dx": 0.0,
+    "dy": -0.0,
+    "roll": -0.0,
+    "shake": 0.0001,
+    "peak_speed": 0.0,
+    "parallax": 0.018,
+    "trust": 0.73
+   },
+   "focus_path": [
+    [
+     0.63,
+     0.5
+    ],
+    [
+     0.66,
+     0.43
+    ],
+    [
+     0.46,
+     0.41
+    ]
+   ],
+   "in_focus_share": [
+    0.28,
+    0.23,
+    0.08
+   ],
+   "light": {
+    "brightness": 45,
+    "black": 24,
+    "white": 76,
+    "warm": 1.4,
+    "brightest_at": [
+     0.57,
+     0.4
+    ],
+    "left_minus_right": -10,
+    "top_minus_bottom": 8,
+    "edge_falloff": 0,
+    "dark_share": 0.01,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#3d596c",
+     0.48
+    ],
+    [
+     "#2f404d",
+     0.14
+    ],
+    [
+     "#dca888",
+     0.13
+    ],
+    [
+     "#88674e",
+     0.11
+    ],
+    [
+     "#d59855",
+     0.1
+    ],
+    [
+     "#a0b0ca",
+     0.04
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.47,
+   "motion": 3.72,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.15,
+    "mid": 0.21,
+    "far": 0.64,
+    "nearest_at": [
+     0.86,
+     0.59
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "start": 20.67,
+   "end": 21.79,
+   "length": 1.12,
+   "camera": {
+    "move": "handheld shake",
+    "zoom": 0.003,
+    "dx": -0.003,
+    "dy": 0.015,
+    "roll": -0.1,
+    "shake": 0.0046,
+    "peak_speed": 0.18,
+    "parallax": 0.0003,
+    "trust": 0.67
+   },
+   "focus_path": [
+    [
+     0.64,
+     0.47
+    ],
+    [
+     0.27,
+     0.5
+    ],
+    [
+     0.4,
+     0.47
+    ]
+   ],
+   "in_focus_share": [
+    0.23,
+    0.25,
+    0.42
+   ],
+   "light": {
+    "brightness": 38,
+    "black": 29,
+    "white": 69,
+    "warm": -13.6,
+    "brightest_at": [
+     0.33,
+     0.63
+    ],
+    "left_minus_right": 3,
+    "top_minus_bottom": 0,
+    "edge_falloff": 0,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#385769",
+     0.43
+    ],
+    [
+     "#3e5e72",
+     0.36
+    ],
+    [
+     "#324958",
+     0.13
+    ],
+    [
+     "#557085",
+     0.03
+    ],
+    [
+     "#b6c0d6",
+     0.03
+    ],
+    [
+     "#899bb8",
+     0.03
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.27,
+   "motion": 3.62,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.13,
+    "mid": 0.68,
+    "far": 0.19,
+    "nearest_at": [
+     0.37,
+     0.86
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "start": 21.79,
+   "end": 23.62,
+   "length": 1.83,
+   "camera": {
+    "move": "pull out -34%, roll +3 deg, handheld shake",
+    "zoom": -0.337,
+    "dx": 0.007,
+    "dy": -0.0,
+    "roll": 3.4,
+    "shake": 0.0093,
+    "peak_speed": 0.34,
+    "parallax": 0.0023,
+    "trust": 0.69
+   },
+   "focus_path": [
+    [
+     0.57,
+     0.6
+    ],
+    [
+     0.5,
+     0.55
+    ],
+    [
+     0.46,
+     0.54
+    ]
+   ],
+   "in_focus_share": [
+    0.13,
+    0.68,
+    0.63
+   ],
+   "light": {
+    "brightness": 62,
+    "black": 26,
+    "white": 85,
+    "warm": -13.1,
+    "brightest_at": [
+     0.52,
+     0.11
+    ],
+    "left_minus_right": -16,
+    "top_minus_bottom": 6,
+    "edge_falloff": -22,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#c5cadd",
+     0.33
+    ],
+    [
+     "#486175",
+     0.18
+    ],
+    [
+     "#8e9bb9",
+     0.14
+    ],
+    [
+     "#aab5d0",
+     0.14
+    ],
+    [
+     "#304155",
+     0.12
+    ],
+    [
+     "#7182a0",
+     0.09
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 7.22,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.39,
+    "mid": 0.48,
+    "far": 0.14,
+    "nearest_at": [
+     0.32,
+     0.34
+    ]
+   }
+  },
+  {
+   "n": 10,
+   "start": 23.62,
+   "end": 24.79,
+   "length": 1.17,
+   "camera": {
+    "move": "roll -2 deg, handheld shake",
+    "zoom": 0.002,
+    "dx": -0.013,
+    "dy": 0.005,
+    "roll": -2.1,
+    "shake": 0.0123,
+    "peak_speed": 0.5,
+    "parallax": 0.0251,
+    "trust": 0.55
+   },
+   "focus_path": [
+    [
+     0.54,
+     0.6
+    ],
+    [
+     0.48,
+     0.53
+    ],
+    [
+     0.52,
+     0.55
+    ]
+   ],
+   "in_focus_share": [
+    0.52,
+    0.47,
+    0.4
+   ],
+   "light": {
+    "brightness": 31,
+    "black": 10,
+    "white": 72,
+    "warm": -9.4,
+    "brightest_at": [
+     0.54,
+     0.91
+    ],
+    "left_minus_right": -1,
+    "top_minus_bottom": -7,
+    "edge_falloff": -19,
+    "dark_share": 0.11,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#29394e",
+     0.41
+    ],
+    [
+     "#252023",
+     0.18
+    ],
+    [
+     "#565d6d",
+     0.13
+    ],
+    [
+     "#7b88a5",
+     0.12
+    ],
+    [
+     "#4a3530",
+     0.1
+    ],
+    [
+     "#a3afc8",
+     0.07
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.37,
+   "motion": 4.74,
+   "rack_focus": true,
+   "depth": {
+    "near": 0.2,
+    "mid": 0.57,
+    "far": 0.23,
+    "nearest_at": [
+     0.54,
+     0.63
+    ]
+   }
+  },
+  {
+   "n": 11,
+   "start": 24.79,
+   "end": 25.5,
+   "length": 0.71,
+   "camera": {
+    "move": "handheld shake",
+    "zoom": 0.011,
+    "dx": -0.002,
+    "dy": -0.007,
+    "roll": -0.5,
+    "shake": 0.0044,
+    "peak_speed": 0.13,
+    "parallax": 0.0,
+    "trust": 0.14
+   },
+   "focus_path": [
+    [
+     0.52,
+     0.42
+    ],
+    [
+     0.5,
+     0.32
+    ],
+    [
+     0.51,
+     0.43
+    ]
+   ],
+   "in_focus_share": [
+    0.47,
+    0.4,
+    0.47
+   ],
+   "light": {
+    "brightness": 46,
+    "black": 20,
+    "white": 84,
+    "warm": -9.5,
+    "brightest_at": [
+     0.42,
+     0.84
+    ],
+    "left_minus_right": -2,
+    "top_minus_bottom": -26,
+    "edge_falloff": -11,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#455e72",
+     0.26
+    ],
+    [
+     "#2b3c4f",
+     0.25
+    ],
+    [
+     "#858790",
+     0.19
+    ],
+    [
+     "#98a1b0",
+     0.15
+    ],
+    [
+     "#c5cad7",
+     0.1
+    ],
+    [
+     "#442c2a",
+     0.04
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 26.28,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.09,
+    "mid": 0.27,
+    "far": 0.64,
+    "nearest_at": [
+     0.54,
+     0.7
+    ]
+   }
+  },
+  {
+   "n": 12,
+   "start": 25.5,
+   "end": 27.62,
+   "length": 2.12,
+   "camera": {
+    "move": "camera tilts up 0.46 of frame, handheld shake",
+    "zoom": 0.005,
+    "dx": -0.0,
+    "dy": 0.459,
+    "roll": 0.0,
+    "shake": 0.0234,
+    "peak_speed": 1.58,
+    "parallax": 0.0019,
+    "trust": 0.84
+   },
+   "focus_path": [
+    [
+     0.52,
+     0.39
+    ],
+    [
+     0.51,
+     0.48
+    ],
+    [
+     0.5,
+     0.53
+    ]
+   ],
+   "in_focus_share": [
+    0.67,
+    0.55,
+    0.62
+   ],
+   "light": {
+    "brightness": 63,
+    "black": 29,
+    "white": 88,
+    "warm": -12.8,
+    "brightest_at": [
+     0.65,
+     0.92
+    ],
+    "left_minus_right": 0,
+    "top_minus_bottom": -11,
+    "edge_falloff": -11,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#929eba",
+     0.27
+    ],
+    [
+     "#aab2c8",
+     0.2
+    ],
+    [
+     "#c8d1e1",
+     0.19
+    ],
+    [
+     "#7886a1",
+     0.15
+    ],
+    [
+     "#5a667d",
+     0.11
+    ],
+    [
+     "#404657",
+     0.08
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 7.85,
+   "rack_focus": true,
+   "depth": {
+    "near": 0.04,
+    "mid": 0.12,
+    "far": 0.84,
+    "nearest_at": [
+     0.49,
+     0.74
+    ]
+   }
+  },
+  {
+   "n": 13,
+   "start": 27.62,
+   "end": 28.29,
+   "length": 0.67,
+   "camera": {
+    "move": "camera tilts up 0.37 of frame, handheld shake",
+    "zoom": -0.007,
+    "dx": 0.003,
+    "dy": 0.367,
+    "roll": -0.0,
+    "shake": 0.0381,
+    "peak_speed": 0.97,
+    "parallax": 0.0606,
+    "trust": 0.25
+   },
+   "focus_path": [
+    [
+     0.52,
+     0.56
+    ],
+    [
+     0.51,
+     0.56
+    ],
+    [
+     0.67,
+     0.63
+    ]
+   ],
+   "in_focus_share": [
+    0.18,
+    0.15,
+    0.27
+   ],
+   "light": {
+    "brightness": 56,
+    "black": 17,
+    "white": 80,
+    "warm": -6.8,
+    "brightest_at": [
+     0.26,
+     0.53
+    ],
+    "left_minus_right": 1,
+    "top_minus_bottom": 21,
+    "edge_falloff": 2,
+    "dark_share": 0.01,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#929fbd",
+     0.31
+    ],
+    [
+     "#75839f",
+     0.2
+    ],
+    [
+     "#b4bbd1",
+     0.17
+    ],
+    [
+     "#5d4745",
+     0.14
+    ],
+    [
+     "#b27657",
+     0.1
+    ],
+    [
+     "#332a2c",
+     0.08
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 19.28,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.27,
+    "mid": 0.01,
+    "far": 0.71,
+    "nearest_at": [
+     0.46,
+     0.73
+    ]
+   }
+  },
+  {
+   "n": 14,
+   "start": 28.29,
+   "end": 29.79,
+   "length": 1.5,
+   "camera": {
+    "move": "camera tilts down 0.05 of frame, handheld shake",
+    "zoom": 0.005,
+    "dx": -0.015,
+    "dy": -0.051,
+    "roll": -0.2,
+    "shake": 0.0046,
+    "peak_speed": 0.22,
+    "parallax": 0.0,
+    "trust": 0.08
+   },
+   "focus_path": [
+    [
+     0.58,
+     0.46
+    ],
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.46,
+     0.49
+    ]
+   ],
+   "in_focus_share": [
+    0.32,
+    0.37,
+    0.22
+   ],
+   "light": {
+    "brightness": 72,
+    "black": 24,
+    "white": 92,
+    "warm": -4.0,
+    "brightest_at": [
+     0.52,
+     0.09
+    ],
+    "left_minus_right": -1,
+    "top_minus_bottom": -1,
+    "edge_falloff": -12,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#e1e0e8",
+     0.35
+    ],
+    [
+     "#b8bed3",
+     0.32
+    ],
+    [
+     "#b2a3b1",
+     0.11
+    ],
+    [
+     "#4c3430",
+     0.09
+    ],
+    [
+     "#7f5544",
+     0.07
+    ],
+    [
+     "#7e7d94",
+     0.06
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 15.09,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.43,
+    "mid": 0.18,
+    "far": 0.4,
+    "nearest_at": [
+     0.64,
+     0.58
+    ]
+   }
+  },
+  {
+   "n": 15,
+   "start": 29.79,
+   "end": 31.25,
+   "length": 1.46,
+   "camera": {
+    "move": "camera tilts up 0.57 of frame, roll -2 deg, handheld shake",
+    "zoom": 0.004,
+    "dx": 0.001,
+    "dy": 0.571,
+    "roll": -2.4,
+    "shake": 0.0221,
+    "peak_speed": 1.49,
+    "parallax": 0.0023,
+    "trust": 0.83
+   },
+   "focus_path": [
+    [
+     0.53,
+     0.52
+    ],
+    [
+     0.49,
+     0.77
+    ],
+    [
+     0.47,
+     0.77
+    ]
+   ],
+   "in_focus_share": [
+    0.65,
+    0.32,
+    0.33
+   ],
+   "light": {
+    "brightness": 66,
+    "black": 35,
+    "white": 80,
+    "warm": -13.7,
+    "brightest_at": [
+     0.57,
+     0.2
+    ],
+    "left_minus_right": -3,
+    "top_minus_bottom": 19,
+    "edge_falloff": 9,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#b6bbd2",
+     0.31
+    ],
+    [
+     "#9ca5c2",
+     0.28
+    ],
+    [
+     "#8090b1",
+     0.14
+    ],
+    [
+     "#596f90",
+     0.11
+    ],
+    [
+     "#d4bbbc",
+     0.1
+    ],
+    [
+     "#3b4f6f",
+     0.05
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 2.3,
+   "rack_focus": true,
+   "depth": {
+    "near": 0.08,
+    "mid": 0.19,
+    "far": 0.73,
+    "nearest_at": [
+     0.18,
+     0.84
+    ]
+   }
+  },
+  {
+   "n": 16,
+   "start": 31.25,
+   "end": 33.04,
+   "length": 1.79,
+   "camera": {
+    "move": "pull out -44%, camera tilts up 0.28 of frame, roll +2 deg",
+    "zoom": -0.443,
+    "dx": 0.003,
+    "dy": 0.276,
+    "roll": 1.9,
+    "shake": 0.0015,
+    "peak_speed": 0.19,
+    "parallax": 0.0057,
+    "trust": 0.81
+   },
+   "focus_path": [
+    [
+     0.65,
+     0.52
+    ],
+    [
+     0.69,
+     0.42
+    ],
+    [
+     0.64,
+     0.52
+    ]
+   ],
+   "in_focus_share": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "light": {
+    "brightness": 45,
+    "black": 17,
+    "white": 80,
+    "warm": -17.5,
+    "brightest_at": [
+     0.56,
+     0.96
+    ],
+    "left_minus_right": 1,
+    "top_minus_bottom": -16,
+    "edge_falloff": -14,
+    "dark_share": 0.01,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#344664",
+     0.31
+    ],
+    [
+     "#7c8cac",
+     0.21
+    ],
+    [
+     "#596988",
+     0.2
+    ],
+    [
+     "#96a5c4",
+     0.11
+    ],
+    [
+     "#263041",
+     0.11
+    ],
+    [
+     "#bec5db",
+     0.06
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 12.61,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.07,
+    "mid": 0.25,
+    "far": 0.67,
+    "nearest_at": [
+     0.62,
+     0.95
+    ]
+   }
+  },
+  {
+   "n": 17,
+   "start": 33.04,
+   "end": 34.83,
+   "length": 1.79,
+   "camera": {
+    "move": "camera tilts down 0.07 of frame",
+    "zoom": 0.005,
+    "dx": 0.02,
+    "dy": -0.067,
+    "roll": -0.5,
+    "shake": 0.0017,
+    "peak_speed": 0.06,
+    "parallax": 0.0097,
+    "trust": 0.6
+   },
+   "focus_path": [
+    [
+     0.44,
+     0.49
+    ],
+    [
+     0.44,
+     0.48
+    ],
+    [
+     0.44,
+     0.47
+    ]
+   ],
+   "in_focus_share": [
+    0.32,
+    0.32,
+    0.38
+   ],
+   "light": {
+    "brightness": 50,
+    "black": 14,
+    "white": 72,
+    "warm": -4.2,
+    "brightest_at": [
+     0.53,
+     0.35
+    ],
+    "left_minus_right": -13,
+    "top_minus_bottom": 18,
+    "edge_falloff": -3,
+    "dark_share": 0.02,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#7789ad",
+     0.46
+    ],
+    [
+     "#999fbc",
+     0.14
+    ],
+    [
+     "#5b3f36",
+     0.13
+    ],
+    [
+     "#946049",
+     0.13
+    ],
+    [
+     "#31231f",
+     0.09
+    ],
+    [
+     "#d99e5b",
+     0.06
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 6.14,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.32,
+    "mid": 0.09,
+    "far": 0.59,
+    "nearest_at": [
+     0.39,
+     0.67
+    ]
+   }
+  },
+  {
+   "n": 18,
+   "start": 34.83,
+   "end": 36.54,
+   "length": 1.71,
+   "camera": {
+    "move": "push in +331%",
+    "zoom": 3.309,
+    "dx": 0.018,
+    "dy": -0.027,
+    "roll": -0.4,
+    "shake": 0.0007,
+    "peak_speed": 0.05,
+    "parallax": 0.011,
+    "trust": 0.75
+   },
+   "focus_path": [
+    [
+     0.43,
+     0.44
+    ],
+    [
+     0.51,
+     0.57
+    ],
+    [
+     0.43,
+     0.51
+    ]
+   ],
+   "in_focus_share": [
+    0.17,
+    0.42,
+    0.13
+   ],
+   "light": {
+    "brightness": 50,
+    "black": 22,
+    "white": 81,
+    "warm": -18.1,
+    "brightest_at": [
+     0.57,
+     0.52
+    ],
+    "left_minus_right": 0,
+    "top_minus_bottom": -36,
+    "edge_falloff": 17,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#293a56",
+     0.33
+    ],
+    [
+     "#9aa9c9",
+     0.23
+    ],
+    [
+     "#7e8fb1",
+     0.13
+    ],
+    [
+     "#b7c1db",
+     0.12
+    ],
+    [
+     "#637697",
+     0.1
+    ],
+    [
+     "#435371",
+     0.09
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 12.81,
+   "rack_focus": true,
+   "depth": {
+    "near": 0.27,
+    "mid": 0.06,
+    "far": 0.67,
+    "nearest_at": [
+     0.48,
+     0.13
+    ]
+   }
+  },
+  {
+   "n": 19,
+   "start": 36.54,
+   "end": 38.33,
+   "length": 1.79,
+   "camera": {
+    "move": "camera tilts down 0.07 of frame, handheld shake",
+    "zoom": 0.001,
+    "dx": -0.025,
+    "dy": -0.072,
+    "roll": 0.0,
+    "shake": 0.0079,
+    "peak_speed": 0.29,
+    "parallax": 0.0,
+    "trust": 0.2
+   },
+   "focus_path": [
+    [
+     0.29,
+     0.66
+    ],
+    [
+     0.46,
+     0.41
+    ],
+    [
+     0.48,
+     0.47
+    ]
+   ],
+   "in_focus_share": [
+    0.2,
+    0.15,
+    0.47
+   ],
+   "light": {
+    "brightness": 65,
+    "black": 24,
+    "white": 82,
+    "warm": -14.3,
+    "brightest_at": [
+     0.44,
+     0.67
+    ],
+    "left_minus_right": -3,
+    "top_minus_bottom": -3,
+    "edge_falloff": -4,
+    "dark_share": 0.01,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#96a2c2",
+     0.39
+    ],
+    [
+     "#8494b8",
+     0.27
+    ],
+    [
+     "#b2aac0",
+     0.23
+    ],
+    [
+     "#c0cae4",
+     0.04
+    ],
+    [
+     "#412b29",
+     0.04
+    ],
+    [
+     "#944d3e",
+     0.02
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 11.95,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.06,
+    "mid": 0.03,
+    "far": 0.91,
+    "nearest_at": [
+     0.43,
+     0.41
+    ]
+   }
+  },
+  {
+   "n": 20,
+   "start": 38.33,
+   "end": 41.83,
+   "length": 3.5,
+   "camera": {
+    "move": "camera pans right 0.18 of frame, camera tilts down 0.31 of frame, handheld shake",
+    "zoom": 0.012,
+    "dx": -0.176,
+    "dy": -0.311,
+    "roll": 0.1,
+    "shake": 0.021,
+    "peak_speed": 1.17,
+    "parallax": 0.0,
+    "trust": 0.29
+   },
+   "focus_path": [
+    [
+     0.64,
+     0.47
+    ],
+    [
+     0.46,
+     0.42
+    ],
+    [
+     0.5,
+     0.58
+    ]
+   ],
+   "in_focus_share": [
+    0.57,
+    0.18,
+    0.38
+   ],
+   "light": {
+    "brightness": 41,
+    "black": 12,
+    "white": 69,
+    "warm": -9.8,
+    "brightest_at": [
+     0.7,
+     0.36
+    ],
+    "left_minus_right": -5,
+    "top_minus_bottom": 2,
+    "edge_falloff": -15,
+    "dark_share": 0.18,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#221f20",
+     0.23
+    ],
+    [
+     "#332c2c",
+     0.21
+    ],
+    [
+     "#6e85a9",
+     0.18
+    ],
+    [
+     "#8192b4",
+     0.14
+    ],
+    [
+     "#949fbd",
+     0.13
+    ],
+    [
+     "#a5a5bf",
+     0.1
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 13.15,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.39,
+    "mid": 0.11,
+    "far": 0.5,
+    "nearest_at": [
+     0.49,
+     0.51
+    ]
+   }
+  },
+  {
+   "n": 21,
+   "start": 41.83,
+   "end": 42.29,
+   "length": 0.46,
+   "camera": {
+    "move": "camera tilts up 0.08 of frame",
+    "zoom": -0.023,
+    "dx": -0.009,
+    "dy": 0.077,
+    "roll": -0.3,
+    "shake": 0.0,
+    "peak_speed": 0.86,
+    "parallax": 0.0,
+    "trust": 0.06
+   },
+   "focus_path": [
+    [
+     0.49,
+     0.6
+    ],
+    [
+     0.45,
+     0.56
+    ],
+    [
+     0.64,
+     0.27
+    ]
+   ],
+   "in_focus_share": [
+    0.27,
+    0.22,
+    0.12
+   ],
+   "light": {
+    "brightness": 24,
+    "black": 12,
+    "white": 25,
+    "warm": -17.3,
+    "brightest_at": [
+     0.51,
+     0.38
+    ],
+    "left_minus_right": 0,
+    "top_minus_bottom": 1,
+    "edge_falloff": -1,
+    "dark_share": 0.03,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#273c56",
+     0.47
+    ],
+    [
+     "#263b56",
+     0.43
+    ],
+    [
+     "#213651",
+     0.05
+    ],
+    [
+     "#19181d",
+     0.03
+    ],
+    [
+     "#29252b",
+     0.01
+    ],
+    [
+     "#3a3538",
+     0.0
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 1.2,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.04,
+    "mid": 0.01,
+    "far": 0.95,
+    "nearest_at": [
+     0.45,
+     0.81
+    ]
+   }
+  },
+  {
+   "n": 22,
+   "start": 42.29,
+   "end": 43.29,
+   "length": 1.0,
+   "camera": {
+    "move": "handheld shake",
+    "zoom": 0.027,
+    "dx": -0.005,
+    "dy": 0.005,
+    "roll": -0.3,
+    "shake": 0.0089,
+    "peak_speed": 0.22,
+    "parallax": 0.0,
+    "trust": 0.2
+   },
+   "focus_path": [
+    [
+     0.52,
+     0.39
+    ],
+    [
+     0.52,
+     0.43
+    ],
+    [
+     0.46,
+     0.65
+    ]
+   ],
+   "in_focus_share": [
+    0.07,
+    0.38,
+    0.35
+   ],
+   "light": {
+    "brightness": 31,
+    "black": 21,
+    "white": 57,
+    "warm": -19.2,
+    "brightest_at": [
+     0.56,
+     0.49
+    ],
+    "left_minus_right": -5,
+    "top_minus_bottom": 11,
+    "edge_falloff": -1,
+    "dark_share": 0.01,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#263b56",
+     0.67
+    ],
+    [
+     "#6680a7",
+     0.13
+    ],
+    [
+     "#37557b",
+     0.1
+    ],
+    [
+     "#7a8cb2",
+     0.04
+    ],
+    [
+     "#344868",
+     0.03
+    ],
+    [
+     "#29252b",
+     0.02
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 3.16,
+   "rack_focus": true,
+   "depth": {
+    "near": 0.02,
+    "mid": 0.24,
+    "far": 0.74,
+    "nearest_at": [
+     0.46,
+     0.82
+    ]
+   }
+  },
+  {
+   "n": 23,
+   "start": 43.29,
+   "end": 45.04,
+   "length": 1.75,
+   "camera": {
+    "move": "pull out -41%, camera tilts up 0.14 of frame, handheld shake",
+    "zoom": -0.415,
+    "dx": -0.002,
+    "dy": 0.136,
+    "roll": -0.4,
+    "shake": 0.017,
+    "peak_speed": 0.56,
+    "parallax": 0.0054,
+    "trust": 0.75
+   },
+   "focus_path": [
+    [
+     0.52,
+     0.59
+    ],
+    [
+     0.48,
+     0.47
+    ],
+    [
+     0.47,
+     0.41
+    ]
+   ],
+   "in_focus_share": [
+    0.3,
+    0.4,
+    0.28
+   ],
+   "light": {
+    "brightness": 53,
+    "black": 27,
+    "white": 81,
+    "warm": -19.4,
+    "brightest_at": [
+     0.5,
+     0.7
+    ],
+    "left_minus_right": -2,
+    "top_minus_bottom": -30,
+    "edge_falloff": -10,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#b5c0db",
+     0.26
+    ],
+    [
+     "#2d4568",
+     0.25
+    ],
+    [
+     "#7988ad",
+     0.2
+    ],
+    [
+     "#395277",
+     0.12
+    ],
+    [
+     "#9da6c3",
+     0.1
+    ],
+    [
+     "#5d6f93",
+     0.08
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 5.06,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.09,
+    "mid": 0.27,
+    "far": 0.64,
+    "nearest_at": [
+     0.5,
+     0.95
+    ]
+   }
+  },
+  {
+   "n": 24,
+   "start": 45.04,
+   "end": 45.29,
+   "length": 0.25,
+   "camera": {
+    "move": "locked off",
+    "zoom": 0.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "roll": 0.0,
+    "shake": 0.0,
+    "peak_speed": 0.0,
+    "parallax": 0.0,
+    "trust": 0.0
+   },
+   "focus_path": [
+    [
+     0.46,
+     0.18
+    ],
+    [
+     0.52,
+     0.32
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "in_focus_share": [
+    0.22,
+    0.05,
+    0.05
+   ],
+   "light": {
+    "brightness": 82,
+    "black": 81,
+    "white": 82,
+    "warm": -12.0,
+    "brightest_at": [
+     0.48,
+     0.19
+    ],
+    "left_minus_right": 0,
+    "top_minus_bottom": 0,
+    "edge_falloff": 0,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#c1cce4",
+     0.5
+    ],
+    [
+     "#c4cde5",
+     0.32
+    ],
+    [
+     "#c0cae0",
+     0.16
+    ],
+    [
+     "#bcc7de",
+     0.02
+    ],
+    [
+     "#b8c2dc",
+     0.0
+    ],
+    [
+     "#aab5d0",
+     0.0
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.4,
+   "motion": 0.39,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.14,
+    "mid": 0.34,
+    "far": 0.52,
+    "nearest_at": [
+     0.67,
+     0.11
+    ]
+   }
+  },
+  {
+   "n": 25,
+   "start": 45.29,
+   "end": 47.29,
+   "length": 2.0,
+   "camera": {
+    "move": "camera tilts down 0.04 of frame",
+    "zoom": -0.001,
+    "dx": -0.0,
+    "dy": -0.044,
+    "roll": -0.0,
+    "shake": 0.0003,
+    "peak_speed": 0.02,
+    "parallax": 0.0001,
+    "trust": 0.99
+   },
+   "focus_path": [
+    [
+     0.44,
+     0.54
+    ],
+    [
+     0.45,
+     0.54
+    ],
+    [
+     0.44,
+     0.53
+    ]
+   ],
+   "in_focus_share": [
+    0.57,
+    0.58,
+    0.55
+   ],
+   "light": {
+    "brightness": 68,
+    "black": 36,
+    "white": 82,
+    "warm": -15.0,
+    "brightest_at": [
+     0.49,
+     0.65
+    ],
+    "left_minus_right": -2,
+    "top_minus_bottom": -5,
+    "edge_falloff": 5,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#c0c4db",
+     0.3
+    ],
+    [
+     "#afb7d3",
+     0.21
+    ],
+    [
+     "#98a5c4",
+     0.19
+    ],
+    [
+     "#8492b1",
+     0.13
+    ],
+    [
+     "#697692",
+     0.09
+    ],
+    [
+     "#455777",
+     0.08
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 1.57,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.28,
+    "mid": 0.5,
+    "far": 0.22,
+    "nearest_at": [
+     0.46,
+     0.79
+    ]
+   }
+  },
+  {
+   "n": 26,
+   "start": 47.29,
+   "end": 50.08,
+   "length": 2.79,
+   "camera": {
+    "move": "pull out -5%, camera pans right 0.19 of frame, handheld shake",
+    "zoom": -0.049,
+    "dx": -0.192,
+    "dy": 0.022,
+    "roll": 1.3,
+    "shake": 0.0028,
+    "peak_speed": 0.17,
+    "parallax": 0.0058,
+    "trust": 0.77
+   },
+   "focus_path": [
+    [
+     0.38,
+     0.28
+    ],
+    [
+     0.58,
+     0.63
+    ],
+    [
+     0.62,
+     0.63
+    ]
+   ],
+   "in_focus_share": [
+    0.15,
+    0.15,
+    0.22
+   ],
+   "light": {
+    "brightness": 44,
+    "black": 14,
+    "white": 83,
+    "warm": -5.3,
+    "brightest_at": [
+     0.57,
+     0.75
+    ],
+    "left_minus_right": -7,
+    "top_minus_bottom": -8,
+    "edge_falloff": 6,
+    "dark_share": 0.03,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#4a5c7c",
+     0.31
+    ],
+    [
+     "#4c4241",
+     0.22
+    ],
+    [
+     "#6e7fa0",
+     0.19
+    ],
+    [
+     "#dcbea4",
+     0.13
+    ],
+    [
+     "#926f5a",
+     0.09
+    ],
+    [
+     "#2e2628",
+     0.06
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 7.05,
+   "rack_focus": true,
+   "depth": {
+    "near": 0.14,
+    "mid": 0.32,
+    "far": 0.54,
+    "nearest_at": [
+     0.12,
+     0.73
+    ]
+   }
+  },
+  {
+   "n": 27,
+   "start": 50.08,
+   "end": 52.5,
+   "length": 2.42,
+   "camera": {
+    "move": "pull out -11%, handheld shake",
+    "zoom": -0.115,
+    "dx": -0.035,
+    "dy": 0.003,
+    "roll": 1.3,
+    "shake": 0.0035,
+    "peak_speed": 0.09,
+    "parallax": 0.0036,
+    "trust": 0.85
+   },
+   "focus_path": [
+    [
+     0.51,
+     0.52
+    ],
+    [
+     0.51,
+     0.52
+    ],
+    [
+     0.5,
+     0.51
+    ]
+   ],
+   "in_focus_share": [
+    0.32,
+    0.35,
+    0.38
+   ],
+   "light": {
+    "brightness": 47,
+    "black": 14,
+    "white": 76,
+    "warm": -0.6,
+    "brightest_at": [
+     0.71,
+     0.66
+    ],
+    "left_minus_right": -19,
+    "top_minus_bottom": 12,
+    "edge_falloff": -6,
+    "dark_share": 0.03,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#8a8eab",
+     0.29
+    ],
+    [
+     "#5d6b8a",
+     0.22
+    ],
+    [
+     "#5f4237",
+     0.21
+    ],
+    [
+     "#9c6b55",
+     0.11
+    ],
+    [
+     "#dca97d",
+     0.09
+    ],
+    [
+     "#322524",
+     0.08
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 2.48,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.31,
+    "mid": 0.17,
+    "far": 0.52,
+    "nearest_at": [
+     0.28,
+     0.64
+    ]
+   }
+  },
+  {
+   "n": 28,
+   "start": 52.5,
+   "end": 55.0,
+   "length": 2.5,
+   "camera": {
+    "move": "locked off",
+    "zoom": 0.001,
+    "dx": 0.0,
+    "dy": 0.033,
+    "roll": 0.0,
+    "shake": 0.0002,
+    "peak_speed": 0.01,
+    "parallax": 0.0001,
+    "trust": 1.0
+   },
+   "focus_path": [
+    [
+     0.57,
+     0.39
+    ],
+    [
+     0.57,
+     0.4
+    ],
+    [
+     0.56,
+     0.4
+    ]
+   ],
+   "in_focus_share": [
+    0.47,
+    0.47,
+    0.43
+   ],
+   "light": {
+    "brightness": 59,
+    "black": 26,
+    "white": 79,
+    "warm": -16.6,
+    "brightest_at": [
+     0.45,
+     0.73
+    ],
+    "left_minus_right": 5,
+    "top_minus_bottom": -18,
+    "edge_falloff": 6,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#aab5d4",
+     0.3
+    ],
+    [
+     "#8e98ba",
+     0.29
+    ],
+    [
+     "#4a5e7e",
+     0.16
+    ],
+    [
+     "#6a7b9c",
+     0.15
+    ],
+    [
+     "#343d52",
+     0.07
+    ],
+    [
+     "#dfaba4",
+     0.04
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.0,
+   "motion": 1.08,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.19,
+    "mid": 0.22,
+    "far": 0.59,
+    "nearest_at": [
+     0.53,
+     0.9
+    ]
+   }
+  },
+  {
+   "n": 29,
+   "start": 55.0,
+   "end": 55.58,
+   "length": 0.58,
+   "camera": {
+    "move": "camera tilts up 0.22 of frame",
+    "zoom": -0.001,
+    "dx": 0.0,
+    "dy": 0.22,
+    "roll": 0.0,
+    "shake": 0.0,
+    "peak_speed": 1.12,
+    "parallax": 0.0001,
+    "trust": 0.96
+   },
+   "focus_path": [
+    [
+     0.51,
+     0.33
+    ],
+    [
+     0.51,
+     0.34
+    ],
+    [
+     0.57,
+     0.49
+    ]
+   ],
+   "in_focus_share": [
+    0.4,
+    0.42,
+    0.23
+   ],
+   "light": {
+    "brightness": 63,
+    "black": 42,
+    "white": 83,
+    "warm": -18.0,
+    "brightest_at": [
+     0.67,
+     0.68
+    ],
+    "left_minus_right": -2,
+    "top_minus_bottom": -18,
+    "edge_falloff": 4,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#97a0c1",
+     0.26
+    ],
+    [
+     "#8290b3",
+     0.23
+    ],
+    [
+     "#66799f",
+     0.16
+    ],
+    [
+     "#a8b4d1",
+     0.14
+    ],
+    [
+     "#c0c7de",
+     0.13
+    ],
+    [
+     "#536488",
+     0.09
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.46,
+   "motion": 0.44,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.23,
+    "mid": 0.12,
+    "far": 0.65,
+    "nearest_at": [
+     0.52,
+     0.88
+    ]
+   }
+  },
+  {
+   "n": 30,
+   "start": 55.58,
+   "end": 57.29,
+   "length": 1.71,
+   "camera": {
+    "move": "handheld shake",
+    "zoom": 0.0,
+    "dx": 0.001,
+    "dy": 0.011,
+    "roll": 0.1,
+    "shake": 0.0035,
+    "peak_speed": 0.16,
+    "parallax": 0.0,
+    "trust": 0.8
+   },
+   "focus_path": [
+    [
+     0.56,
+     0.52
+    ],
+    [
+     0.56,
+     0.56
+    ],
+    [
+     0.55,
+     0.56
+    ]
+   ],
+   "in_focus_share": [
+    0.2,
+    0.27,
+    0.27
+   ],
+   "light": {
+    "brightness": 58,
+    "black": 34,
+    "white": 84,
+    "warm": -17.1,
+    "brightest_at": [
+     0.56,
+     0.84
+    ],
+    "left_minus_right": 2,
+    "top_minus_bottom": -15,
+    "edge_falloff": -8,
+    "dark_share": 0.0,
+    "blown_share": 0.0
+   },
+   "palette": [
+    [
+     "#8591b3",
+     0.25
+    ],
+    [
+     "#6e81a4",
+     0.22
+    ],
+    [
+     "#576a8c",
+     0.19
+    ],
+    [
+     "#a3a2ba",
+     0.14
+    ],
+    [
+     "#c0c9dd",
+     0.14
+    ],
+    [
+     "#464f65",
+     0.06
+    ]
+   ],
+   "text": null,
+   "held_frames": 0.23,
+   "motion": 0.84,
+   "rack_focus": false,
+   "depth": {
+    "near": 0.13,
+    "mid": 0.12,
+    "far": 0.76,
+    "nearest_at": [
+     0.56,
+     0.93
+    ]
+   }
+  }
+ ]
+}

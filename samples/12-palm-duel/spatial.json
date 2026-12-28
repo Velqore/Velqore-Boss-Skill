@@ -1,0 +1,659 @@
+{
+ "title": "Sample 12: palm duel in a real street",
+ "credit": "Third-party clip with the watermark LANSEN. Study of technique only.",
+ "note": "Key shots only; every measured shot is in measured.json. Boxes were read off the frames, z in metres is an estimate. Spoken text is only quoted where it explains the craft.",
+ "frame": {
+  "w": 1276,
+  "h": 720,
+  "fps": 24
+ },
+ "look": {
+  "material": "flat drawn figures with thin black lines inside a photographic street, cracked gold leaf, real asphalt and dust",
+  "palette": [
+   "teal grey street",
+   "gold",
+   "wine red robe",
+   "black"
+  ],
+  "finish": "film grain, soft lens blur, teal shadows, one warm colour",
+  "avoid": "smooth 3D skin, coloured magic, neon"
+ },
+ "shots": [
+  {
+   "id": "palm-hook",
+   "t": [
+    0,
+    1.5
+   ],
+   "job": "hook: a calm man, a god behind him, people running away",
+   "place": "old wooden street, power lines, mountains",
+   "camera": {
+    "shot": "Medium portrait, the hero exactly on the centre line",
+    "height": 1.5,
+    "lens": 50,
+    "angle": "level",
+    "move": "very slow push in, 4 percent",
+    "hand": 0,
+    "focus": "monk"
+   },
+   "layers": [
+    {
+     "id": "monk",
+     "what": "drawn monk with blindfold, tattooed arms, palms together",
+     "z": 1.6,
+     "box": [
+      0.32,
+      0.28,
+      0.7,
+      1
+     ]
+    },
+    {
+     "id": "coins",
+     "what": "ring of nine old coins floating behind his head",
+     "z": 2,
+     "box": [
+      0.33,
+      0.18,
+      0.66,
+      0.56
+     ]
+    },
+    {
+     "id": "crowd",
+     "what": "real people running towards the lens",
+     "z": 9,
+     "box": [
+      0,
+      0.62,
+      1,
+      0.95
+     ],
+     "sharp": false
+    },
+    {
+     "id": "god",
+     "what": "golden statue with a hundred arms, higher than the houses",
+     "z": 40,
+     "box": [
+      0.18,
+      0,
+      0.92,
+      0.5
+     ]
+    }
+   ],
+   "light": {
+    "from": "left behind, high",
+    "key": "cool cloudy daylight, the gold carries all the warmth",
+    "ratio": "6:1",
+    "colour": "#c8d4cf with gold #d79a45"
+   },
+   "action": [
+    [
+     0,
+     "only cloth, coins and crowd move, he stands still"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "low drone",
+    "crowd far away"
+   ],
+   "out": "hard cut on the half second"
+  },
+  {
+   "id": "palm-drop",
+   "t": [
+    4.21,
+    6
+   ],
+   "job": "the first attack: scale",
+   "place": "the same street, camera on the ground",
+   "camera": {
+    "shot": "Worm view up into the sky, then level with the road",
+    "height": 0.15,
+    "lens": 20,
+    "angle": "low angle",
+    "move": "looks up, tilts down with the falling hand, one hard shake at the hit",
+    "hand": 0.3,
+    "focus": "hand"
+   },
+   "layers": [
+    {
+     "id": "grate",
+     "what": "manhole cover jumps out of the road",
+     "z": 0.6,
+     "box": [
+      0.25,
+      0.82,
+      0.7,
+      1
+     ]
+    },
+    {
+     "id": "hand",
+     "what": "golden palm as high as two houses",
+     "z": 14,
+     "box": [
+      0.3,
+      0,
+      0.62,
+      0.8
+     ]
+    },
+    {
+     "id": "houses",
+     "what": "wooden houses and cables",
+     "z": 18,
+     "box": [
+      0,
+      0.1,
+      1,
+      0.8
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "cloudy sky, dust catches the light",
+    "ratio": "5:1",
+    "colour": "#c9d5cf"
+   },
+   "action": [
+    [
+     0,
+     "a small fist in the sky"
+    ],
+    [
+     0.5,
+     "it fills the street"
+    ],
+    [
+     0.75,
+     "hit, cover jumps, dust"
+    ],
+    [
+     1,
+     "everything rests for .8 s"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "falling whistle",
+    "silence of 2 frames",
+    "deep hit",
+    "metal rattle"
+   ],
+   "out": "hard cut to the running shadow"
+  },
+  {
+   "id": "palm-coin",
+   "t": [
+    6,
+    8.71
+   ],
+   "job": "chase in one breath, the seam is hidden in an object",
+   "place": "along the wall, then the middle of the street",
+   "camera": {
+    "shot": "Chase camera, half a metre above the road",
+    "height": 0.5,
+    "lens": 24,
+    "angle": "low angle",
+    "move": "follows a shadow, tilts up the wall, he turns to the lens, a coin flies in and its square hole becomes the cut",
+    "hand": 0.6,
+    "focus": "enemy"
+   },
+   "layers": [
+    {
+     "id": "coin",
+     "what": "bronze coin with a square hole",
+     "z": 0.25,
+     "box": [
+      0.2,
+      0.1,
+      0.8,
+      0.9
+     ]
+    },
+    {
+     "id": "enemy",
+     "what": "black robe, white mask, long hair",
+     "z": 2.2,
+     "box": [
+      0.25,
+      0.1,
+      0.75,
+      0.95
+     ]
+    },
+    {
+     "id": "street",
+     "what": "houses, soft",
+     "z": 30,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "behind left",
+    "key": "cloudy day",
+    "ratio": "7:1",
+    "colour": "#b9c8c4"
+   },
+   "action": [
+    [
+     0,
+     "shadow on the asphalt"
+    ],
+    [
+     1,
+     "body on the roof"
+    ],
+    [
+     1.7,
+     "he jumps at the lens"
+    ],
+    [
+     2.4,
+     "the coin covers the picture"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "steps",
+    "cloth",
+    "coin rings"
+   ],
+   "out": "through the hole of the coin"
+  },
+  {
+   "id": "palm-eye",
+   "t": [
+    12,
+    13.5
+   ],
+   "job": "close look: the god wakes up",
+   "place": "the face of the statue",
+   "camera": {
+    "shot": "Extreme close-up of one eye",
+    "height": 30,
+    "lens": 85,
+    "angle": "level",
+    "move": "locked, nothing moves but the lid",
+    "hand": 0,
+    "focus": "eye"
+   },
+   "layers": [
+    {
+     "id": "eye",
+     "what": "white eyeball, the enemy is reflected in the pupil",
+     "z": 1,
+     "box": [
+      0.36,
+      0.32,
+      0.62,
+      0.66
+     ]
+    },
+    {
+     "id": "gold",
+     "what": "cracked gold leaf with small extra eyes",
+     "z": 1.1,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left, low",
+    "key": "warm bounce from the gold itself",
+    "ratio": "8:1",
+    "colour": "#d99a4a"
+   },
+   "action": [
+    [
+     0,
+     "closed"
+    ],
+    [
+     0.3,
+     "lid opens in 6 frames"
+    ],
+    [
+     0.7,
+     "more eyes open on the forehead"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "stone cracks",
+    "one low voice"
+   ],
+   "out": "cut to a high wide shot"
+  },
+  {
+   "id": "palm-tied",
+   "t": [
+    21.54,
+    23.04
+   ],
+   "job": "the problem: one hand is tied",
+   "place": "middle of the street",
+   "camera": {
+    "shot": "Close-up of two hands from behind",
+    "height": 1.3,
+    "lens": 85,
+    "angle": "level",
+    "move": "locked, the focus walks from the hands to the falling giant hand",
+    "hand": 0.1,
+    "focus": "hands"
+   },
+   "layers": [
+    {
+     "id": "hands",
+     "what": "two drawn palms that cannot meet, black hair around the fingers",
+     "z": 0.7,
+     "box": [
+      0.22,
+      0.02,
+      0.8,
+      0.95
+     ]
+    },
+    {
+     "id": "fist",
+     "what": "giant golden hand comes closer",
+     "z": 30,
+     "box": [
+      0.36,
+      0,
+      0.66,
+      0.45
+     ],
+     "sharp": false
+    },
+    {
+     "id": "street",
+     "what": "houses, soft",
+     "z": 40,
+     "box": [
+      0,
+      0.3,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "cool day, gold glow between the hands",
+    "ratio": "5:1",
+    "colour": "#c6d0cb"
+   },
+   "action": [
+    [
+     0,
+     "hands press against the threads"
+    ],
+    [
+     0.8,
+     "focus goes to the giant hand"
+    ],
+    [
+     1.3,
+     "it stops"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "threads creak"
+   ],
+   "out": "hard cut"
+  },
+  {
+   "id": "palm-circle",
+   "t": [
+    30.04,
+    32.04
+   ],
+   "job": "plan view: the trap is a drawing",
+   "place": "crossing from above",
+   "camera": {
+    "shot": "Straight down",
+    "height": 14,
+    "lens": 35,
+    "angle": "top down",
+    "move": "still, 6 percent drift",
+    "hand": 0,
+    "focus": "shadow"
+   },
+   "layers": [
+    {
+     "id": "shadow",
+     "what": "black star that grows into a perfect disc with twelve small lights",
+     "z": 13.9,
+     "box": [
+      0.3,
+      0.12,
+      0.7,
+      0.86
+     ]
+    },
+    {
+     "id": "road",
+     "what": "grey asphalt with white lines",
+     "z": 14,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "flat day",
+    "ratio": "3:1",
+    "colour": "#8b9890"
+   },
+   "action": [
+    [
+     0,
+     "star"
+    ],
+    [
+     0.6,
+     "points turn into a circle"
+    ],
+    [
+     0.9,
+     "complete stillness"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "paper tearing",
+    "then .2 s of silence"
+   ],
+   "out": "cut to faces"
+  },
+  {
+   "id": "palm-borrowed",
+   "t": [
+    37.25,
+    38.96
+   ],
+   "job": "the answer: he uses the palm of his enemy",
+   "place": "the street, far out of focus",
+   "camera": {
+    "shot": "Side view, two forearms, mirror picture",
+    "height": 1.4,
+    "lens": 85,
+    "angle": "level",
+    "move": "locked",
+    "hand": 0,
+    "focus": "left"
+   },
+   "layers": [
+    {
+     "id": "left",
+     "what": "tattooed brown arm with beads",
+     "z": 0.8,
+     "box": [
+      0,
+      0.1,
+      0.5,
+      0.98
+     ]
+    },
+    {
+     "id": "right",
+     "what": "pale arm in a black sleeve",
+     "z": 0.8,
+     "box": [
+      0.5,
+      0.1,
+      1,
+      0.98
+     ]
+    },
+    {
+     "id": "street",
+     "what": "only shapes and cables",
+     "z": 30,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "above",
+    "key": "cool day, then a warm light falls from above",
+    "ratio": "4:1",
+    "colour": "#cfdad6 to #ffb768"
+   },
+   "action": [
+    [
+     0,
+     "a gap of two fingers"
+    ],
+    [
+     0.5,
+     "the palms meet"
+    ],
+    [
+     1.3,
+     "warm light from above"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "two seconds of almost silence"
+   ],
+   "out": "cut to the beam"
+  },
+  {
+   "id": "palm-impact",
+   "t": [
+    38.96,
+    41.71
+   ],
+   "job": "the hit",
+   "place": "the whole town",
+   "camera": {
+    "shot": "From the hero up to the sky, then a very wide picture",
+    "height": 60,
+    "lens": 24,
+    "angle": "level",
+    "move": "tilt up by 72 percent of the frame, cut to a locked wide",
+    "hand": 0,
+    "focus": "mountain"
+   },
+   "layers": [
+    {
+     "id": "roofs",
+     "what": "black roof tiles",
+     "z": 20,
+     "box": [
+      0,
+      0.52,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "mountain",
+     "what": "hundred golden arms closed like praying hands, as high as a mountain",
+     "z": 400,
+     "box": [
+      0.36,
+      0.1,
+      0.64,
+      0.52
+     ]
+    },
+    {
+     "id": "sky",
+     "what": "clouds with a round hole",
+     "z": 2000,
+     "box": [
+      0,
+      0,
+      1,
+      0.5
+     ]
+    }
+   ],
+   "light": {
+    "from": "straight above",
+    "key": "one vertical beam, everything else gets dark",
+    "ratio": "14:1",
+    "colour": "#ffca84"
+   },
+   "action": [
+    [
+     0,
+     "beam"
+    ],
+    [
+     1.5,
+     "hands close"
+    ],
+    [
+     1.6,
+     "one frame black with a white shape"
+    ],
+    [
+     1.64,
+     "one frame white with a black shape"
+    ],
+    [
+     1.68,
+     "colour is back, the clouds already have a hole"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "silence",
+    "hit",
+    "long echo"
+   ],
+   "out": "hard cut to small things on the ground"
+  }
+ ]
+}

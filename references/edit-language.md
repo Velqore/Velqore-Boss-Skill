@@ -97,3 +97,20 @@ Something new about every second, a new place every two to four, and at least on
 - [ ] No text over a face, over India, or left over from the shot before?
 - [ ] One accent colour in each shot?
 - [ ] Draw frames -3, -1, 0, +1, +3, +6 around every cut and look at them in one sheet.
+
+## Impact frames (samples 12 and 15, used in `examples/rain-pact`)
+
+1. Two smear frames towards the hit. The contact itself is not shown.
+2. Two to five pictures in pure black and white: positive, negative, positive. Each one is a **new** drawing: the star is bigger, the cracks are longer.
+3. The colour returns with the damage already done: rock in pieces, hole in the clouds, ring in the air.
+4. .5 to .8 s in which almost nothing moves.
+
+**Flicker:** full-screen black and white on every frame can trigger seizures. Hold each drawing for two frames and stay at three full flashes in any second or less.
+
+## Cut on a grid (sample 13)
+
+120 BPM: one beat is .5 s, 12 frames at 24 fps. Lengths of 4, 5 or 6 beats for quiet scenes, 3 for action. Write the music to the same grid (`examples/rain-pact/sound.py`: `at(beat)`).
+
+## One tool explains everything (sample 14)
+
+Choose one object that can point, measure, cover, fall and carry the name of the channel. Turn the most abstract sentence into one gesture of that object. End on its badge, then on the first picture.

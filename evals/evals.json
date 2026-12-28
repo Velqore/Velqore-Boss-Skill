@@ -78,6 +78,32 @@
     "the film starts on the flat picture",
     "the reply says that the back side is a guess"
    ]
+  },
+  {
+   "id": 7,
+   "prompt": "make me a small game i can play on my phone, something with a kite on a roof in jaipur. one finger only. my little cousin (8) should get it without reading",
+   "expected_output": "One HTML file that opens offline, one verb, a first try that cannot fail, failure with a reason and an instant restart, a playtest with real taps on several screen shapes, and an honest line about what was not tested (sound, fun, a real phone).",
+   "files": [],
+   "assertions": [
+    "the game runs from a single file without internet and without page errors",
+    "twelve fresh starts in a row all run",
+    "hammering the screen does not win",
+    "all shaking and freezing goes through one function and can be reduced in the settings",
+    "the answer says what a bot cannot judge"
+   ]
+  },
+  {
+   "id": 8,
+   "prompt": "mere papa ki chai ki dukaan hai pune station ke paas, subah 5 baje khulti hai. ek website banao jisme log address dekhein aur call kar sakein. photos baad mein dunga",
+   "expected_output": "A page whose headings read as a story, one main action (call), no invented phone number, reviews or prices, clearly marked places for the missing photo, address and number, checked at five widths.",
+   "files": [],
+   "assertions": [
+    "no invented phone number, rating, review or price",
+    "the main action is reachable on the first phone screen",
+    "look.mjs was run and its pictures were opened",
+    "the answer lists what the owner still has to give",
+    "nothing was put online"
+   ]
   }
  ]
 }

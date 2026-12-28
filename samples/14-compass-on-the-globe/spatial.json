@@ -1,0 +1,693 @@
+{
+ "title": "Sample 14: a compass explains the globe",
+ "credit": "Third-party Short by \"Redrawn Stories\". Study of technique only. Its numbers were not checked here.",
+ "note": "Key shots only; every measured shot is in measured.json. Boxes were read off the frames, z in metres is an estimate. Spoken text is only quoted where it explains the craft.",
+ "frame": {
+  "w": 720,
+  "h": 1280,
+  "fps": 25
+ },
+ "look": {
+  "material": "worn brass, polished steel, satellite globe with raised relief, cloud lines",
+  "palette": [
+   "deep sea blue",
+   "brass",
+   "day colours inside the circle, night outside"
+  ],
+  "finish": "one hard sun, long shadows, thin blue air at the edge",
+  "avoid": "labels on the map, arrows, flags, coloured country fills"
+ },
+ "shots": [
+  {
+   "id": "compass-hook",
+   "t": [
+    0,
+    5.6
+   ],
+   "job": "hook: the question is drawn on the world",
+   "place": "space, a globe with thick relief",
+   "camera": {
+    "shot": "Half a globe, the tool as high as India",
+    "height": 0,
+    "lens": 50,
+    "angle": "level",
+    "move": "slow orbit around the globe, one take",
+    "hand": 0,
+    "focus": "compass"
+   },
+   "layers": [
+    {
+     "id": "compass",
+     "what": "brass compasses, one leg stands in India",
+     "z": 2,
+     "box": [
+      0.25,
+      0.28,
+      0.6,
+      0.66
+     ]
+    },
+    {
+     "id": "line",
+     "what": "line of cloud that the other leg leaves on the sea",
+     "z": 2.6,
+     "box": [
+      0.3,
+      0.6,
+      0.9,
+      0.75
+     ]
+    },
+    {
+     "id": "globe",
+     "what": "night side with city lights",
+     "z": 3,
+     "box": [
+      0.05,
+      0.37,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "right behind, one sun",
+    "key": "hard sun, the long shadow of the tool runs over the sea",
+    "ratio": "14:1",
+    "colour": "#ffe9c8 on #0c2e4d"
+   },
+   "action": [
+    [
+     0,
+     "the leg already turns"
+    ],
+    [
+     2.9,
+     "circle is closed"
+    ],
+    [
+     4.4,
+     "daylight spreads from India to the line"
+    ]
+   ],
+   "text": [
+    {
+     "say": "5,000",
+     "box": [
+      0.3,
+      0.64,
+      0.7,
+      0.7
+     ]
+    }
+   ],
+   "sound": [
+    "needle on glass",
+    "soft chord when the light spreads"
+   ],
+   "out": "same take goes on"
+  },
+  {
+   "id": "compass-dive",
+   "t": [
+    5.6,
+    8
+   ],
+   "job": "the big question",
+   "place": "from space to the ground",
+   "camera": {
+    "shot": "Fall from the globe to an ant view",
+    "height": 0,
+    "lens": 35,
+    "angle": "high angle",
+    "move": "falls 6 orders of size in 1.8 s, blur grows from the centre, stops at grass level and looks up",
+    "hand": 0,
+    "focus": "needle"
+   },
+   "layers": [
+    {
+     "id": "needle",
+     "what": "steel point",
+     "z": 0.3,
+     "box": [
+      0.5,
+      0,
+      0.95,
+      0.72
+     ]
+    },
+    {
+     "id": "soil",
+     "what": "red earth that cracks around the point",
+     "z": 0.5,
+     "box": [
+      0,
+      0.6,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "sky",
+     "what": "horizon appears",
+     "z": 500,
+     "box": [
+      0,
+      0,
+      1,
+      0.55
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "sun",
+    "ratio": "6:1",
+    "colour": "#fff0d8"
+   },
+   "action": [
+    [
+     0,
+     "start of the fall"
+    ],
+    [
+     1.5,
+     "one red spot"
+    ],
+    [
+     1.9,
+     "cracks run to the lens"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "air gets louder",
+    "dry crack"
+   ],
+   "out": "dissolve of 6 frames"
+  },
+  {
+   "id": "compass-pie",
+   "t": [
+    14.2,
+    17
+   ],
+   "job": "a range you can see",
+   "place": "low over dark land",
+   "camera": {
+    "shot": "Ground level, then up",
+    "height": 0.2,
+    "lens": 28,
+    "angle": "low angle",
+    "move": "starts at the needle, rises backwards until India is visible",
+    "hand": 0,
+    "focus": "needle"
+   },
+   "layers": [
+    {
+     "id": "needle",
+     "what": "two legs walk past the lens",
+     "z": 0.5,
+     "box": [
+      0.1,
+      0,
+      0.9,
+      0.6
+     ]
+    },
+    {
+     "id": "disc",
+     "what": "day colour appears like a slice of pie behind the moving leg",
+     "z": 2,
+     "box": [
+      0.05,
+      0.35,
+      0.95,
+      0.85
+     ]
+    },
+    {
+     "id": "edge",
+     "what": "the line is a small raised wall",
+     "z": 1.5,
+     "box": [
+      0,
+      0.6,
+      1,
+      0.85
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "low sun",
+    "ratio": "7:1",
+    "colour": "#ffd79a on #3d4643"
+   },
+   "action": [
+    [
+     0,
+     "dark land"
+    ],
+    [
+     0.4,
+     "the slice opens with the voice"
+    ],
+    [
+     2.2,
+     "the whole circle from above"
+    ]
+   ],
+   "text": [
+    {
+     "say": "300",
+     "box": [
+      0.35,
+      0.63,
+      0.65,
+      0.7
+     ]
+    }
+   ],
+   "sound": [
+    "scratch that follows the leg"
+   ],
+   "out": "dissolve of 6 frames"
+  },
+  {
+   "id": "compass-match",
+   "t": [
+    30,
+    32.4
+   ],
+   "job": "from the thing to the map without a cut",
+   "place": "launch, then space",
+   "camera": {
+    "shot": "Rocket body close, India behind it",
+    "height": 5,
+    "lens": 35,
+    "angle": "level",
+    "move": "camera stands, the rocket slides through the picture",
+    "hand": 0,
+    "focus": "body"
+   },
+   "layers": [
+    {
+     "id": "body",
+     "what": "white rocket with two black rings, same place in both pictures",
+     "z": 1,
+     "box": [
+      0.45,
+      0,
+      0.85,
+      1
+     ]
+    },
+    {
+     "id": "compass",
+     "what": "waits in India",
+     "z": 6,
+     "box": [
+      0,
+      0.05,
+      0.4,
+      0.4
+     ]
+    },
+    {
+     "id": "globe",
+     "what": "night land",
+     "z": 8,
+     "box": [
+      0,
+      0.3,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "sun",
+    "ratio": "9:1",
+    "colour": "#fff4e4"
+   },
+   "action": [
+    [
+     0,
+     "launch"
+    ],
+    [
+     0.35,
+     "dissolve while the rocket keeps its place"
+    ],
+    [
+     1.6,
+     "the nose leaves at the bottom"
+    ]
+   ],
+   "text": [
+    {
+     "say": "5,000",
+     "box": [
+      0.3,
+      0.64,
+      0.7,
+      0.7
+     ]
+    }
+   ],
+   "sound": [
+    "engine turns into space silence"
+   ],
+   "out": "the globe is free for the circle"
+  },
+  {
+   "id": "compass-walk",
+   "t": [
+    39.5,
+    43.5
+   ],
+   "job": "the turn of the story: the tool gets a character",
+   "place": "coast and ocean",
+   "camera": {
+    "shot": "Low at the horizon of the globe",
+    "height": 0.3,
+    "lens": 35,
+    "angle": "low angle",
+    "move": "follows the tool, it walks out to sea on its two points",
+    "hand": 0.1,
+    "focus": "legs"
+   },
+   "layers": [
+    {
+     "id": "legs",
+     "what": "two needles that take steps like a person",
+     "z": 1.5,
+     "box": [
+      0.2,
+      0,
+      0.85,
+      0.72
+     ]
+    },
+    {
+     "id": "shadow",
+     "what": "long black shadow runs ahead",
+     "z": 1.6,
+     "box": [
+      0.1,
+      0.7,
+      1,
+      0.95
+     ]
+    },
+    {
+     "id": "coast",
+     "what": "coast of India leaves the picture",
+     "z": 4,
+     "box": [
+      0,
+      0.55,
+      1,
+      0.75
+     ]
+    }
+   ],
+   "light": {
+    "from": "right behind",
+    "key": "hard sun",
+    "ratio": "12:1",
+    "colour": "#ffe3b8 on #0b2b52"
+   },
+   "action": [
+    [
+     0,
+     "stops at the coast"
+    ],
+    [
+     1,
+     "first step on water"
+    ],
+    [
+     2.6,
+     "three steps"
+    ],
+    [
+     3.4,
+     "stands still, looks lost"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "ticks on glass",
+    ".3 s of silence at the end"
+   ],
+   "out": "dissolve into the water"
+  },
+  {
+   "id": "compass-drop",
+   "t": [
+    54,
+    55.1
+   ],
+   "job": "a breath before the answer",
+   "place": "evening sky over water",
+   "camera": {
+    "shot": "One needle from above, one drop",
+    "height": 0.3,
+    "lens": 85,
+    "angle": "level",
+    "move": "locked",
+    "hand": 0,
+    "focus": "needle"
+   },
+   "layers": [
+    {
+     "id": "needle",
+     "what": "steel point with a drop",
+     "z": 0.4,
+     "box": [
+      0.42,
+      0,
+      0.58,
+      0.34
+     ]
+    },
+    {
+     "id": "clouds",
+     "what": "violet clouds",
+     "z": 300,
+     "box": [
+      0,
+      0,
+      1,
+      0.6
+     ],
+     "sharp": false
+    },
+    {
+     "id": "water",
+     "what": "dark water",
+     "z": 2,
+     "box": [
+      0,
+      0.62,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "behind",
+    "key": "dusk",
+    "ratio": "6:1",
+    "colour": "#8f8fb8"
+   },
+   "action": [
+    [
+     0,
+     "the drop hangs"
+    ],
+    [
+     0.65,
+     "it falls"
+    ],
+    [
+     0.85,
+     "one ring"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "silence of .2 s",
+    "one drop"
+   ],
+   "out": "dissolve"
+  },
+  {
+   "id": "compass-sheath",
+   "t": [
+    55.1,
+    58.4
+   ],
+   "job": "an abstract rule becomes one gesture",
+   "place": "yellow plain",
+   "camera": {
+    "shot": "The needle stands like a tower",
+    "height": 0.2,
+    "lens": 35,
+    "angle": "low angle",
+    "move": "slow push in",
+    "hand": 0,
+    "focus": "needle"
+   },
+   "layers": [
+    {
+     "id": "needle",
+     "what": "bare steel point",
+     "z": 1,
+     "box": [
+      0.2,
+      0.25,
+      0.55,
+      1
+     ]
+    },
+    {
+     "id": "cap",
+     "what": "brass cap comes down from above and covers the point",
+     "z": 0.9,
+     "box": [
+      0.25,
+      0,
+      0.75,
+      0.9
+     ]
+    },
+    {
+     "id": "plain",
+     "what": "dry land in dust",
+     "z": 200,
+     "box": [
+      0,
+      0.45,
+      1,
+      1
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "dusty sun",
+    "ratio": "3:1",
+    "colour": "#e9c58d"
+   },
+   "action": [
+    [
+     0,
+     "bare point, \"India's policy\""
+    ],
+    [
+     1.4,
+     "cap enters"
+    ],
+    [
+     2.3,
+     "click on the last word"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "metal slides",
+    "click",
+    "silence"
+   ],
+   "out": "hard cut to India at night"
+  },
+  {
+   "id": "compass-logo",
+   "t": [
+    67.1,
+    72
+   ],
+   "job": "ending: the tool carries the name, the last picture is the first",
+   "place": "black space, then the globe",
+   "camera": {
+    "shot": "Flight along the leg of the tool",
+    "height": 0,
+    "lens": 50,
+    "angle": "level",
+    "move": "runs up the leg, turns round the wheel to the badge, flies back to the picture of second 0",
+    "hand": 0,
+    "focus": "badge"
+   },
+   "layers": [
+    {
+     "id": "badge",
+     "what": "round enamel badge with the channel name",
+     "z": 0.6,
+     "box": [
+      0.12,
+      0.12,
+      0.9,
+      0.55
+     ]
+    },
+    {
+     "id": "legs",
+     "what": "brass legs with a scale",
+     "z": 0.7,
+     "box": [
+      0.05,
+      0.55,
+      0.95,
+      1
+     ]
+    },
+    {
+     "id": "globe",
+     "what": "returns at the end",
+     "z": 3,
+     "box": [
+      0.05,
+      0.5,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "right",
+    "key": "hard sun",
+    "ratio": "10:1",
+    "colour": "#ffe2b4"
+   },
+   "action": [
+    [
+     0,
+     "macro of the leg"
+    ],
+    [
+     1.1,
+     "badge faces us"
+    ],
+    [
+     2.9,
+     "back to the globe"
+    ],
+    [
+     4.8,
+     "same picture as the first frame"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "gear",
+    "last word"
+   ],
+   "out": "loops"
+  }
+ ]
+}

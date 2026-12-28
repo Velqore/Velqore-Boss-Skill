@@ -1,6 +1,6 @@
 <h1 align="center">Velqore Boss Skill</h1>
-<p align="center"><b>The all-in-one video and 3D asset skill for Claude</b><br>
-Send a video, a picture or one sentence. Get a finished film, a 3D model, a website asset or a game asset, all made in code.</p>
+<p align="center"><b>The all-in-one skill for video, games, websites and 3D</b><br>
+Send a video, a picture or one sentence to Claude. Get a finished film, a playable game, a web page or a 3D model, all made in code.</p>
 <p align="center"><a href="#install">Install</a> · <a href="#what-it-makes">What it makes</a> · <a href="#say-it-in-your-own-words">What to say</a> · <a href="#one-picture-to-3d">Picture to 3D</a> · <a href="#games-websites-and-3d-modelling">Games, websites, 3D</a> · <a href="#what-is-inside">Inside</a></p>
 
 <a href="examples/boss-one-nyc/boss-one-nyc.mp4"><img src="assets/boss-one-banner.gif" alt="A racing car bursts into New York, the driver says What traffic, the car crosses Brooklyn Bridge, and a grandmother stops it" width="100%"></a>
@@ -10,12 +10,12 @@ Send a video, a picture or one sentence. Get a finished film, a 3D model, a webs
 <table>
 <tr>
 <td width="33%"><a href="examples/from-image/from-image.mp4"><img src="examples/from-image/preview.gif" alt="A flat picture of a key becomes a 3D key and lands in a film" width="100%"></a></td>
-<td width="33%"><a href="examples/mini-game/index.html"><img src="examples/mini-game/preview.gif" alt="A small game: catch falling keys with a glass of chai" width="100%"></a></td>
+<td width="33%"><a href="examples/rain-rally/"><img src="examples/rain-rally/preview.webp" alt="A game: Indra and Thor pass a ball of lightning, each return brings rain to a dry village" width="100%"></a></td>
 <td width="33%"><a href="examples/promo/promo.mp4"><img src="examples/promo/preview.gif" alt="The promo film of this repository" width="100%"></a></td>
 </tr>
 <tr>
 <td><b>Picture to 3D to film</b><br>One picture in, a model out. <a href="examples/from-image/film.js">Source</a></td>
-<td><b>Browser game</b><br>Made with our own models. <a href="examples/mini-game/index.html">Source</a></td>
+<td><b>Rain Rally, a game</b><br>One thumb, one minute, characters from our own film. <a href="examples/rain-rally/">Source</a></td>
 <td><b>Motion graphics ad</b><br>28 s, the repo's own promo. <a href="examples/promo/film.js">Source</a></td>
 </tr>
 </table>
@@ -30,8 +30,9 @@ No camera, no video editor and no paid tools were used for the pictures on this 
 | **An idea or a topic** | hook, script, characters, voices, sound, captions and the rendered film, vertical or wide |
 | **A picture** | a 3D model, and a video in which the picture becomes the model |
 | **A product or an object** | GLB model, transparent pictures, icons, turntable, hover animation, drag-to-turn web page |
-| **A game idea** | game-ready models with light copies and a collision shape, 2D sprites, or a small browser game |
-| **Your own footage** | cuts, captions, silence removal, vertical reframing and shorts, with 15 built-in tools |
+| **A game idea** | a small finished browser game, played and tested; for bigger ones models with light copies, sprites and guides for Godot, Unity, Unreal, Phaser and Roblox |
+| **A business or a project** | a website with a shape of its own, checked on five screen sizes, with your object, film or game in it |
+| **Your own footage** | cuts, captions, silence removal, vertical reframing and shorts, with the built-in tools |
 
 ## Install
 
@@ -60,8 +61,9 @@ The last command tells you what is missing and how to get it. Inside Claude the 
 | AI video tools | "Give me the spatial prompts of this clip" |
 | Advert | "Is car ki photo se ek racing ad banao, New York mein" |
 | Picture to 3D | "Is photo ka 3D model banao, phir ek 10 second ka ad" |
-| Website | "Make a brass lamp for my landing page: model, transparent picture, icon, hover spin" |
-| Game | "Make a treasure chest for my Godot game, with a light version for far away" |
+| Game | "Make me a game about a kite on the roof" or "my game feels dead, why?" |
+| Website | "Meri chai ki dukaan ke liye ek website banao" |
+| Assets | "Make a treasure chest for my Godot game, with a light version for far away" |
 | Editing | "Is podcast se 5 shorts nikaalo" or "remove the silences and make it vertical" |
 
 ## One picture to 3D
@@ -81,7 +83,11 @@ Straight talk: one picture never shows the back, so the back is a guess. More pi
 
 ## Games, websites and 3D modelling
 
-One command turns an object into everything:
+**A whole game.** [Rain Rally](examples/rain-rally/) is one HTML file: the characters come from our film [The Rain Pact](examples/rain-pact/), a bot plays it with real taps on several screen shapes before anybody sees it, and [the guide](references/games.md) holds the numbers for timing, jumps, shaking and difficulty.
+
+**A whole website.** Headings first, then a shape of its own, then your object, film or game in it, then a look at five screen sizes: [the guide](references/websites.md).
+
+**An asset.** One command turns an object into everything:
 
 ```bash
 node studio/export.js studio/objects/brass-key.js out/key --rig gold --game
@@ -97,15 +103,15 @@ node studio/export.js studio/objects/brass-key.js out/key --rig gold --game
 
 | Folder | What |
 |---|---|
-| `SKILL.md` | the four routes: decode, direct, build, edit |
+| `SKILL.md` | the six routes: decode, film, object, edit, game, website |
 | `scripts/` | decoders, picture to 3D, script writer, spatial prompt tool, voices, sound, checks |
 | `engine/` | draws films frame by frame: light beams, lens blur, paper people, glass, maps, moving type, speed blur, edit effects |
-| `studio/` | object lighting and the exporter for web, games and films |
+| `studio/` | object lighting, the exporter for web, games and films, sprites from drawn characters, one-file packer |
 | `library/` | 31 of our best shots as spatial prompts, real cameras of 9 films, measurements of 9, scripts in the house style |
-| `samples/` | studies of 11 videos, each with its lessons (the clips themselves are not included): [what each one teaches](samples/README.md) |
-| `toolbox/` | 15 outside skills and tools: FFmpeg, Ghost Editor, HyperFrames, three.js and more, with their licences: [the list](toolbox/README.md) |
+| `samples/` | studies of 15 videos, each with its lessons (the clips themselves are not included): [what each one teaches](samples/README.md) |
+| `toolbox/` | 22 outside skills and tools with over 200 guides: FFmpeg, Ghost Editor, HyperFrames, three.js, seven for games and websites and more, with their licences: [the list](toolbox/README.md) |
 | `references/` | guides Claude reads when needed |
-| `examples/` | films, objects and a game that rebuild from source |
+| `examples/` | films, objects and two games that rebuild from source |
 
 ## Good to know
 

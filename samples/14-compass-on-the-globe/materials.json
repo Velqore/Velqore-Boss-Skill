@@ -1,0 +1,128 @@
+[
+ {
+  "name": "brass",
+  "t": 18.6,
+  "box": [
+   0.16,
+   0.12,
+   0.26,
+   0.4
+  ],
+  "lit": "#d2b69a",
+  "shade": "#4f4037",
+  "light_ratio": 8.8,
+  "warmer_when_lit": 9.7,
+  "grain_size": 0.091,
+  "grain_way": "vertical lines",
+  "grain_strength": 13.5,
+  "gloss": 0.4,
+  "edge_px": 2.8,
+  "outline": 0.014,
+  "ink_share": 0.01
+ },
+ {
+  "name": "aged brass disc",
+  "t": 9.3,
+  "box": [
+   0.15,
+   0.3,
+   0.4,
+   0.6
+  ],
+  "lit": "#8b5f2d",
+  "shade": "#553e27",
+  "light_ratio": 2.5,
+  "warmer_when_lit": 17.0,
+  "grain_size": 0.111,
+  "grain_way": "no direction",
+  "grain_strength": 3.3,
+  "gloss": 0.77,
+  "edge_px": 4.7,
+  "outline": 0.033,
+  "ink_share": 0.02
+ },
+ {
+  "name": "steel needle",
+  "t": 7.5,
+  "box": [
+   0.05,
+   0.05,
+   0.2,
+   0.2
+  ],
+  "lit": "#846d41",
+  "shade": "#594d23",
+  "light_ratio": 2.1,
+  "warmer_when_lit": 2.1,
+  "grain_size": 0.143,
+  "grain_way": "horizontal lines",
+  "grain_strength": 1.7,
+  "gloss": 0.02,
+  "edge_px": 5.0,
+  "outline": null,
+  "ink_share": 0.0
+ },
+ {
+  "name": "sea of the globe",
+  "t": 0.6,
+  "box": [
+   0.3,
+   0.6,
+   0.6,
+   0.7
+  ],
+  "lit": "#6f8199",
+  "shade": "#0c2e4d",
+  "light_ratio": 8.4,
+  "warmer_when_lit": 7.2,
+  "grain_size": 0.091,
+  "grain_way": "no direction",
+  "grain_strength": 8.6,
+  "gloss": 0.85,
+  "edge_px": 2.6,
+  "outline": 0.009,
+  "ink_share": 0.07
+ },
+ {
+  "name": "lit land",
+  "t": 6.6,
+  "box": [
+   0.35,
+   0.45,
+   0.6,
+   0.6
+  ],
+  "lit": "#908553",
+  "shade": "#5b5c2d",
+  "light_ratio": 2.3,
+  "warmer_when_lit": 0.3,
+  "grain_size": 0.056,
+  "grain_way": "no direction",
+  "grain_strength": 4.0,
+  "gloss": 0.25,
+  "edge_px": 4.1,
+  "outline": null,
+  "ink_share": 0.0
+ },
+ {
+  "name": "night land",
+  "t": 26.4,
+  "box": [
+   0.45,
+   0.42,
+   0.55,
+   0.5
+  ],
+  "lit": "#7f7e7d",
+  "shade": "#424543",
+  "light_ratio": 3.6,
+  "warmer_when_lit": -0.4,
+  "grain_size": 0.091,
+  "grain_way": "no direction",
+  "grain_strength": 4.8,
+  "gloss": 0.46,
+  "edge_px": 3.9,
+  "outline": 0.042,
+  "ink_share": 0.01
+ }
+]

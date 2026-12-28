@@ -3,7 +3,8 @@
 | What | From | Terms |
 |---|---|---|
 | Studied clips (not included) | the creators named in each README of `samples/` | only our own measurements and descriptions are here |
-| Skills in `toolbox/` | 15 projects, named with licence and commit in `toolbox/README.md` and `toolbox/catalog.json` | each keeps its own licence; the `LICENSE` file lies next to the copy |
+| Skills in `toolbox/` | 22 projects, named with licence and commit in `toolbox/README.md` and `toolbox/catalog.json` | each keeps its own licence; the `LICENSE` file lies next to the copy. What was changed or left out stands in `SOURCE.md` |
+| What `references/games.md` and `references/websites.md` teach | toolbox numbers 16 to 22, boiled down in our own words and tested on our own game | see their licences in `toolbox/` |
 | World map | Natural Earth | public domain |
 | India outline, `engine/data/world.json` | [DataMeet](https://github.com/datameet/maps), boundary as depicted by the Government of India, simplified | CC BY 4.0: credit it in every film that shows it |
 | three.js | npm `three` | MIT |

@@ -1,0 +1,128 @@
+[
+ {
+  "name": "wolf fur",
+  "t": 5.6,
+  "box": [
+   0.05,
+   0.5,
+   0.25,
+   0.8
+  ],
+  "lit": "#263b4e",
+  "shade": "#26384b",
+  "light_ratio": 1.1,
+  "warmer_when_lit": -0.2,
+  "grain_size": 0.077,
+  "grain_way": "no direction",
+  "grain_strength": 2.0,
+  "gloss": 0.04,
+  "edge_px": 4.1,
+  "outline": 0.016,
+  "ink_share": 0.03
+ },
+ {
+  "name": "sheep wool",
+  "t": 17.5,
+  "box": [
+   0.7,
+   0.3,
+   0.95,
+   0.6
+  ],
+  "lit": "#576a7d",
+  "shade": "#57677b",
+  "light_ratio": 1.0,
+  "warmer_when_lit": 0.0,
+  "grain_size": 0.059,
+  "grain_way": "no direction",
+  "grain_strength": 0.3,
+  "gloss": 0.0,
+  "edge_px": 4.9,
+  "outline": null,
+  "ink_share": 0.0
+ },
+ {
+  "name": "snow in moonlight",
+  "t": 10.5,
+  "box": [
+   0.6,
+   0.6,
+   0.95,
+   0.95
+  ],
+  "lit": "#72a4c8",
+  "shade": "#578db6",
+  "light_ratio": 1.4,
+  "warmer_when_lit": 2.9,
+  "grain_size": 0.031,
+  "grain_way": "diagonal",
+  "grain_strength": 1.0,
+  "gloss": 0.1,
+  "edge_px": 3.7,
+  "outline": null,
+  "ink_share": 0.0
+ },
+ {
+  "name": "lamp light door",
+  "t": 9.7,
+  "box": [
+   0.52,
+   0.55,
+   0.62,
+   0.75
+  ],
+  "lit": "#91765f",
+  "shade": "#432b19",
+  "light_ratio": 6.7,
+  "warmer_when_lit": 0.3,
+  "grain_size": 0.077,
+  "grain_way": "no direction",
+  "grain_strength": 3.2,
+  "gloss": 0.42,
+  "edge_px": 4.2,
+  "outline": 0.031,
+  "ink_share": 0.6
+ },
+ {
+  "name": "stone wall",
+  "t": 18.2,
+  "box": [
+   0.02,
+   0.35,
+   0.2,
+   0.6
+  ],
+  "lit": "#324f69",
+  "shade": "#1f3446",
+  "light_ratio": 2.3,
+  "warmer_when_lit": -4.2,
+  "grain_size": 0.038,
+  "grain_way": "vertical lines",
+  "grain_strength": 2.6,
+  "gloss": 0.17,
+  "edge_px": 2.8,
+  "outline": 0.009,
+  "ink_share": 0.12
+ },
+ {
+  "name": "night sky",
+  "t": 1.0,
+  "box": [
+   0.02,
+   0.05,
+   0.2,
+   0.25
+  ],
+  "lit": "#3e6684",
+  "shade": "#083756",
+  "light_ratio": 3.6,
+  "warmer_when_lit": 2.1,
+  "grain_size": 0.071,
+  "grain_way": "no direction",
+  "grain_strength": 1.6,
+  "gloss": 0.32,
+  "edge_px": 3.7,
+  "outline": null,
+  "ink_share": 0.0
+ }
+]

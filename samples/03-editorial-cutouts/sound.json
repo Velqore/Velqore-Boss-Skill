@@ -35,60 +35,6 @@
   ]
  ],
  "cuts_on_a_hit": 0.78,
- "lines": [
-  {
-   "start": 0.0,
-   "end": 5.1,
-   "voice": {
-    "pitch": 102,
-    "low": 82,
-    "high": 136,
-    "range_semitones": 8.7,
-    "level_db": -13.3,
-    "body": 4833
-   },
-   "words_per_second": 3.3
-  },
-  {
-   "start": 5.1,
-   "end": 10.7,
-   "voice": {
-    "pitch": 107,
-    "low": 81,
-    "high": 139,
-    "range_semitones": 9.3,
-    "level_db": -13.7,
-    "body": 5040
-   },
-   "words_per_second": 3.0
-  },
-  {
-   "start": 10.7,
-   "end": 15.74,
-   "voice": {
-    "pitch": 93,
-    "low": 81,
-    "high": 137,
-    "range_semitones": 9.1,
-    "level_db": -14.8,
-    "body": 5060
-   },
-   "words_per_second": 3.2
-  },
-  {
-   "start": 15.74,
-   "end": 16.16,
-   "voice": {
-    "pitch": 115,
-    "low": 75,
-    "high": 154,
-    "range_semitones": 12.4,
-    "level_db": -18.4,
-    "body": 4880
-   },
-   "words_per_second": 2.4
-  }
- ],
  "events": [
   {
    "t": 0.05,

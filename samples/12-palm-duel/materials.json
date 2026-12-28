@@ -1,0 +1,149 @@
+[
+ {
+  "name": "gold leaf",
+  "t": 12.9,
+  "box": [
+   0.05,
+   0.55,
+   0.3,
+   0.9
+  ],
+  "lit": "#875929",
+  "shade": "#413015",
+  "light_ratio": 3.8,
+  "warmer_when_lit": 15.0,
+  "grain_size": 0.048,
+  "grain_way": "no direction",
+  "grain_strength": 3.1,
+  "gloss": 0.47,
+  "edge_px": 4.4,
+  "outline": 0.013,
+  "ink_share": 0.04
+ },
+ {
+  "name": "gold hand in sun",
+  "t": 5.6,
+  "box": [
+   0.33,
+   0.45,
+   0.52,
+   0.75
+  ],
+  "lit": "#9a7241",
+  "shade": "#392b17",
+  "light_ratio": 7.2,
+  "warmer_when_lit": 16.6,
+  "grain_size": 0.05,
+  "grain_way": "vertical lines",
+  "grain_strength": 5.9,
+  "gloss": 0.99,
+  "edge_px": 4.0,
+  "outline": 0.008,
+  "ink_share": 0.0
+ },
+ {
+  "name": "skin of the drawn hand",
+  "t": 38.3,
+  "box": [
+   0.4,
+   0.4,
+   0.46,
+   0.6
+  ],
+  "lit": "#989688",
+  "shade": "#443a2c",
+  "light_ratio": 6.8,
+  "warmer_when_lit": -1.8,
+  "grain_size": 0.1,
+  "grain_way": "vertical lines",
+  "grain_strength": 5.9,
+  "gloss": 0.35,
+  "edge_px": 2.4,
+  "outline": 0.026,
+  "ink_share": 0.13
+ },
+ {
+  "name": "red robe",
+  "t": 43.4,
+  "box": [
+   0.44,
+   0.55,
+   0.55,
+   0.8
+  ],
+  "lit": "#382520",
+  "shade": "#1d110f",
+  "light_ratio": 3.1,
+  "warmer_when_lit": 4.5,
+  "grain_size": 0.038,
+  "grain_way": "no direction",
+  "grain_strength": 2.8,
+  "gloss": 0.41,
+  "edge_px": 3.2,
+  "outline": 0.071,
+  "ink_share": 0.92
+ },
+ {
+  "name": "black robe",
+  "t": 33.5,
+  "box": [
+   0.6,
+   0.75,
+   0.75,
+   0.95
+  ],
+  "lit": "#122424",
+  "shade": "#001212",
+  "light_ratio": 3.3,
+  "warmer_when_lit": 0.1,
+  "grain_size": 0.028,
+  "grain_way": "no direction",
+  "grain_strength": 0.1,
+  "gloss": 0.0,
+  "edge_px": 3.1,
+  "outline": null,
+  "ink_share": 1.0
+ },
+ {
+  "name": "asphalt",
+  "t": 42.6,
+  "box": [
+   0.6,
+   0.7,
+   0.95,
+   0.95
+  ],
+  "lit": "#798278",
+  "shade": "#4b574d",
+  "light_ratio": 2.4,
+  "warmer_when_lit": -0.0,
+  "grain_size": 0.062,
+  "grain_way": "no direction",
+  "grain_strength": 6.4,
+  "gloss": 0.35,
+  "edge_px": 4.0,
+  "outline": null,
+  "ink_share": 0.0
+ },
+ {
+  "name": "roof tiles",
+  "t": 41.2,
+  "box": [
+   0.05,
+   0.7,
+   0.3,
+   0.9
+  ],
+  "lit": "#66807c",
+  "shade": "#1d322c",
+  "light_ratio": 7.1,
+  "warmer_when_lit": -2.4,
+  "grain_size": 0.056,
+  "grain_way": "no direction",
+  "grain_strength": 8.1,
+  "gloss": 0.67,
+  "edge_px": 3.3,
+  "outline": 0.013,
+  "ink_share": 0.31
+ }
+]

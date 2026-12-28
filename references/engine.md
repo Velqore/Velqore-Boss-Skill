@@ -70,3 +70,19 @@ How and when to use them: `edit-language.md`. Working example: `examples/dadi-ka
 ## Order of work that saves hours
 
 1. Voice first, so timing is real. 2. Whole room with one light. 3. One still per shot at scale .4. 4. Fix light and framing until the stills could be posters. 5. Movement: look at five stills inside each shot. 6. Render. 7. `qa.py` and look at the sheet.
+
+## Drawn 2D films: `engine/ink.js`
+
+Set `"flat": true` in `film.json`. Then there is no 3D at all: `film.js` exports `build(I) => t => c => { ... }` and draws on a canvas of 1080 x 1920 units. Ten pictures a second at full size, about five times faster than the 3D stage.
+
+| Tool | What it does |
+|---|---|
+| `shape`, `line`, `ink`, `union` | fill and a dark blue line that breathes; `union` joins limbs so that no joint shows |
+| `tube`, `ik` | arms, legs, trunks, ribbons |
+| `figure(c, draw, {rims, tint, smear, bw, blur, a})` | one figure on its own sheet: rim light, night tint, motion smear, pure black and white |
+| `brush`, `scratch`, `paint(name, w, h, f)` | painted backgrounds, drawn once and kept |
+| `puffs(c, bank(...), [light, mid, dark])` | picture-book clouds, snow, dust, the cloud that hides a fight |
+| `bolt`, `rain`, `cracks`, `glow`, `ticks` | lightning, rain, cracks, light, fur |
+| `tw(t)` | time on twos, for quiet acting. Action uses plain `t` |
+
+Cast in `studio/cast/storm-gods.js`: Thor, Indra, elephant, goat, two children, hammer, thunderbolt. Poses are plain points; `mixPose(a, b, k)` moves between them. Finished film: `examples/rain-pact/`.

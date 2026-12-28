@@ -1,11 +1,11 @@
 ---
 name: velqore-boss-skill
-description: All-in-one video and 3D asset skill. Decode any video into spatial prompts (camera, depth, light, motion, captions, sound), build original videos in code, turn pictures into 3D models, make assets for websites, games and Blender, and edit real footage with 15 built-in tools. Use whenever the user shares a video, reel, link or picture and says "make something like this", "decode this", "how was this made", "make this 3D", "animate this image", "make the edit better", or asks for a video script, hook, spatial prompt, prompt for an AI video model, animated short, explainer, Hinglish story, Gora Samjhayega geopolitics video, map video, cartoon with voices, captions, transitions, cutting or reframing, removing silences, shorts from a long video, motion graphics, HyperFrames, Remotion or three.js work, a 3D object, GLB model, game asset, low-poly or LOD version, sprite, small browser game, turntable, icon, or interactive 3D for a website, even if they do not name the skill.
+description: All-in-one skill for video, games, websites and 3D assets. Decode any video into spatial prompts, build original films in code, make playable browser games, design websites, turn pictures into 3D models and edit real footage with 22 built-in tools. Use whenever the user shares a video, reel, link or picture and says "make something like this", "decode this", "make this 3D", "animate this", "make the edit better", or asks for a video script, hook, spatial or AI video prompt, short, explainer, Hinglish story, Gora Samjhayega video, map video, cartoon with voices, captions, transitions, reframing, silence removal, motion graphics, HyperFrames, Remotion or three.js work, a 3D object, GLB, sprite, game asset, turntable or icon, or says "make me a game", prototype, level, game feel, game design, balance, playtest, Godot, Unity, Unreal, Phaser, Roblox, or wants a website, landing page, portfolio, dashboard, logo lettering or web copy, even if they do not name the skill.
 ---
 
-# Velqore Boss Skill: decode, direct, build, edit
+# Velqore Boss Skill: decode, direct, build, play, edit
 
-Four jobs, one language. **Decode** a sample into spatial prompts. **Direct** something new with them. **Build** it in code: film, 3D model, website or game asset, from words or from a picture. **Edit** real footage with the toolbox. No paid tools are needed.
+Five jobs, one language. **Decode** a sample into spatial prompts. **Direct** something new with them. **Build** it in code: film, 3D model or website, from words or from a picture. Make it **playable**. **Edit** real footage with the toolbox. No paid tools are needed.
 
 The language is the *spatial prompt*: where everything stands, how far it is from the lens, where the light comes from, what it is made of, and when it moves. Most cheap-looking work fails on exactly those points, so settle them before drawing.
 
@@ -18,7 +18,9 @@ The language is the *spatial prompt*: where everything stands, how far it is fro
 | Prompts for an AI video or image tool | A or library, then `spatial.py prompt` | `references/spatial-prompts.md` |
 | An object, icon, model, turntable, web element | Route C | `references/objects-web.md` |
 | A picture turned into a model, an asset or a video | Route C, step 0 | `references/image-to-3d.md` |
-| Assets for a game, a small browser game, a model for Blender | Route C with `--game` | `references/objects-web.md` |
+| "Make me a game", a prototype, "my game feels dead", balance, levels, a playtest | Route E | `references/games.md` |
+| A website, landing page, portfolio, dashboard, a logo in letters, web copy | Route F | `references/websites.md` |
+| Assets for a game, a model for Blender | Route C with `--game` | `references/objects-web.md` |
 | A script, a hook, dialogue, "make people stay until the end" | `scripts/script_style.py` | `references/script-style.md` |
 | An advert, a product film, a car, anything fast | Route C for the product, then Route B | `references/adverts.md` |
 | Captions, transitions, edit effects, "make the edit better" | `engine/type.js`, `engine/fx.js` | `references/edit-language.md` |
@@ -54,7 +56,7 @@ Finished examples: `samples/01-drawn-cards-in-real-rooms/` for rooms, light and 
 9. **Check** with `scripts/qa.py` and look at its sheet. Watch the first second and the loop.
 10. Hand over the film, what was taken from the sample, facts with sources, and what you could not verify (you cannot hear the sound).
 
-Start from `examples/chaabi/` (paper people, room, story), `examples/dadi-ka-sawaal-1/` (Gora, map, moving type, every edit effect), `examples/gora-map/` (host and map), `examples/glass-test/` (hero object), `examples/from-image/` (a picture becomes a prop), `examples/boss-one-nyc/` (advert, speed, New York) or `examples/promo/` (motion graphics, product promo, 28 s).
+Start from `examples/chaabi/` (paper people, room, story), `examples/dadi-ka-sawaal-1/` (Gora, map, moving type, every edit effect), `examples/gora-map/` (host and map), `examples/glass-test/` (hero object), `examples/from-image/` (a picture becomes a prop), `examples/boss-one-nyc/` (advert, speed, New York), `examples/rain-pact/` (drawn 2D storybook, fight without words) or `examples/promo/` (motion graphics, product promo, 28 s).
 
 ## Route C: make a 3D object, web asset or game asset
 
@@ -67,15 +69,36 @@ Start from `examples/chaabi/` (paper people, room, story), `examples/dadi-ka-saw
 
 ## Route D: use the toolbox
 
-Fifteen outside skills and tools sit behind one door. Ours draws new worlds; these work on real footage, HTML, React and general three.js.
+Twenty-two outside skills and tools sit behind one door, with more than 200 single guides. Ours draws new worlds; these work on real footage, HTML, React, general three.js, game engines and web pages.
 
-1. `python3 toolbox/toolbox.py find "what the user wants"` names the right one and the file to read. Read only that file.
+1. `python3 toolbox/toolbox.py find "what the user wants"` names the right tool and the closest single guides. Read only the one you need.
 2. `install first`? Say what will be fetched and from where, then `python3 toolbox/toolbox.py install <name>`.
 3. Work on a copy, never on the user's only file.
 4. Before any HyperFrames command: `export HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1`.
 5. Finish like our own films: captions by `references/edit-language.md`, `scripts/qa.py` at the end.
 
 If an outside skill disagrees with the boundaries below, the boundaries win.
+
+## Route E: make a game
+
+"Make me a game" is enough to start. `references/games.md` has the numbers and the reasons.
+
+1. **Idea:** what the player gets to feel, one verb, what fights it, and how the world itself shows the progress. The best idea and one wildcard.
+2. **Smallest playable thing** in one HTML file, every number a player feels in one `TUNE` object, one `feedback(tier, x, y)` for all shaking, freezing and sparkling.
+3. **Characters** from our casts: `node studio/sprites.js` for drawn ones, `studio/export.js --game` for 3D ones.
+4. **Play it** with a bot that uses real taps, like `examples/rain-rally/playtest.mjs`: fresh starts, too early, hammering, losing, winning, five screen shapes. Then look at the pictures.
+5. **Score it** with the two lists in `references/games.md`, repair the lowest line, play again.
+6. `node studio/onefile.js` makes one file that opens on a phone. Hand it over with goal, controls, what was tested and what was not. An engine game (Godot, Unity, Unreal, Phaser, Roblox) starts at `toolbox/gamedev-skills/router/SKILL.md`.
+
+Start from `examples/rain-rally/` (drawn 2D, timing, finished) or `examples/mini-game/` (3D models, catching).
+
+## Route F: make a website
+
+1. Who comes, the one thing they should do, and what is real (logo, prices, photos). Ask only for what you cannot find or choose.
+2. Read `references/websites.md`. Write the headings first: read alone, they are the story.
+3. `style.mjs` in `toolbox/taste-skill/` for a shape of its own, then real words, then our part: an object from route C, a film or a game in the page.
+4. Check with `look.mjs` at five widths, open the pictures, try the main action with finger and keyboard.
+5. Hand over what is finished, what is a sample and what the owner still has to give. Nothing goes online without a yes.
 
 ## What makes it look expensive
 
@@ -101,14 +124,14 @@ If an outside skill disagrees with the boundaries below, the boundaries win.
 
 ```
 scripts/     decode_video, decode_audio, decode_edit, decode_materials, record_spatial, spatial, script_style, from_image, speak, take_voice, soundkit, make, qa, setup_check
-engine/      kit, cine (light, fog, lens), cutout (paper people), glass, map, subs (captions), type (moving type), fx (edit effects), speed (motion blur), actors/gora, run
-studio/      object studio, exporter, objects/ (boss-car, brass-key, ...), sets/ (kitchen, indian-room, new-york), cast/
+engine/      kit, ink (drawn 2D films and sprites), cine (light, fog, lens), cutout (paper people), glass, map, subs (captions), type (moving type), fx (edit effects), speed (motion blur), actors/gora, run
+studio/      object studio, export.js, sprites.js (drawn figures to game sprites), onefile.js (a page or game in one file), objects/ (boss-car, brass-key, ...), sets/ (kitchen, indian-room, new-york, open-house, storm-valley), cast/ (paper-family, stickman, storm-gods, storm-poses)
 library/     our best shots as spatial prompts, recorded cameras, measured films
 samples/     decoded videos
 voices/      cast.json
 references/  read the one you need, when you need it
-examples/    films that render as they are
-toolbox/     15 outside skills: toolbox.py, catalog.json, README.md
+examples/    films and games that run as they are
+toolbox/     22 outside skills: toolbox.py, catalog.json, README.md
 ```
 
 When something new works, or fails, add it: a shot to `library/hero-shots.json`, a mistake to `references/pitfalls.md`, a voice to `voices/cast.json`. The skill should be better after every film.

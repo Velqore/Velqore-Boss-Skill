@@ -2567,7 +2567,7 @@
     "fov": 42,
     "move": "half circle, 9 m to 4 m and back",
     "angle": "level",
-    "focus": "the part that is named"
+    "focus": "car"
    },
    "layers": [
     {
@@ -2759,7 +2759,7 @@
     "fov": 40,
     "move": "slow push 30 cm",
     "angle": "level",
-    "focus": "grandmother"
+    "focus": "dadi"
    },
    "layers": [
     {

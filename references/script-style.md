@@ -140,6 +140,15 @@ The shape stays, the people and the tone change.
 
 For the last row: **no jokes, no screams, no "Haaye Ram"**, no callback joke. The callback becomes the same object, seen again with what we know now. The request is only "follow", never a game with the victims.
 
+What carries the calm version:
+
+- The false picture is beautiful and quiet, never a shock.
+- **The victim is never shown.** The name is said once, with respect.
+- **Two colours of truth:** one for what was measured, one for what somebody claimed. Nobody has to say "liar".
+- The evidence walks through the case in clock times. One number is the proof, and it stands beside the number that should have been there.
+- Silence at the moment it ends: 0.4 s without any sound.
+- The verdict, and then the other side in one sentence.
+
 Real footage works as well: cut the raw take into the same beats with Route D. The strangest three seconds go first, the question of the asker becomes a caption.
 
 ## The secret and the request
@@ -167,3 +176,12 @@ Real footage works as well: cut the raw take into the same beats with Route D. T
 - [ ] Does the thing from the hook come back as a joke?
 - [ ] Is the secret promised early and shown at the end?
 - [ ] `script_style.py check` says "in style"?
+
+## A fight without words (`examples/rain-pact`, 40 s)
+
+- **Somebody small needs something in the first second:** two children, two empty vessels, a dead river. The giants in the clouds are the danger.
+- **Each blow has a side effect** that only the small ones see: one drop at second 14.
+- **Serious, funny, serious:** duel in the sky, then a cloud with a goat on top, then the climb to the biggest hit.
+- **Silence, hit, silence.** Then rain, slowly.
+- **The answer is a picture:** the enemies sit side by side and drink. The first picture comes back and means something else.
+- Gods of living religions are shown with dignity: Indra stays calm, nobody loses, no blood.

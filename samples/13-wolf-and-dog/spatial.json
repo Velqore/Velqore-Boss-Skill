@@ -1,0 +1,579 @@
+{
+ "title": "Sample 13: wolf and dog, a fairy tale without words",
+ "credit": "Third-party clip, maker unknown. The story follows an old folk tale. Study of technique only.",
+ "note": "Key shots only; every measured shot is in measured.json. Boxes were read off the frames, z in metres is an estimate. Spoken text is only quoted where it explains the craft.",
+ "frame": {
+  "w": 1276,
+  "h": 718,
+  "fps": 24
+ },
+ "look": {
+  "material": "flat figures with a dark blue line, painted background with scratchy ink",
+  "palette": [
+   "moon blue in six steps",
+   "orange only for home",
+   "dark red for the collar"
+  ],
+  "finish": "soft paper grain, falling snow, light mist",
+  "avoid": "shading on the figures, black lines, a second warm colour"
+ },
+ "shots": [
+  {
+   "id": "wolf-fence",
+   "t": [
+    0,
+    2
+   ],
+   "job": "hook: something jumps",
+   "place": "farm in the snow, moonlight",
+   "camera": {
+    "shot": "Wide, like a picture in a book",
+    "height": 2.2,
+    "lens": 35,
+    "angle": "level",
+    "move": "locked",
+    "hand": 0,
+    "focus": "wolf"
+   },
+   "layers": [
+    {
+     "id": "grass",
+     "what": "frozen grass and snow",
+     "z": 3,
+     "box": [
+      0,
+      0.8,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "fence",
+     "what": "woven fence, ink lines",
+     "z": 8,
+     "box": [
+      0,
+      0.45,
+      1,
+      0.85
+     ]
+    },
+    {
+     "id": "wolf",
+     "what": "black wolf, first a silhouette in front of the moon, then close",
+     "z": 14,
+     "box": [
+      0.32,
+      0.1,
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "id": "house",
+     "what": "stone house with a heavy snow roof",
+     "z": 16,
+     "box": [
+      0.42,
+      0.05,
+      1,
+      0.8
+     ]
+    }
+   ],
+   "light": {
+    "from": "moon behind the clouds, left",
+    "key": "blue night, two small orange windows",
+    "ratio": "4:1",
+    "colour": "#6f9fc6 with #e0912f"
+   },
+   "action": [
+    [
+     0,
+     "empty for 14 frames"
+    ],
+    [
+     0.6,
+     "the jump, slow at the top"
+    ],
+    [
+     1.6,
+     "he lands close to us"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "wind",
+    "one low note on the beat"
+   ],
+   "out": "cut on the beat"
+  },
+  {
+   "id": "wolf-lamb",
+   "t": [
+    4,
+    6
+   ],
+   "job": "who is who in one picture",
+   "place": "running along a wall",
+   "camera": {
+    "shot": "Side view, the camera runs along",
+    "height": 0.8,
+    "lens": 50,
+    "angle": "level",
+    "move": "tracks with him, the body leaves the frame",
+    "hand": 0.2,
+    "focus": "wolf"
+   },
+   "layers": [
+    {
+     "id": "wolf",
+     "what": "big grey head, small angry eyes",
+     "z": 1.5,
+     "box": [
+      0,
+      0.02,
+      0.85,
+      1
+     ]
+    },
+    {
+     "id": "lamb",
+     "what": "white lamb in his mouth, two black dots as eyes",
+     "z": 1.4,
+     "box": [
+      0.52,
+      0.5,
+      0.8,
+      0.98
+     ]
+    },
+    {
+     "id": "wall",
+     "what": "soft snow wall",
+     "z": 12,
+     "box": [
+      0,
+      0.4,
+      1,
+      0.9
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "front left",
+    "key": "flat moonlight, breath is the only light spot",
+    "ratio": "3:1",
+    "colour": "#5c84a8"
+   },
+   "action": [
+    [
+     0,
+     "run cycle in 8 drawings"
+    ],
+    [
+     0.5,
+     "breath on every step"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "paws on the beat"
+   ],
+   "out": "cut on the beat"
+  },
+  {
+   "id": "wolf-shoulder",
+   "t": [
+    8,
+    9.96
+   ],
+   "job": "introduction of the helper",
+   "place": "in front of an open lit door",
+   "camera": {
+    "shot": "Close and low, the back fills the picture like a hill",
+    "height": 0.4,
+    "lens": 50,
+    "angle": "low angle",
+    "move": "locked",
+    "hand": 0,
+    "focus": "dog"
+   },
+   "layers": [
+    {
+     "id": "dog",
+     "what": "black dog, only a rim of orange shows his shape",
+     "z": 1.2,
+     "box": [
+      0,
+      0.1,
+      0.72,
+      0.95
+     ]
+    },
+    {
+     "id": "door",
+     "what": "the only lit door",
+     "z": 4,
+     "box": [
+      0.5,
+      0,
+      0.75,
+      0.8
+     ]
+    },
+    {
+     "id": "snow",
+     "what": "snow at the lens",
+     "z": 0.8,
+     "box": [
+      0,
+      0.88,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "from the door behind him",
+    "key": "orange rim, blue everywhere else",
+    "ratio": "9:1",
+    "colour": "#d9822b"
+   },
+   "action": [
+    [
+     0,
+     "sleeps"
+    ],
+    [
+     0.6,
+     "eyes open, two white circles"
+    ],
+    [
+     1,
+     "eyes get narrow"
+    ],
+    [
+     1.7,
+     "he is gone, snow stays in the air"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "breath",
+    "one string note"
+   ],
+   "out": "cut to the plan view"
+  },
+  {
+   "id": "wolf-plan",
+   "t": [
+    9.96,
+    12.46
+   ],
+   "job": "the chase as a diagram",
+   "place": "white field from very high",
+   "camera": {
+    "shot": "Straight down",
+    "height": 60,
+    "lens": 35,
+    "angle": "top down",
+    "move": "completely still",
+    "hand": 0,
+    "focus": "line"
+   },
+   "layers": [
+    {
+     "id": "line",
+     "what": "two dark commas on one diagonal, the second is faster",
+     "z": 59,
+     "box": [
+      0.3,
+      0.08,
+      0.92,
+      0.8
+     ]
+    },
+    {
+     "id": "house",
+     "what": "one orange dot at the edge",
+     "z": 60,
+     "box": [
+      0,
+      0.48,
+      0.08,
+      0.68
+     ]
+    },
+    {
+     "id": "field",
+     "what": "empty snow",
+     "z": 60,
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "light": {
+    "from": "everywhere",
+    "key": "no shadow",
+    "ratio": "1:1",
+    "colour": "#72a4c8"
+   },
+   "action": [
+    [
+     0,
+     "one dot"
+    ],
+    [
+     0.6,
+     "a second dot enters"
+    ],
+    [
+     2.2,
+     "the gap is nearly closed"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "only wind and paws"
+   ],
+   "out": "cut into the jump"
+  },
+  {
+   "id": "wolf-circle",
+   "t": [
+    19,
+    22
+   ],
+   "job": "thanks: one move, two meanings",
+   "place": "yard",
+   "camera": {
+    "shot": "Level, then straight down",
+    "height": 1.2,
+    "lens": 35,
+    "angle": "level",
+    "move": "one crane move from the eyes of the dog to a view from above",
+    "hand": 0,
+    "focus": "dog"
+   },
+   "layers": [
+    {
+     "id": "sheep",
+     "what": "eight round sheep, each with food in the mouth",
+     "z": 5,
+     "box": [
+      0,
+      0.35,
+      1,
+      0.95
+     ]
+    },
+    {
+     "id": "dog",
+     "what": "black dog sits in the centre",
+     "z": 4,
+     "box": [
+      0.4,
+      0.15,
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "id": "basket",
+     "what": "basket that fills from all sides",
+     "z": 3.5,
+     "box": [
+      0.4,
+      0.55,
+      0.6,
+      0.9
+     ]
+    }
+   ],
+   "light": {
+    "from": "left",
+    "key": "flat moonlight",
+    "ratio": "3:1",
+    "colour": "#7fb0d2"
+   },
+   "action": [
+    [
+     0,
+     "a row"
+    ],
+    [
+     0.8,
+     "camera rises"
+    ],
+    [
+     1.5,
+     "the row has become a circle"
+    ],
+    [
+     2,
+     "everybody drops something"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "small bells on the beat"
+   ],
+   "out": "cut on the beat"
+  },
+  {
+   "id": "wolf-dark",
+   "t": [
+    29,
+    31
+   ],
+   "job": "the pause before the point",
+   "place": "forest aisle",
+   "camera": {
+    "shot": "Very wide, both from behind",
+    "height": 1.6,
+    "lens": 28,
+    "angle": "level",
+    "move": "locked, 94 percent of the frames do not move",
+    "hand": 0,
+    "focus": "pair"
+   },
+   "layers": [
+    {
+     "id": "pair",
+     "what": "two small dark shapes on a log, the basket between them",
+     "z": 9,
+     "box": [
+      0.4,
+      0.52,
+      0.62,
+      0.84
+     ]
+    },
+    {
+     "id": "trees",
+     "what": "trunks left and right like curtains",
+     "z": 6,
+     "box": [
+      0,
+      0,
+      1,
+      0.9
+     ]
+    },
+    {
+     "id": "light",
+     "what": "cold light at the end of the aisle",
+     "z": 60,
+     "box": [
+      0.42,
+      0.05,
+      0.6,
+      0.6
+     ],
+     "sharp": false
+    }
+   ],
+   "light": {
+    "from": "from the end of the aisle",
+    "key": "cold back light",
+    "ratio": "7:1",
+    "colour": "#5f8db3"
+   },
+   "action": [
+    [
+     0,
+     "only a tail moves"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "music stops for .2 s before the cut"
+   ],
+   "out": "cut on the beat"
+  },
+  {
+   "id": "wolf-secret",
+   "t": [
+    31,
+    33
+   ],
+   "job": "the twist without a word",
+   "place": "same place, close",
+   "camera": {
+    "shot": "From behind their heads",
+    "height": 1.1,
+    "lens": 50,
+    "angle": "level",
+    "move": "very slow push in, 4 percent",
+    "hand": 0,
+    "focus": "dog"
+   },
+   "layers": [
+    {
+     "id": "dog",
+     "what": "dark head left",
+     "z": 0.9,
+     "box": [
+      0,
+      0.1,
+      0.46,
+      1
+     ]
+    },
+    {
+     "id": "wolf",
+     "what": "grey head right",
+     "z": 0.9,
+     "box": [
+      0.54,
+      0.08,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "house",
+     "what": "the farm as one orange dot exactly between the two noses",
+     "z": 90,
+     "box": [
+      0.47,
+      0.48,
+      0.53,
+      0.53
+     ]
+    }
+   ],
+   "light": {
+    "from": "from the front",
+    "key": "cold light between the heads",
+    "ratio": "8:1",
+    "colour": "#7fa9c9 with one dot of #f0a040"
+   },
+   "action": [
+    [
+     0,
+     "both look at the farm"
+    ],
+    [
+     0.5,
+     "both turn to each other"
+    ],
+    [
+     1,
+     "a small smile"
+    ]
+   ],
+   "text": [],
+   "sound": [
+    "last note"
+   ],
+   "out": "end on the smile"
+  }
+ ]
+}

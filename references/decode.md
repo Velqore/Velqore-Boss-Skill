@@ -14,7 +14,7 @@ python3 scripts/spatial.py new   study/measured.json study/spatial.json    # emp
 
 Then the edit itself: `python3 scripts/decode_edit.py clip.mp4 study/ [more times]`. It lays out 12 frames around every cut and measures bass, highs and stereo width at that moment. Add the times where big words appear.
 
-**Known limit:** in clips that are mostly black (stage, night, text on black) real cuts can be missed, because little changes in the whole picture. Step through such clips at 3 frames a second and add the cuts by hand.
+**Known limit:** in clips that are mostly black (stage, night, text on black) real cuts can be missed, because little changes in the whole picture. Step through such clips at 3 frames a second and add the cuts by hand. The same goes for clips that melt from scene to scene: sample 14 has about 29 scenes, the finder reported 8.
 
 ## 2. Look
 
