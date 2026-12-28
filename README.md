@@ -38,7 +38,7 @@ No camera, no video editor and no paid tools were used for the pictures on this 
 You need [Claude Code](https://claude.com/claude-code), `ffmpeg`, Node 20 or newer and Python 3.
 
 ```bash
-git clone https://github.com/Velqore/Veqlore-Boss-Skill ~/.claude/skills/velqore-boss-skill
+git clone https://github.com/Velqore/Velqore-Boss-Skill ~/.claude/skills/velqore-boss-skill
 ```
 
 ```bash
